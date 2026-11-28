@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-28T13:55:29Z",
- "previous_generated_at": "2026-11-28T00:22:53Z",
+ "generated_at": "2026-11-28T22:41:21Z",
+ "previous_generated_at": "2026-11-28T13:55:29Z",
  "hot_days": 120,
- "count": 4252,
- "total_collected": 4586,
+ "count": 4250,
+ "total_collected": 4588,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -23,6 +23,18 @@
   "rss:Together.ai Blog"
  ],
  "articles": [
+  {
+   "title": "Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp",
+   "url": "https://github.com/Ri4dH/ramgod",
+   "source": "hackernews",
+   "published_date": "2026-11-28T16:02:11",
+   "summary": "4 points, 3 comments on HackerNews",
+   "tags": "inference,quantization,systems",
+   "area": "inference-engines",
+   "first_seen": "2026-11-28T22:40:56",
+   "importance": 0.6,
+   "why": "Enables running oversized MoE models locally by bypassing standard RAM limits through aggressive offloading."
+  },
   {
    "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
    "url": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
@@ -3387,6 +3399,18 @@
    "area": "other",
    "first_seen": "2026-11-24T15:35:39",
    "importance": 0.0
+  },
+  {
+   "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
+   "url": "https://arxiv.org/abs/2611.30723",
+   "source": "hf:papers",
+   "published_date": "2026-11-23T00:00:00",
+   "summary": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas acoustic-oriented tokenizers retain acoustic variation that makes language modeling harder. Unified tokenizers combine both, but representing acoustic detail and linguistic content within a single feature space can cause interference between the two objectives, and existing approaches typically align acoustic representations to fixed semantic targets from a frozen teacher. We propose Bidirectionally Aligned Semantic-Acoustic Tokenization (BiSAT), a unified tokenization framework with separate acoustic and semantic branches aligned by a shared-index mechanism. This design learns acoustic and semantic representations in separate continuous spaces while producing a single discrete code sequence, and it jointly optimizes both encoders without relying ",
+   "tags": "architecture,multimodal,compression",
+   "area": "architecture",
+   "first_seen": "2026-11-28T22:40:40",
+   "importance": 0.65,
+   "why": "Introduces bidirectionally aligned semantic-acoustic tokenization to preserve acoustic and linguistic details at low bitrates for speech models."
   },
   {
    "title": "Rewirable Circuits in Transformers with Loom Attention",
@@ -50752,54 +50776,6 @@
    "first_seen": "2026-08-01T00:00:00",
    "importance": 0.4,
    "why": "Guides developers through benchmarks and API integration for the open 3T-class Kimi K3 model."
-  },
-  {
-   "title": "Co-Designing AI Model Attention for Fast, Interactive Long-Context Inference",
-   "url": "https://developer.nvidia.com/blog/co-designing-ai-model-attention-for-fast-interactive-long-context-inference",
-   "source": "rss:NVIDIA Developer Blog",
-   "published_date": "2026-07-31T22:16:17",
-   "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/07/llm-optimize-deploy-768x432.png\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"llm-optimize-deploy\" width=\"768\" />As agentic and long-context workloads become common, the context lengths increase and attention consumes a larger share of inference time (Figure 1). Because...",
-   "tags": "architecture,attention,inference",
-   "area": "architecture",
-   "first_seen": "2026-10-14T15:43:22",
-   "importance": 0.6,
-   "why": "Co-designing attention mechanisms with hardware execution targets mitigates memory bandwidth bottlenecks in long-context inference."
-  },
-  {
-   "title": "Kioxia CM10 Is Its First PCIe 6.0 Enterprise SSD, Aimed at Nvidia CMX KV Cache",
-   "url": "https://www.storagereview.com/news/kioxia-cm10-is-its-first-pcie-6-0-enterprise-ssd-aimed-at-nvidia-cmx-kv-cache",
-   "source": "hackernews",
-   "published_date": "2026-07-31T20:17:52",
-   "summary": "4 points, 0 comments on HackerNews",
-   "tags": "hardware,systems",
-   "area": "silicon",
-   "first_seen": "2026-07-31T20:17:52",
-   "importance": 0.3,
-   "why": "New PCIe 6.0 enterprise SSD targets large KV cache storage requirements for Nvidia CMX."
-  },
-  {
-   "title": "Specializing Speculative Decoding to increase drafter accuracy",
-   "url": "https://jwlabs.vercel.app/post/specialization-is-all-speculation-needs",
-   "source": "hackernews",
-   "published_date": "2026-07-31T19:55:08",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "inference,optimization",
-   "area": "inference-methods",
-   "first_seen": "2026-07-31T19:55:08",
-   "importance": 0.5,
-   "why": "Specializing drafter models improves speculative decoding efficiency and overall generation speed."
-  },
-  {
-   "title": "Explorative Modeling: Unlocking a Third Pretraining Axis and E2E Generation",
-   "url": "https://explorative-modeling.github.io/",
-   "source": "hackernews",
-   "published_date": "2026-07-31T17:01:27",
-   "summary": "7 points, 2 comments on HackerNews",
-   "tags": "architecture,training",
-   "area": "training",
-   "first_seen": "2026-07-31T17:01:27",
-   "importance": 0.7,
-   "why": "Introduces a novel pretraining axis and end-to-end generation paradigm departing from standard next-token prediction."
   }
  ]
 }

@@ -1,7 +1,55 @@
 {
  "month": "2026-07",
- "count": 141,
+ "count": 145,
  "articles": [
+  {
+   "title": "Co-Designing AI Model Attention for Fast, Interactive Long-Context Inference",
+   "url": "https://developer.nvidia.com/blog/co-designing-ai-model-attention-for-fast-interactive-long-context-inference",
+   "source": "rss:NVIDIA Developer Blog",
+   "published_date": "2026-07-31T22:16:17",
+   "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/07/llm-optimize-deploy-768x432.png\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"llm-optimize-deploy\" width=\"768\" />As agentic and long-context workloads become common, the context lengths increase and attention consumes a larger share of inference time (Figure 1). Because...",
+   "tags": "architecture,attention,inference",
+   "area": "architecture",
+   "first_seen": "2026-10-14T15:43:22",
+   "importance": 0.6,
+   "why": "Co-designing attention mechanisms with hardware execution targets mitigates memory bandwidth bottlenecks in long-context inference."
+  },
+  {
+   "title": "Kioxia CM10 Is Its First PCIe 6.0 Enterprise SSD, Aimed at Nvidia CMX KV Cache",
+   "url": "https://www.storagereview.com/news/kioxia-cm10-is-its-first-pcie-6-0-enterprise-ssd-aimed-at-nvidia-cmx-kv-cache",
+   "source": "hackernews",
+   "published_date": "2026-07-31T20:17:52",
+   "summary": "4 points, 0 comments on HackerNews",
+   "tags": "hardware,systems",
+   "area": "silicon",
+   "first_seen": "2026-07-31T20:17:52",
+   "importance": 0.3,
+   "why": "New PCIe 6.0 enterprise SSD targets large KV cache storage requirements for Nvidia CMX."
+  },
+  {
+   "title": "Specializing Speculative Decoding to increase drafter accuracy",
+   "url": "https://jwlabs.vercel.app/post/specialization-is-all-speculation-needs",
+   "source": "hackernews",
+   "published_date": "2026-07-31T19:55:08",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "inference,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-07-31T19:55:08",
+   "importance": 0.5,
+   "why": "Specializing drafter models improves speculative decoding efficiency and overall generation speed."
+  },
+  {
+   "title": "Explorative Modeling: Unlocking a Third Pretraining Axis and E2E Generation",
+   "url": "https://explorative-modeling.github.io/",
+   "source": "hackernews",
+   "published_date": "2026-07-31T17:01:27",
+   "summary": "7 points, 2 comments on HackerNews",
+   "tags": "architecture,training",
+   "area": "training",
+   "first_seen": "2026-07-31T17:01:27",
+   "importance": 0.7,
+   "why": "Introduces a novel pretraining axis and end-to-end generation paradigm departing from standard next-token prediction."
+  },
   {
    "title": "China's MiniMax releases H3 video model",
    "url": "https://www.reuters.com/world/china/chinas-minimax-releases-h3-video-model-2026-07-31",
