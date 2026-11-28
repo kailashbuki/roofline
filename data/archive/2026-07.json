@@ -1,7 +1,55 @@
 {
  "month": "2026-07",
- "count": 137,
+ "count": 141,
  "articles": [
+  {
+   "title": "China's MiniMax releases H3 video model",
+   "url": "https://www.reuters.com/world/china/chinas-minimax-releases-h3-video-model-2026-07-31",
+   "source": "hackernews",
+   "published_date": "2026-07-31T13:54:31",
+   "summary": "5 points, 0 comments on HackerNews",
+   "tags": "multimodal",
+   "area": "new-models",
+   "first_seen": "2026-07-31T13:54:31",
+   "importance": 0.4,
+   "why": "New video generation model release expands architectural options in multimodal video synthesis."
+  },
+  {
+   "title": "HexCore: Low-Latency Paged KV Cache Allocator in C++20 and CUDA",
+   "url": "https://github.com/password162156/hexcore-llm",
+   "source": "hackernews",
+   "published_date": "2026-07-31T06:39:24",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "inference,systems",
+   "area": "inference-engines",
+   "first_seen": "2026-07-31T06:39:24",
+   "importance": 0.5,
+   "why": "A low-latency paged KV cache allocator written in CUDA optimizes memory usage during inference."
+  },
+  {
+   "title": "From CUDA to MLX: How K-Search Brings Kernel Expertise to Apple Silicon",
+   "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
+   "source": "hackernews",
+   "published_date": "2026-07-31T02:31:18",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "inference,optimization,hardware",
+   "area": "inference-engines",
+   "first_seen": "2026-07-31T02:31:18",
+   "importance": 0.4,
+   "why": "Brings CUDA kernel optimization expertise to Apple Silicon via MLX framework."
+  },
+  {
+   "title": "RosaicLabs, Atom RTL, and 32-Tile AMX: Trying to Piece Together a x86 Puzzle",
+   "url": "https://chipsandcheese.com/p/rosaiclabs-atom-rtl-and-32-tile-amx",
+   "source": "rss:Chips and Cheese",
+   "published_date": "2026-07-31T01:39:23",
+   "summary": "Hello you fine Internet folks,",
+   "tags": "hardware,systems",
+   "area": "silicon",
+   "first_seen": "2026-07-31T01:39:23",
+   "importance": 0.4,
+   "why": "Details novel CPU tile microarchitecture configurations for specialized matrix multiply units."
+  },
   {
    "title": "",
    "url": "https://www.together.ai/blog/autoscaling-endpoints-for-llm-inference",

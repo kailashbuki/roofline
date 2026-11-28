@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-28T00:22:53Z",
- "previous_generated_at": "2026-11-27T14:43:49Z",
+ "generated_at": "2026-11-28T13:55:29Z",
+ "previous_generated_at": "2026-11-28T00:22:53Z",
  "hot_days": 120,
- "count": 4255,
- "total_collected": 4585,
+ "count": 4252,
+ "total_collected": 4586,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -25684,6 +25684,18 @@
    "why": "Provides hosted infrastructure for custom SFT and RL loops on open LLMs."
   },
   {
+   "title": "RECAP: Training Long-horizon LLM Agents with Context Compaction",
+   "url": "https://arxiv.org/abs/2611.31258",
+   "source": "hf:papers",
+   "published_date": "2026-10-19T00:00:00",
+   "summary": "A reinforcement learning framework, RECAP, optimizes context compaction by aligning compressed-context behavior with original-history behavior, improving long-horizon agent performance.\n\nKeywords: context compaction, large language model agents, long-horizon tasks, context budgets, compressed summaries, agent policy, reinforcement learning, behavior distortion objective, divergence, gradient decomposition, distortion-based reward, summary generation, self-distillation, post-compaction behavior, Qwen3.5-4B, BrowseComp-plus, SWE-bench Verified, RECAP",
+   "tags": "training,llm,compression",
+   "area": "training",
+   "first_seen": "2026-11-28T13:54:48",
+   "importance": 0.75,
+   "why": "It introduces behavior-aligned context compaction via reinforcement learning, reducing context length overhead for long-horizon agents."
+  },
+  {
    "title": "On the Limits of Scale: Inverse Scaling in Vision-Language Models",
    "url": "https://arxiv.org/abs/2610.27360",
    "source": "hf:papers",
@@ -50788,54 +50800,6 @@
    "first_seen": "2026-07-31T17:01:27",
    "importance": 0.7,
    "why": "Introduces a novel pretraining axis and end-to-end generation paradigm departing from standard next-token prediction."
-  },
-  {
-   "title": "China's MiniMax releases H3 video model",
-   "url": "https://www.reuters.com/world/china/chinas-minimax-releases-h3-video-model-2026-07-31",
-   "source": "hackernews",
-   "published_date": "2026-07-31T13:54:31",
-   "summary": "5 points, 0 comments on HackerNews",
-   "tags": "multimodal",
-   "area": "new-models",
-   "first_seen": "2026-07-31T13:54:31",
-   "importance": 0.4,
-   "why": "New video generation model release expands architectural options in multimodal video synthesis."
-  },
-  {
-   "title": "HexCore: Low-Latency Paged KV Cache Allocator in C++20 and CUDA",
-   "url": "https://github.com/password162156/hexcore-llm",
-   "source": "hackernews",
-   "published_date": "2026-07-31T06:39:24",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "inference,systems",
-   "area": "inference-engines",
-   "first_seen": "2026-07-31T06:39:24",
-   "importance": 0.5,
-   "why": "A low-latency paged KV cache allocator written in CUDA optimizes memory usage during inference."
-  },
-  {
-   "title": "From CUDA to MLX: How K-Search Brings Kernel Expertise to Apple Silicon",
-   "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
-   "source": "hackernews",
-   "published_date": "2026-07-31T02:31:18",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "inference,optimization,hardware",
-   "area": "inference-engines",
-   "first_seen": "2026-07-31T02:31:18",
-   "importance": 0.4,
-   "why": "Brings CUDA kernel optimization expertise to Apple Silicon via MLX framework."
-  },
-  {
-   "title": "RosaicLabs, Atom RTL, and 32-Tile AMX: Trying to Piece Together a x86 Puzzle",
-   "url": "https://chipsandcheese.com/p/rosaiclabs-atom-rtl-and-32-tile-amx",
-   "source": "rss:Chips and Cheese",
-   "published_date": "2026-07-31T01:39:23",
-   "summary": "Hello you fine Internet folks,",
-   "tags": "hardware,systems",
-   "area": "silicon",
-   "first_seen": "2026-07-31T01:39:23",
-   "importance": 0.4,
-   "why": "Details novel CPU tile microarchitecture configurations for specialized matrix multiply units."
   }
  ]
 }
