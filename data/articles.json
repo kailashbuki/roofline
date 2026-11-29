@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-28T22:41:21Z",
- "previous_generated_at": "2026-11-28T13:55:29Z",
+ "generated_at": "2026-11-29T13:58:29Z",
+ "previous_generated_at": "2026-11-28T22:41:21Z",
  "hot_days": 120,
- "count": 4250,
- "total_collected": 4588,
+ "count": 4252,
+ "total_collected": 4593,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -24,6 +24,30 @@
  ],
  "articles": [
   {
+   "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
+   "url": "https://lmwarden.com/leanprompt/audits",
+   "source": "hackernews",
+   "published_date": "2026-11-28T22:36:44",
+   "summary": "3 points, 0 comments on HackerNews",
+   "tags": "inference,optimization",
+   "area": "new-models",
+   "first_seen": "2026-11-29T13:58:01",
+   "importance": 0.6,
+   "why": "Quantifying token over-allocation patterns highlights systemic inefficiencies in downstream software architectures."
+  },
+  {
+   "title": "Diluting poisoned fine-tuning data can strengthen its effect",
+   "url": "https://alignment.anthropic.com/2026/homeopathic-learning",
+   "source": "hackernews",
+   "published_date": "2026-11-28T17:29:21",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "post-training,training",
+   "area": "training",
+   "first_seen": "2026-11-29T13:58:01",
+   "importance": 0.7,
+   "why": "Demonstrating that diluted triggers amplify backdoor signals exposes hidden vulnerabilities in alignment pipelines."
+  },
+  {
    "title": "Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp",
    "url": "https://github.com/Ri4dH/ramgod",
    "source": "hackernews",
@@ -34,6 +58,18 @@
    "first_seen": "2026-11-28T22:40:56",
    "importance": 0.6,
    "why": "Enables running oversized MoE models locally by bypassing standard RAM limits through aggressive offloading."
+  },
+  {
+   "title": "LayerStream: Faster MoE fine-tuning on fewer or cheaper GPUs",
+   "url": "https://nebius.com/blog/posts/layerstream-moe-fine-tuning",
+   "source": "hackernews",
+   "published_date": "2026-11-28T02:18:45",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "post-training,optimization,systems",
+   "area": "training",
+   "first_seen": "2026-11-29T13:58:01",
+   "importance": 0.75,
+   "why": "Streaming layer computations on reduced hardware footprints lowers VRAM requirements for fine-tuning MoEs."
   },
   {
    "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
@@ -1002,6 +1038,18 @@
    "first_seen": "2026-11-26T14:44:35",
    "importance": 0.6,
    "why": "Asynchronous agentic memory allows real-time autoregressive video generators to maintain consistency during live streaming without full script pre-planning."
+  },
+  {
+   "title": "Generation as Reverse Encoding",
+   "url": "https://arxiv.org/abs/2611.34782",
+   "source": "hf:papers",
+   "published_date": "2026-11-25T00:00:00",
+   "summary": "A generative framework reuses a frozen encoder’s intermediate representations as staged targets and shares a DiT backbone to reduce training and sampling cost while preserving image quality.\n\nKeywords: pretrained visual representations, generative learning, reverse encoding, frozen encoder, intermediate representations, semantic representations, HyC-DiT, DiT backbone, stage-specific condition injection, native matching, semantic representation space, few-step generation, FID, reconstruction PSNR, sampling step",
+   "tags": "training,multimodal",
+   "area": "training",
+   "first_seen": "2026-11-29T13:57:46",
+   "importance": 0.7,
+   "why": "Reuses frozen intermediate encoder states as targets with a shared DiT backbone, cutting training and sampling costs."
   },
   {
    "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
@@ -3563,6 +3611,18 @@
    "first_seen": "2026-11-26T00:50:57",
    "importance": 0.5,
    "why": "Detects and masks unsupported skill references during skill-removed fine-tuning to preserve task success while lowering costs."
+  },
+  {
+   "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
+   "url": "https://arxiv.org/abs/2611.30025",
+   "source": "hf:papers",
+   "published_date": "2026-11-23T00:00:00",
+   "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural layers in MLPs, Transformers, and graph neural networks. DAWIN couples spatial projection with elapsed-time-dependent wave excitation and integrates it into a local complex state through closed-form damped evolution, avoiding numerical differential equation solvers. We show that DAWIN generalizes static sinusoidal and memoryless wave neurons on interval-augmented inputs, derive closed-form gradients, and establish bounded-input bounded-output stability for positive damping and sampling intervals bounded away from zero. An associative Triton prefix-scan implementation, DAWINLinear, uses FP32 accumulation and achieves O(log L) parallel depth for sequence length L. Across 11 parameter-matched tasks covering irregula",
+   "tags": "architecture,optimization",
+   "area": "architecture",
+   "first_seen": "2026-11-29T13:57:46",
+   "importance": 0.75,
+   "why": "Replaces standard neurons with damped atomic wave integration, enabling continuous-time spatiotemporal learning across diverse architectures."
   },
   {
    "title": "MORSE: Optimizing Streaming Memory Design via Open-World Auto-Research",
@@ -50740,42 +50800,6 @@
    "first_seen": "2026-08-01T23:06:26",
    "importance": 0.4,
    "why": "Explores recursive self-adaptation loops for autonomous improvement."
-  },
-  {
-   "title": "Speculative Decoding, Visualized",
-   "url": "https://www.adaptive-ml.com/post/speculative-decoding-visualized",
-   "source": "hackernews",
-   "published_date": "2026-08-01T01:15:26",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "inference",
-   "area": "inference-methods",
-   "first_seen": "2026-08-01T01:15:26",
-   "importance": 0.2,
-   "why": "Visual explanation of speculative decoding offers introductory educational value."
-  },
-  {
-   "title": "LLM speculative decoding explained simply",
-   "url": "https://jwlabs.vercel.app/post/speculative-decoding-first-principles",
-   "source": "hackernews",
-   "published_date": "2026-08-01T00:48:35",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "inference",
-   "area": "inference-methods",
-   "first_seen": "2026-08-01T00:48:35",
-   "importance": 0.2,
-   "why": "Basic tutorial explaining speculative decoding concepts simply for practitioners."
-  },
-  {
-   "title": "Kimi K3: the complete developer guide",
-   "url": "https://www.together.ai/blog/kimi-k3-guide",
-   "source": "rss:Together.ai Blog",
-   "published_date": "2026-08-01T00:00:00",
-   "summary": "Kimi K3 is the first open 3T-class model. See how it benchmarks, what it costs, and how to call it on the Together AI API, with copy-paste code examples.",
-   "tags": "llm",
-   "area": "new-models",
-   "first_seen": "2026-08-01T00:00:00",
-   "importance": 0.4,
-   "why": "Guides developers through benchmarks and API integration for the open 3T-class Kimi K3 model."
   }
  ]
 }

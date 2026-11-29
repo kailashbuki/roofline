@@ -1,0 +1,42 @@
+{
+ "month": "2026-08",
+ "count": 3,
+ "articles": [
+  {
+   "title": "Speculative Decoding, Visualized",
+   "url": "https://www.adaptive-ml.com/post/speculative-decoding-visualized",
+   "source": "hackernews",
+   "published_date": "2026-08-01T01:15:26",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "inference",
+   "area": "inference-methods",
+   "first_seen": "2026-08-01T01:15:26",
+   "importance": 0.2,
+   "why": "Visual explanation of speculative decoding offers introductory educational value."
+  },
+  {
+   "title": "LLM speculative decoding explained simply",
+   "url": "https://jwlabs.vercel.app/post/speculative-decoding-first-principles",
+   "source": "hackernews",
+   "published_date": "2026-08-01T00:48:35",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "inference",
+   "area": "inference-methods",
+   "first_seen": "2026-08-01T00:48:35",
+   "importance": 0.2,
+   "why": "Basic tutorial explaining speculative decoding concepts simply for practitioners."
+  },
+  {
+   "title": "Kimi K3: the complete developer guide",
+   "url": "https://www.together.ai/blog/kimi-k3-guide",
+   "source": "rss:Together.ai Blog",
+   "published_date": "2026-08-01T00:00:00",
+   "summary": "Kimi K3 is the first open 3T-class model. See how it benchmarks, what it costs, and how to call it on the Together AI API, with copy-paste code examples.",
+   "tags": "llm",
+   "area": "new-models",
+   "first_seen": "2026-08-01T00:00:00",
+   "importance": 0.4,
+   "why": "Guides developers through benchmarks and API integration for the open 3T-class Kimi K3 model."
+  }
+ ]
+}
