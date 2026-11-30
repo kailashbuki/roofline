@@ -1,7 +1,31 @@
 {
  "month": "2026-08",
- "count": 3,
+ "count": 5,
  "articles": [
+  {
+   "title": "Latest open artifacts (#23): Laguna S2.1, Inkling, & Kimi K3 show the utility of open models on the Pareto frontier",
+   "url": "https://www.interconnects.ai/p/latest-open-artifacts-23-laguna-s21",
+   "source": "rss:Interconnects",
+   "published_date": "2026-08-02T13:01:40",
+   "summary": "Capacity to train strong models is proliferating.",
+   "tags": "llm",
+   "area": "new-models",
+   "first_seen": "2026-08-02T13:01:40",
+   "importance": 0.4,
+   "why": "Surveys the open model Pareto frontier, highlighting broader democratization of strong model training."
+  },
+  {
+   "title": "Show HN: Symbio self fine-tuning AI loop",
+   "url": "https://github.com/huyedits/Symbio",
+   "source": "hackernews",
+   "published_date": "2026-08-01T23:06:26",
+   "summary": "10 points, 6 comments on HackerNews",
+   "tags": "post-training,training",
+   "area": "training",
+   "first_seen": "2026-08-01T23:06:26",
+   "importance": 0.4,
+   "why": "Explores recursive self-adaptation loops for autonomous improvement."
+  },
   {
    "title": "Speculative Decoding, Visualized",
    "url": "https://www.adaptive-ml.com/post/speculative-decoding-visualized",
