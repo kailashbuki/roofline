@@ -1,7 +1,31 @@
 {
  "month": "2026-08",
- "count": 5,
+ "count": 7,
  "articles": [
+  {
+   "title": "Run MiniMax-H3 Locally with SGLang Diffusion on 2× RTX 5090s or 1× RTX Pro 6000",
+   "url": "https://twitter.com/lmsysorg/status/2084110114022396018",
+   "source": "hackernews",
+   "published_date": "2026-08-03T03:21:50",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "inference,multimodal",
+   "area": "inference-engines",
+   "first_seen": "2026-08-03T03:21:50",
+   "importance": 0.3,
+   "why": "Practical local deployment guide for multimodal models on consumer hardware."
+  },
+  {
+   "title": "Arm’s Cortex A55",
+   "url": "https://chipsandcheese.com/p/arms-cortex-a55",
+   "source": "rss:Chips and Cheese",
+   "published_date": "2026-08-02T22:02:44",
+   "summary": "Arm&#8217;s 5-series cores are meant for tasks where performance barely matters, but power and area efficiency are top priorities.",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-08-02T22:02:44",
+   "importance": 0.1,
+   "why": "Discusses power-constrained low-performance mobile CPU cores without AI accelerator context."
+  },
   {
    "title": "Latest open artifacts (#23): Laguna S2.1, Inkling, & Kimi K3 show the utility of open models on the Pareto frontier",
    "url": "https://www.interconnects.ai/p/latest-open-artifacts-23-laguna-s21",
