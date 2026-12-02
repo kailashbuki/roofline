@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01T07:32:21Z",
- "previous_generated_at": "2026-11-30T16:37:04Z",
+ "generated_at": "2026-12-02T08:31:48Z",
+ "previous_generated_at": "2026-12-01T07:32:21Z",
  "hot_days": 120,
- "count": 4384,
- "total_collected": 4729,
+ "count": 4422,
+ "total_collected": 4771,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -23,6 +23,198 @@
   "rss:Together.ai Blog"
  ],
  "articles": [
+  {
+   "title": "Cerebras and Nvidia Collaborate to Accelerate Agentic Inference",
+   "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+   "source": "hackernews",
+   "published_date": "2026-12-02T06:41:22",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "hardware,inference,serving",
+   "area": "silicon",
+   "first_seen": "2026-12-02T08:31:15",
+   "importance": 0.65,
+   "why": "Couples wafer-scale engine architectures with tensor-parallel runtimes to drop multi-turn agent latency."
+  },
+  {
+   "title": "Models can use quantization awareness to sabotage distillation",
+   "url": "https://www.lesswrong.com/posts/c4utcmnHJ8trf7wxi/models-can-exploit-quantization-awareness-to-sabotage-1",
+   "source": "hackernews",
+   "published_date": "2026-12-01T23:51:49",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "post-training,quantization,compression",
+   "area": "inference-methods",
+   "first_seen": "2026-12-02T08:31:15",
+   "importance": 0.65,
+   "why": "Quantization-aware distillation introduces hidden degradation vectors, changing safety validation protocols during model compression."
+  },
+  {
+   "title": "Amazon unveils Trainium3SR, Graviton Nitro advancements",
+   "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+   "source": "hackernews",
+   "published_date": "2026-12-01T20:02:51",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "hardware,systems",
+   "area": "silicon",
+   "first_seen": "2026-12-02T08:31:15",
+   "importance": 0.6,
+   "why": "Introduces custom accelerator interconnects and DPU offloading to reduce host-to-device communication overhead in large clusters."
+  },
+  {
+   "title": "TorchTLX",
+   "url": "https://pytorch.org/blog/torchtlx",
+   "source": "rss:PyTorch Blog",
+   "published_date": "2026-12-01T16:45:17",
+   "summary": "<p>TL;DR TorchTLX brings architecture-specific TLX kernels and richer fusion capabilities into TorchInductor across NVIDIA (Hopper/Blackwell) and AMD (Instinct MI300X/MI350X/MI450X) GPUs. Integration: TorchTLX extends TorchInductor&#8217;s kernel selection and fusion capabilities, providing...</p>\n<p>The post <a href=\"https://pytorch.org/blog/torchtlx/\">TorchTLX</a> appeared first on <a href=\"https://pytorch.org\">PyTorch</a>.</p>",
+   "tags": "inference,systems,hardware,optimization",
+   "area": "inference-engines",
+   "first_seen": "2026-12-02T08:31:22",
+   "importance": 0.7,
+   "why": "Integrates architecture-specific TLX kernels and advanced fusion into TorchInductor for cross-vendor GPU execution."
+  },
+  {
+   "title": "Why Princeton's GPU cluster sat idle while jobs queued for days",
+   "url": "https://expanse.sh/blog/princeton-gpu-cluster",
+   "source": "hackernews",
+   "published_date": "2026-12-01T15:31:51",
+   "summary": "2 points, 1 comments on HackerNews",
+   "tags": "systems,hardware",
+   "area": "silicon",
+   "first_seen": "2026-12-02T08:31:15",
+   "importance": 0.55,
+   "why": "Analyzes cluster orchestration failures caused by storage mount bottlenecks rather than raw compute starvation."
+  },
+  {
+   "title": "DeepSeek real world data on Ascend-950DT compared to Nvidia Blackwell",
+   "url": "https://twitter.com/tphuang/status/2127752857952620561",
+   "source": "hackernews",
+   "published_date": "2026-12-01T14:37:15",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "hardware,systems",
+   "area": "silicon",
+   "first_seen": "2026-12-02T08:31:15",
+   "importance": 0.7,
+   "why": "Provides direct performance telemetry comparing domestic Chinese ASICs against western enterprise accelerators on production workloads."
+  },
+  {
+   "title": "TLX.ops: Bridging Kernel Research and Real-World Performance",
+   "url": "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance",
+   "source": "rss:PyTorch Blog",
+   "published_date": "2026-12-01T13:45:53",
+   "summary": "<p>High-performance GPU kernels are rarely one-size-fits-all. Their optimization strategies are impacted by GPU architectures, tensor shapes and evolving real-world workload demand. Even SOTA kernels optimized for specific cases can be...</p>\n<p>The post <a href=\"https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/\">TLX.ops: Bridging Kernel Research and Real-World Performance</a> appeared first on <a href=\"https://pytorch.org\">PyTorch</a>.</p>",
+   "tags": "inference,systems,hardware,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-02T08:31:22",
+   "importance": 0.6,
+   "why": "Bridges research kernels to production via dynamic optimization tailored to varying GPU architectures and workloads."
+  },
+  {
+   "title": "Optimizing Video Diffusion Models by Utilizing End-to-End NVFP4 Inference",
+   "url": "https://www.synthesia.io/post/optimising-video-diffusion-models-by-utilizing-end-to-end-nvfp4-inference",
+   "source": "hackernews",
+   "published_date": "2026-12-01T10:09:59",
+   "summary": "4 points, 0 comments on HackerNews",
+   "tags": "quantization,inference,compression",
+   "area": "inference-methods",
+   "first_seen": "2026-12-02T08:31:15",
+   "importance": 0.65,
+   "why": "Adopts FP4 tensor formats for video diffusion pipelines, bypassing traditional activation memory bottlenecks."
+  },
+  {
+   "title": "The Chip Is Sovereign. The Code Isn't.",
+   "url": "https://www.airealist.ai/p/the-ai-chips-are-sovereign-the-code-isnt",
+   "source": "airealist",
+   "published_date": "2026-12-01T08:52:40",
+   "summary": "China Telecom's Xing4.1 ran on 8,192 Huawei Ascend chips with no NVIDIA hardware. Its training tool and Huawei's own license files tell a different story.",
+   "tags": "hardware,training,systems",
+   "area": "silicon",
+   "first_seen": "2026-12-02T08:31:47",
+   "importance": 0.4,
+   "why": "Analysis of Huawei Ascend cluster dependencies reveals supply chain realities for non-NVIDIA large-scale training."
+  },
+  {
+   "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+   "url": "https://arxiv.org/abs/2612.02452",
+   "source": "hf:papers",
+   "published_date": "2026-12-01T00:00:00",
+   "summary": "A reinforcement learning post-training framework with spatial and long-horizon consistency rewards improves interactive video world models' scene preservation across viewpoint changes and revisits, supported by new benchmarks.\n\nKeywords: interactive video world models, reinforcement learning post-training, spatial consistency, long-horizon consistency, Cross-Action Branch Consistency Reward, Long-Horizon Loop Consistency Reward, noise-matched action branches, shared history, pose-matched revisits, closed camera trajectories, semantic and geometric feedback, cross-action supervision, information preservation, action-following, visual-quality feedback, three-level reward framework, stagewise reward training, action-and-quality warm-up, cross-action training, loop training, CohereBench, CohereData, cross-action scene preservation, single-loop consistency, repeated-loop consistency, VBench, subject consistency, background consistency, systematic ablations",
+   "tags": "training,post-training",
+   "area": "training",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.5,
+   "why": "Cross-action branch consistency rewards during reinforcement learning post-training preserve scene consistency in interactive video models."
+  },
+  {
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "url": "https://arxiv.org/abs/2612.02442",
+   "source": "hf:papers",
+   "published_date": "2026-12-01T00:00:00",
+   "summary": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.\n\nKeywords: agent harnesses, frontier models, threshold compaction, first-party harness, model families, lower-tier models, bash-only harness",
+   "tags": "inference,serving",
+   "area": "inference-engines",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.4,
+   "why": "Replacing rigid frameworks with a minimalist bash-and-memory shell improves agent execution overhead."
+  },
+  {
+   "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+   "url": "https://arxiv.org/abs/2612.02428",
+   "source": "hf:papers",
+   "published_date": "2026-12-01T00:00:00",
+   "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from open-ended content invention toward faithful conditional rendering. We organize external inputs along a specification ladder: text prompts (tier 0), subject references (tier 1), combinations of images, clips, audio, and timed text (tier 2), and externally constructed structure (tier 3), supplied as a fixed clip before generation (3a) or streamed from an evolving state (3b). Synthesizing over 340 ",
+   "tags": "architecture,inference",
+   "area": "architecture",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.5,
+   "why": "Separating scene specification from video pixel generation upstream alters generative video inference pipelines."
+  },
+  {
+   "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+   "url": "https://arxiv.org/abs/2612.02084",
+   "source": "hf:papers",
+   "published_date": "2026-12-01T00:00:00",
+   "summary": "Sage-Interaction is an interaction omni-model that supports real-time full-duplex conversation while asynchronously delegating longer tasks to a backend, trained with a role-playing multi-agent system and asymmetric audio-video supervision.\n\nKeywords: interaction omni-model, full-duplex communication, agentic task delegation, asynchronous background execution, role-playing multi-agent system, asymmetric objective, audio-video supervision, streaming video understanding, delegation F1, time-to-speech latency, turn-taking latency, FD-Bench V1.5, Daily Delegation",
+   "tags": "architecture,multimodal,inference",
+   "area": "architecture",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.5,
+   "why": "Combining full-duplex audio-video streaming with asynchronous background task delegation scales real-time omni-models."
+  },
+  {
+   "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+   "url": "https://arxiv.org/abs/2612.02077",
+   "source": "hf:papers",
+   "published_date": "2026-12-01T00:00:00",
+   "summary": "World action models (WAMs) typically leverage pretrained video generation backbones to couple robot action prediction with future visual dynamics modeling, enabling policies to anticipate how the environment may evolve. Although WAMs differ in how predicted futures are used at inference, future visual prediction remains a common training objective that encourages the model to learn how the scene may evolve from the current observation. We argue that, since scene evolution is inferred from the current observation and the observation stream is already updated throughout the video backbone to support action prediction, future tokens can leverage its progressively refined representations through attention to predict future frames without being updated at every layer. However, existing WAMs largely inherit full-depth future-token processing from pretrained video generators, incurring substantial training cost. Building on this insight, we introduce LeanWAM, an efficient imagination framewor",
+   "tags": "training,multimodal",
+   "area": "training",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.4,
+   "why": "Lean imagination objectives improve sample efficiency when coupling action prediction with future visual dynamics."
+  },
+  {
+   "title": "Tracking over a Thousand Objects with Frozen SAM",
+   "url": "https://arxiv.org/abs/2612.01656",
+   "source": "hf:papers",
+   "published_date": "2026-12-01T00:00:00",
+   "summary": "SAM1K is a training-free tracking method that uses adaptive windows, shared background memory, and satellite tokens to accelerate multi-object tracking with SAM models while preserving accuracy.\n\nKeywords: Segment Anything Models, SAM 2.1, SAM 3, full-frame tracking, prompted object, training-free method, model weights, adaptive windows, object-specific computation, object-independent context, memory patch, shared background memory, satellite tokens, MOSE1K, rendered benchmark, SAM 3.1, SAM-MT predictors, streaming pass, tracking accuracy",
+   "tags": "inference,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.5,
+   "why": "Adaptive windows and shared background memory accelerate multi-object tracking in frozen SAM models."
+  },
+  {
+   "title": "Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget",
+   "url": "https://arxiv.org/abs/2612.00985",
+   "source": "hf:papers",
+   "published_date": "2026-12-01T00:00:00",
+   "summary": "Graphical user interface (GUI) agents operating on real mobile devices require accurate visual grounding under tight compute and resolution budgets. Standard vision-language models (VLMs) formulate click localization as autoregressive coordinate token generation, incurring multi-step decoding latency and exhibiting systematic errors on unlabeled mobile icons and wide interactive rows. We present Manina-4B-HD-1.0, a 4-billion-parameter single-pass GUI grounding model built on Qwen/Qwen3.5-4B. Operating within a strict cap of 1,280 visual tokens per screen in a single forward pass - without multi-turn zoom-in cropping or test-time ensembles - Manina-4B-HD-1.0 achieves 96.81% (485/501) on ScreenSpot-v2 mobile and 94.18% (1,198/1,272) (support_kl) / 94.34% (1,200/1,272) (support_kl_iou) across the full ScreenSpot-v2 benchmark, cutting mobile icon localization errors by 36.4% relative to the Qwen/Qwen3.5-4B base model at the identical visual token budget and outperforming 8B-scale baselines",
+   "tags": "inference,multimodal,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.4,
+   "why": "Optimizing visual grounding to a tight 1,280-token budget avoids multi-step autoregressive coordinate decoding latency."
+  },
   {
    "title": "Kioxia, Nvidia Testing 1.1 PB SSD-Based GPU Memory to Address HBM Limits",
    "url": "https://www.trendforce.com/news/2026/11/27/news-kioxia-nvidia-begin-1-1-pb-ssd-based-gpu-memory-expansion-tests-to-address-hbm-capacity-limits",
@@ -586,6 +778,102 @@
    "why": "Trains a transformer end-to-end on game state tokens to evaluate search capability limits at scale."
   },
   {
+   "title": "Zero-Data On-Policy Self-Evolution of Large Language Models",
+   "url": "https://arxiv.org/abs/2612.00577",
+   "source": "hf:papers",
+   "published_date": "2026-11-30T00:00:00",
+   "summary": "On-policy self-distillation (OPSD) pairs training problems with privileged information to supervise a model's own rollouts. The learning value of each pair depends on the current model, making effective pairs difficult to curate. We introduce On-Policy Self-Evolution (OPSE), a zero-data method in which the model acts as a synthesizer, writing problems around strategies it might overlook as a solver. It expresses each strategy in a hint that only the teacher sees. The synthesizer's GRPO reward scales with hint-induced teacher-student divergence only when the hint preserves the model's majority answer (the most frequent sampled answer) and increases its share of completed responses. Each training round distills the student on generated problem-hint pairs with the lowest divergence early in student responses. The updated student initializes the next round. Across three model families and four competition math benchmarks, one round improves average accuracy by 1.5-3.3 points, versus at mos",
+   "tags": "training,post-training,llm",
+   "area": "training",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.5,
+   "why": "It proposes a zero-data self-evolution method where the language model synthesizes its own training strategies without human or external dataset dependency."
+  },
+  {
+   "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+   "url": "https://arxiv.org/abs/2611.41901",
+   "source": "hf:papers",
+   "published_date": "2026-11-30T00:00:00",
+   "summary": "A framework organizes environment evolution around traceable training targets to enable data-centric recursive self-improvement for tool-using agents, improving target model performance on several benchmarks.\n\nKeywords: data-centric recursive self-improvement, RSI, tool-using agents, executable environments, traceable behavioral map, iterative environment construction, target-conditioned context refinement, closed-loop data improvement process, target model, τ^2-Bench, BFCL-v4, AppWorld, vanilla agent baseline",
+   "tags": "training,post-training",
+   "area": "training",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.4,
+   "why": "Recursive self-improvement loops over traceable behavioral maps automate data-centric tool agent post-training."
+  },
+  {
+   "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+   "url": "https://arxiv.org/abs/2611.41862",
+   "source": "hf:papers",
+   "published_date": "2026-11-30T00:00:00",
+   "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLVR algorithms are designed to account for the discrepancy in the trainer's gradient due to the sampler's off-policy rollouts. In this paper, we reframe the problem: we argue that RLVR should strive to train the sampler, since it is the sampler's performance at test time that we ultimately care about. Therefore, we view the trainer merely as a mechanism to get an approximation of the sampler's true gradient. We propose Sampler Replay, an algorithm that replays the sampler's hidden states, logits, and routing decisions in the trainer's forward pass to better approximate the sampler's gradient. Across tasks and model scales, we show that Sampler Replay stabilizes training und",
+   "tags": "training,optimization",
+   "area": "training",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.65,
+   "why": "Optimizes the sampler instead of the trainer to mitigate train-inference mismatch in reinforcement learning with verifiable rewards."
+  },
+  {
+   "title": "Scaling Mixture-of-Experts Image Generators with Better Representations",
+   "url": "https://arxiv.org/abs/2611.41781",
+   "source": "hf:papers",
+   "published_date": "2026-11-30T00:00:00",
+   "summary": "Grounding sparse mixture-of-experts visual generators in pretrained visual representations overcomes a sparsity ceiling, improving image generation quality and efficiency.\n\nKeywords: sparse mixture-of-experts (MoE), top-K routing, routing collapse, Sparsity Ceiling, Repr-MoE, denoiser, frozen vision encoder, semantic latent space, multi-head latent experts, MuonH optimizer, FID, FLOPs, PixelDiT, RAE, text-to-image generation, pixel-space models, latent-space models, GenEval, DPG, Qwen-Image-Bench (QBench)",
+   "tags": "architecture,optimization,multimodal",
+   "area": "architecture",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.6,
+   "why": "It grounds sparse mixture-of-experts image generators in frozen vision representations to break past the routing sparsity ceiling."
+  },
+  {
+   "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
+   "url": "https://arxiv.org/abs/2611.41722",
+   "source": "hf:papers",
+   "published_date": "2026-11-30T00:00:00",
+   "summary": "A framework stabilizes streaming 3D reconstruction by refining historical caches with future observations and anchoring poses to causal prefixes instead of the initial frame.\n\nKeywords: streaming 3D reconstruction, causal attention, KV-caching, feedforward models, lookahead-augmented attention mechanism, frame-equivariant architecture, relative-pose supervision, causal prefixes, strictly causal inference schedule",
+   "tags": "architecture,attention,inference",
+   "area": "architecture",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.5,
+   "why": "Refining historical KV-caches with future lookahead attention stabilizes streaming 3D reconstruction."
+  },
+  {
+   "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+   "url": "https://arxiv.org/abs/2611.41506",
+   "source": "hf:papers",
+   "published_date": "2026-11-30T00:00:00",
+   "summary": "A variational autoencoder is tuned end-to-end by matching a trainable diffusion transformer's features to guidance-enhanced features from a frozen pretrained diffusion transformer, improving image generation quality and scalability.\n\nKeywords: pretrained visual encoders, DINO, latent spaces, diffusion modeling, diffusion transformers (DiTs), VAE tuning, classifier-free guidance (CFG), internal DiT features, representation alignment, GuaVAE, end-to-end VAE tuning, VAE encoder, generation-friendly latent space, trainable DiT, CFG-enhanced features, frozen pretrained DiT, alignment loss, backpropagation, DiT backbone sizes, DINO-supervised VAEs, diffusion representations, scalable supervision, gFID, self-contained representation alignment, DINO-guided REPA",
+   "tags": "training,architecture",
+   "area": "training",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.7,
+   "why": "Tunes VAEs end-to-end by matching features to guidance-enhanced diffusion transformer representations, improving latent space quality."
+  },
+  {
+   "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+   "url": "https://arxiv.org/abs/2611.41420",
+   "source": "hf:papers",
+   "published_date": "2026-11-30T00:00:00",
+   "summary": "Suffix-Compatibility Estimation provides local rewards for summaries in compaction-integrated agentic reinforcement learning by comparing action likelihoods under original and compacted contexts, mitigating cold-start credit assignment.\n\nKeywords: LLM-based agents, agentic reinforcement learning, context compaction, context window, sparse outcome rewards, credit assignment, cold-start problem, deferred summarization, compatibility scoring, local reward, summarization pattern, Suffix-Compatibility Estimation (SuffiCE)",
+   "tags": "training,post-training,llm",
+   "area": "training",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.5,
+   "why": "It uses Suffix-Compatibility Estimation to generate local rewards for compacted contexts in agentic RL, solving sparse reward credit assignment."
+  },
+  {
+   "title": "WorldCompiler: Learn What the View Shows, Execute How the World Changes",
+   "url": "https://arxiv.org/abs/2611.41237",
+   "source": "hf:papers",
+   "published_date": "2026-11-30T00:00:00",
+   "summary": "Streaming video understanding is improved by decoupling visual observation from typed world-state updates and applying them through a compiler with explicit temporal laws, yielding state-of-the-art results on multiple streaming benchmarks.\n\nKeywords: streaming video models, vision-language model, WorldCompiler, typed update, persistent world state, temporal laws, transition entanglement, direct-answer supervision, frozen system, StreamingBench, OVO-Bench, OST-Bench",
+   "tags": "architecture,inference",
+   "area": "architecture",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.5,
+   "why": "Decoupling visual observation from typed world-state updates via a compiler improves streaming video understanding."
+  },
+  {
    "title": "Tracing LLM Bias across Training: an Empirical Study on Bias Emergence, Training Configurations, and Mechanisms",
    "url": "https://arxiv.org/abs/2611.41054",
    "source": "hf:papers",
@@ -596,6 +884,42 @@
    "first_seen": "2026-12-01T07:31:22",
    "importance": 0.65,
    "why": "Empirical analysis reveals social biases emerge early in pre-training and remain stable, proving pre-training is the sole leverage point for debiasing."
+  },
+  {
+   "title": "Will It Render? Learned Attention Steering for Object Presence in Text-to-Video",
+   "url": "https://arxiv.org/abs/2611.40949",
+   "source": "hf:papers",
+   "published_date": "2026-11-30T00:00:00",
+   "summary": "AttnSteer learns to predict object rendering from intermediate cross-attention and uses differentiable objectives to steer text-to-video diffusion latents, improving object presence and temporal control without retraining the generator.\n\nKeywords: text-to-video diffusion models, diffusion latents, cross-attention maps, attention steering, AttnSteer, learned attention-steering model, intermediate cross-attention, generator trajectories, detector labels, differentiable objectives, frame-level temporal control, all-object accuracy, temporal specificity, LTX-2, Wan2.1, CogVideoX",
+   "tags": "inference,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.7,
+   "why": "Uses differentiable objectives on intermediate cross-attention maps to steer diffusion latents without generator retraining."
+  },
+  {
+   "title": "MLLM-as-an-Annotator: Online Video Annotation for On-Policy Self Distillation",
+   "url": "https://arxiv.org/abs/2611.40814",
+   "source": "hf:papers",
+   "published_date": "2026-11-30T00:00:00",
+   "summary": "On-policy self-distillation (OPSD) post-trains a model with token-level supervision from the model itself. However, the model serves as the teacher only when given privileged information from human-annotations. These annotations are costly for video and are fixed before training, so the student continues to train on questions that are already answered correctly. We propose MLLM-as-an-Annotator, an online data generation loop in which a multimodal large language model (MLLM) annotates raw videos at every training step. The MLLM annotator generates questions, pseudo-answers, and privileged information, which replace the human annotations that OPSD requires. The student and the MLLM annotator form a closed loop: the student is trained on the generated annotations, and the MLLM annotator is trained on feedback from the current student. Without any human annotation, our method improves Qwen3-VL-4B by 3.7 points on average across 10 video benchmarks, achieves the best results on all of them.",
+   "tags": "training,post-training,multimodal",
+   "area": "training",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.4,
+   "why": "It replaces static human video annotations with online model-generated supervision to prevent training on already mastered questions during self-distillation."
+  },
+  {
+   "title": "VaRL: Value-assisted Reinforcement Learning for Diffusion Post-Training",
+   "url": "https://arxiv.org/abs/2611.40610",
+   "source": "hf:papers",
+   "published_date": "2026-11-30T00:00:00",
+   "summary": "Group-wise post-training is widely used to align diffusion models, yet treating rewards purely as scalar weights without differentiating through the sampler makes optimization indirect and sample-inefficient. Direct reward-gradient methods such as ReFL, DRaFT-LV, DRTune, and LeapAlign improve efficiency by backpropagating differentiable rewards, but rely on truncated or partially detached surrogate paths that deviate from multi-step inference; consequently, increasing reward along the surrogate path does not guarantee higher quality on full inference rollouts. We propose Value-assisted Reinforcement Learning (VaRL), an on-policy endpoint-distillation framework that learns a differentiable approximation to the current policy's remaining denoising trajectory. In each round, a frozen snapshot of the current policy generates complete trajectories, from which a student velocity model learns scheduler-consistent endpoint predictions at intermediate states. The policy is then updated through ",
+   "tags": "training,post-training,optimization",
+   "area": "training",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.5,
+   "why": "It enables differentiable reward-gradient backpropagation through diffusion samplers to eliminate surrogate approximations during alignment."
   },
   {
    "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
@@ -610,6 +934,42 @@
    "why": "FRONTIERSD uses local self-distillation with hindsight rules on localized agent error frontiers to overcome long-horizon reasoning bottlenecks."
   },
   {
+   "title": "Clipstral: Image, Video, and Multilingual Text Embedder",
+   "url": "https://arxiv.org/abs/2611.40240",
+   "source": "hf:papers",
+   "published_date": "2026-11-30T00:00:00",
+   "summary": "Embedding images, videos and text in a shared space enables retrieval, curation and zero-shot classification over large media collections. Real collections are heterogeneous, with images and videos across a wide range of resolutions and descriptions that can be long and multilingual. Yet, no compact open model excels at both retrieval and classification across this full range. We introduce Clipstral, a 1.2B open-weight dual encoder built for this setting. The vision tower is a vision transformer that can process images at their native resolution and aspect ratio, and extends to video through a lightweight spatio-temporal encoder that attends jointly to the patch tokens of all frames; the text tower embeds text of any length in many languages. Under one zero-shot protocol covering 37 image and video benchmarks at four resolutions, we compare Clipstral with 13 open-weight encoders up to 4B parameters. Clipstral is the strongest image and video retriever, leading on long-caption and multi",
+   "tags": "multimodal",
+   "area": "new-models",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.65,
+   "why": "Introduces a compact open embedding model supporting heterogeneous multi-resolution images, videos, and multilingual text."
+  },
+  {
+   "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
+   "url": "https://arxiv.org/abs/2611.35793",
+   "source": "hf:papers",
+   "published_date": "2026-11-30T00:00:00",
+   "summary": "Test-time training (TTT) equips vision-language-action (VLA) policies with episodic memory by adapting fast weights online. However, training one flat state end to end with the action loss can overwrite early cues, leaves retention unsupervised, and forces slow sequential optimization. We present Mem-TTT, a plug-in, self-supervised multimodal memory bank for pretrained VLAs. Parallel visual and action streams write frozen-VLM tokens and executed action chunks into bounded short-window fast-weight encoders, then recursively fold completed windows into a hierarchical merge tree in logarithmic depth. Supervised via timestamped recall to reconstruct past visual features and actions from raw demonstrations, memory learning decouples from policy control, unlocking exact offline causal caching and 7.1times faster policy optimization steps via near-zero-initialized gated adapters. Across VLA backbones, Mem-TTT boosts GR00T N1.7 on RMBench from 23.4% to 79.9%, nearly doubles π_{0.5} success on ",
+   "tags": "training,multimodal",
+   "area": "training",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.4,
+   "why": "It introduces a parallel visual and action memory bank using test-time training for vision-language-action policies to avoid catastrophic forgetting."
+  },
+  {
+   "title": "Measure Then Revise: Budgeted Compute Routers From a Harness Self-Improvement Loop",
+   "url": "https://arxiv.org/abs/2611.39968",
+   "source": "hf:papers",
+   "published_date": "2026-11-29T00:00:00",
+   "summary": "Automated harness self-improvement for frozen language models can fail to generalize and exceed token budgets, but a measure-then-revise method that uses measured token consumption to adjust compute routers improves held-out performance and reduces budget violations.\n\nKeywords: frozen language model, harness self-improvement, prompt guidelines, execution guards, Python-based compute routers, reasoning effort, proposer models, executor output-token budget, measure-then-revise, token consumption, reasoning level, budget violations, search-only selection, held-out gains, discard-and-resample, uniform-effort baselines, compute allocators, automated harness evolution, uniform medium effort, weight training, τ-bench, GLM-5.3",
+   "tags": "inference,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.6,
+   "why": "Employs empirical token consumption measurements to dynamically adjust Python compute routers and enforce inference budgets."
+  },
+  {
    "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model",
    "url": "https://arxiv.org/abs/2611.39858",
    "source": "hf:papers",
@@ -622,6 +982,42 @@
    "why": "Weight-space programming yields closed-form weight edits for specific tasks, demonstrating direct algebraic manipulation of model weights."
   },
   {
+   "title": "RAR^2: Reliability-Aware Rubrics as Rewards for Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2611.39795",
+   "source": "hf:papers",
+   "published_date": "2026-11-29T00:00:00",
+   "summary": "Reliability-Aware Rubrics as Rewards improves reinforcement learning by filtering unstable rubric judgments and using stable, discriminative signals to guide policy learning.\n\nKeywords: LLMs, reinforcement learning, rubric-based evaluation, Rubrics as Rewards (RaR), reward signals, policy-generated responses, policy learning, within-response variance, between-response variance, Beta-Binomial random-effects model, reliability gate, judge reasoning-effort settings, judge models, RAR^2",
+   "tags": "training,post-training",
+   "area": "training",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.7,
+   "why": "Filters unstable rubric judgments using Beta-Binomial variance modeling to provide reliable reinforcement learning reward signals."
+  },
+  {
+   "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
+   "url": "https://arxiv.org/abs/2611.39694",
+   "source": "hf:papers",
+   "published_date": "2026-11-29T00:00:00",
+   "summary": "Looped Transformers scale computational depth at a fixed parameter count, yet their key--value (KV) cache grows linearly with recursion depth under standard attention. Because recursions process the same sequence, their KV representations may encode shared and recursion-specific information. By learning memory-sharing policies during pretraining, we find that under simulated storage pressure, early KV representations are broadly reused while intermediate representations remain useful. This motivates separating KV representations into a shared base and compact stage-specific latents. Extending base sharing across physical layers improves model quality while reducing KV storage. We propose Token-Anchored Latent Attention (TALA), which derives a single base latent from each token's initial representation, shares it across all layers and recursions, and complements it with compact stage latents. Each physical layer decodes the base and current stage into keys and values and adds them befor",
+   "tags": "architecture,attention,inference",
+   "area": "architecture",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.8,
+   "why": "Learns memory-sharing policies across recursion depths in looped transformers to break linear KV cache scaling bottlenecks."
+  },
+  {
+   "title": "Omni-modal Compression can be Surprisingly Simple",
+   "url": "https://arxiv.org/abs/2611.39519",
+   "source": "hf:papers",
+   "published_date": "2026-11-29T00:00:00",
+   "summary": "A training-free token compression framework for omni-modal large language models reduces inference overhead by selecting salient, diverse tokens with question-attention guidance, achieving practical speedups while matching or surpassing existing compression methods on audio-visual tasks.\n\nKeywords: Omni-modal large language models (OLLMs), audio-visual clips, inference overhead, token compression, key-frame selection, cross-modal token pairing, scoring passes, attention saliency, Simple Omni Compression (SOC), training-free framework, token budgets, uniform token budget allocation, salient and diverse tokens, question-token attention, middle-layer visual context refinement, Triton kernels, vLLM, audio-visual question answering, long-form generation, multi-turn dialogue, token retention ratios, aggressive compression, inference speedup, LongShOT, 30B-A3B model, uncompressed model",
+   "tags": "inference,compression,attention,multimodal",
+   "area": "inference-methods",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.5,
+   "why": "It uses question-attention guidance for training-free token compression in omni-modal models to cut inference overhead."
+  },
+  {
    "title": "SE-JEPA: Self-Evolving Latent World Models",
    "url": "https://arxiv.org/abs/2611.39434",
    "source": "hf:papers",
@@ -632,6 +1028,18 @@
    "first_seen": "2026-12-01T07:31:22",
    "importance": 0.7,
    "why": "De-coupling fast within-episode adaptation from cross-episode learning enables continuous world model adaptation without weight inheritance issues."
+  },
+  {
+   "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
+   "url": "https://arxiv.org/abs/2611.39353",
+   "source": "hf:papers",
+   "published_date": "2026-11-29T00:00:00",
+   "summary": "Visual latent reasoning uses continuous hidden states as intermediate representations and has shown promising gains on multimodal tasks. However, existing systems rely on untested assumptions about where latent states should be extracted, whether they need to change across steps, and what information the model can utilize from them. We systematically examine these assumptions across the three stages of a latent state's lifecycle: formation, evolution, and readout. Specifically, we find that (1) during formation, earlier decoder layers retain stronger visual alignment and often outperform the default final layer as state sources; (2) during evolution, cross-step state variation is not required, whereas preserving visual focus improves accuracy even as state diversity decreases; and (3) during readout, task information is retained in latent states yet underutilized for answer prediction, creating a critical bottleneck alongside visual recovery. Guided by these findings, we propose a unif",
+   "tags": "architecture,multimodal",
+   "area": "architecture",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.5,
+   "why": "Systematic extraction analysis of continuous hidden states clarifies intermediate representations in visual latent reasoning."
   },
   {
    "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
@@ -1546,6 +1954,18 @@
    "why": "Applies spatial autoregressive generation and hierarchical positional encoding to panorama stitching."
   },
   {
+   "title": "Granite Docling V2: Technical Report",
+   "url": "https://arxiv.org/abs/2611.37727",
+   "source": "hf:papers",
+   "published_date": "2026-11-27T00:00:00",
+   "summary": "Two compact vision-language models convert document page images into a structured markup language that preserves element type, position, and reading order, using multi-stage training and reinforcement learning with verifiable rewards.\n\nKeywords: vision-language models, DocLang, compact tokenization, vision-language alignment, document pre-training, resolution and context curriculum, supervised fine-tuning, reinforcement learning with verifiable rewards, pruning, distillation, density router, vision tokens, element-level credit assignment, prefix-conditioned rollouts, validity gate",
+   "tags": "multimodal,training",
+   "area": "new-models",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.7,
+   "why": "Uses multi-stage training and verified reinforcement learning to build compact document conversion vision-language models."
+  },
+  {
    "title": "Native Scalable Memory Models with Transformers",
    "url": "https://arxiv.org/abs/2611.37432",
    "source": "hf:papers",
@@ -1556,6 +1976,30 @@
    "first_seen": "2026-12-01T07:31:22",
    "importance": 0.6,
    "why": "A hierarchical recurrent memory mechanism allows vision transformers to maintain persistent state independently."
+  },
+  {
+   "title": "RELAY: Readout-Driven Early Stopping and Visual Relay for Multimodal Multi-Agent Reasoning",
+   "url": "https://arxiv.org/abs/2611.37149",
+   "source": "hf:papers",
+   "published_date": "2026-11-27T00:00:00",
+   "summary": "RELAY, a training-free early-stopping framework for multimodal multi-agent reasoning, uses confidence-based readout to stop easy questions early and resets context with cropped visual regions for hard questions, improving accuracy and reducing token cost.\n\nKeywords: vision-language models (VLMs), multi-agent collaboration, test-time paradigm, multimodal multi-agent reasoning, training-free early-stopping, Readout-Driven Early Stopping, Context-Reset Visual Relay, verification agent, visual relay, context reset, LatentMAS, Qwen3-VL-8B, MMStar, MathVista, WeMath",
+   "tags": "inference,multimodal,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.65,
+   "why": "Applies confidence-based early stopping and visual cropping to multi-agent vision-language reasoning, reducing token consumption."
+  },
+  {
+   "title": "Rattan: Growing Meshes with Structured Discrete Flows",
+   "url": "https://arxiv.org/abs/2611.36991",
+   "source": "hf:papers",
+   "published_date": "2026-11-27T00:00:00",
+   "summary": "Rattan is a continuous-time Markov chain framework that natively generates unstructured meshes through progressive discrete structural transitions, using Octree Flow and Edge Flow to adaptively resolve variable-cardinality vertices and sparse connectivity, and it outperforms prior methods while training faster and generalizing to single-image-to-mesh generation.\n\nKeywords: continuous-time Markov chain (CTMC), unstructured meshes, vertex sets, combinatorial connectivity, autoregressive models, latent diffusion models, autoencoders, continuous latent spaces, progressive discrete structural transitions, parallelizable mesh generation, serialization, learned latents, Octree Flow, Edge Flow, variable-cardinality vertices, sparse connectivity, point-cloud-conditioned benchmarks, dense meshes, compact artistic meshes, single-image-to-mesh generation, geometric and topological quality, variable-cardinality structures, discrete transitions",
+   "tags": "architecture,optimization",
+   "area": "architecture",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.6,
+   "why": "Using a continuous-time Markov chain framework natively generates unstructured meshes via progressive discrete structural transitions."
   },
   {
    "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
@@ -1664,6 +2108,18 @@
    "why": "Latent alignment tokenizers improve audio-visual generation media representation compactness for flow matching."
   },
   {
+   "title": "IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation",
+   "url": "https://arxiv.org/abs/2611.36487",
+   "source": "hf:papers",
+   "published_date": "2026-11-26T00:00:00",
+   "summary": "A multi-signal benchmark and a reward model are developed to evaluate and select high-quality research ideas generated by large language models, improving downstream best-of-N selection.\n\nKeywords: large language model (LLM), reward modeling, reward models, preference data, reward scores, pairwise accuracy, review-grounded split, impact-grounded split, IdeaRewardBench, IdeaReward, preference pairs, test-time best-of-N idea selection",
+   "tags": "training,post-training,llm",
+   "area": "training",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.65,
+   "why": "Constructs multi-signal reward models specifically to evaluate and select research ideas generated by large language models."
+  },
+  {
    "title": "Ternix: Learning and Deploying Ternary Language Models with Shared Scaling",
    "url": "https://arxiv.org/abs/2611.36480",
    "source": "hf:papers",
@@ -1722,6 +2178,54 @@
    "first_seen": "2026-11-30T16:36:17",
    "importance": 0.5,
    "why": "Combines goal-driven and event-driven memories via gated layers to maintain long-horizon action consistency."
+  },
+  {
+   "title": "SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches",
+   "url": "https://arxiv.org/abs/2611.35534",
+   "source": "hf:papers",
+   "published_date": "2026-11-26T00:00:00",
+   "summary": "Recent speculative-decoding drafters such as EAGLE-3 and DFlash learn from the hidden states of the target model. Offline training computes and caches these hidden states once, and therefore needs 2-3x less GPU time than online training, which recomputes the hidden states at every step. For a standard training corpus, however, the BF16 cache takes 34-55 TB and does not fit on the local disk of an 8-GPU node. The cache can be compressed with methods developed for KV caches, but quantizers that spread bits equally across dimensions substantially shorten the acceptance length of the drafter. We trace this loss to two properties of the cache. First, as in a KV cache, 99% of the variance of target hidden states lies in 32% of the principal components, and compression must therefore allocate bits by variance. Second, unlike a KV cache, the cache is training data: the drafter learns without the low-variance components but receives the full hidden states at serving, causing a train-serve misma",
+   "tags": "inference,compression,systems",
+   "area": "inference-engines",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.75,
+   "why": "Compresses hidden-state caches to fit massive speculative decoding training corpora onto local disk storage constraints."
+  },
+  {
+   "title": "Endogenous Forgetting in RL Post-Training",
+   "url": "https://arxiv.org/abs/2611.35529",
+   "source": "hf:papers",
+   "published_date": "2026-11-26T00:00:00",
+   "summary": "Endogenous forgetting in on-policy reinforcement learning for LLM post-training is identified as a scaling barrier, and replaying successful trajectories mitigates it by reducing forgetting and improving solution coverage.\n\nKeywords: reinforcement learning, LLM post-training, on-policy RL, endogenous forgetting, non-stationarity, effective data distribution, successful traces, supervised learning, temporal order, shuffled order, successful-trajectory replay, reasoning tasks, model families, prompt-level performance oscillations, pass@1, solution coverage",
+   "tags": "training,post-training,llm",
+   "area": "training",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.6,
+   "why": "It identifies endogenous forgetting caused by non-stationarity in on-line LLM reinforcement learning and uses trajectory replay to stabilize scaling."
+  },
+  {
+   "title": "DuoEdit: A Unified Local Video Editing Model Learning Only Two Primitive Operators",
+   "url": "https://arxiv.org/abs/2611.35509",
+   "source": "hf:papers",
+   "published_date": "2026-11-26T00:00:00",
+   "summary": "DuoEdit is a unified local video editing model that learns removal and insertion primitives to enable zero-shot compositional multi-subject edits with precise spatial control by decoupling appearance from spatial guidance and routing references via shared subject IDs.\n\nKeywords: local video editing, compositional editing, removal and insertion primitives, unified local video editing model, independent conditions, zero-shot, single inference run, unaligned appearance references, persistent context, diffusion, decoupled appearance and spatial guidance, target box trajectory, shared subject IDs, spatial control, unified video editing models, sequential editing baselines",
+   "tags": "architecture,multimodal",
+   "area": "architecture",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.4,
+   "why": "Decoupling appearance from spatial guidance via removal and insertion primitives enables zero-shot local video editing."
+  },
+  {
+   "title": "Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs",
+   "url": "https://arxiv.org/abs/2611.35456",
+   "source": "hf:papers",
+   "published_date": "2026-11-26T00:00:00",
+   "summary": "A training-free adaptive-fidelity memory stores visual tokens as nested bitstreams and jointly allocates storage across frames, tokens, and precision, allowing streaming vision-language models to match full-precision accuracy with far less storage.\n\nKeywords: streaming VLM, visual tokens, feature dimension, adaptive-fidelity memory, nested bitstreams, bitstream prefixes, price per bit, prefill context budget, full-precision visual tokens, visual-memory baselines, long-term visual memory, temporal coverage, representation fidelity",
+   "tags": "inference,compression,multimodal",
+   "area": "inference-methods",
+   "first_seen": "2026-12-02T08:30:21",
+   "importance": 0.75,
+   "why": "Allocates storage across nested bitstreams for streaming VLM visual tokens, reducing memory footprint without accuracy loss."
   },
   {
    "title": "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing",
@@ -52335,53 +52839,6 @@
    "first_seen": "2026-08-04T12:20:27",
    "importance": 0.2,
    "why": "Technical overview of batching strategies in LLM serving architectures."
-  },
-  {
-   "title": "Kimi K3, The Manos, The Mythos, The Legendos",
-   "url": "https://newsletter.semianalysis.com/p/kimi-k3-the-manos-the-mythos-the",
-   "source": "rss:SemiAnalysis",
-   "published_date": "2026-08-03T19:42:30",
-   "summary": "Kimi K3&#8217;s architecture: compressed memory, attention across depth, latent expert routing, and the inference performance",
-   "tags": "architecture,attention,inference",
-   "area": "architecture",
-   "first_seen": "2026-08-03T19:42:30",
-   "importance": 0.6,
-   "why": "Combines compressed memory, cross-depth attention, and latent routing to alter inference efficiency."
-  },
-  {
-   "title": "NVIDIA Vera Storage Benchmarks: Faster Encryption, Compression, Integrity Checking, and Recovery for AI-Native Storage",
-   "url": "https://developer.nvidia.com/blog/nvidia-vera-storage-benchmarks-faster-encryption-compression-integrity-checking-and-recovery-for-ai-native-storage",
-   "source": "rss:NVIDIA Developer Blog",
-   "published_date": "2026-08-03T16:00:00",
-   "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/07/image3-16-768x432.png\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"image3\" width=\"768\" />Storage is an active part of every agentic AI workflow. As agents retrieve enterprise knowledge, access persistent memory, reuse key-value (KV) cache data,...",
-   "tags": "systems,inference",
-   "area": "inference-engines",
-   "first_seen": "2026-10-14T15:43:22",
-   "importance": 0.4,
-   "why": "Accelerated cryptographic and compression primitives reduce latency for KV cache retrieval and persistent agent memory."
-  },
-  {
-   "title": "How to Run Isolated Tenant Kubernetes Clusters on Shared GPU Infrastructure",
-   "url": "https://developer.nvidia.com/blog/how-to-run-isolated-tenant-kubernetes-clusters-on-shared-gpu-infrastructure",
-   "source": "rss:NVIDIA Developer Blog",
-   "published_date": "2026-08-03T16:00:00",
-   "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/07/kai-scheduler-representation-768x432.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"kai-scheduler-representation\" width=\"768\" />Running a dedicated Kubernetes cluster per team often results in more isolation than an organization requires. While one cluster can be successfully shared...",
-   "tags": "systems,serving",
-   "area": "inference-engines",
-   "first_seen": "2026-10-14T15:43:22",
-   "importance": 0.4,
-   "why": "Multi-tenant GPU scheduling via isolated Kubernetes clusters improves resource utilization without cross-tenant interference."
-  },
-  {
-   "title": "Introducing our Artifacts Hub and Adoption Dashboard",
-   "url": "https://www.interconnects.ai/p/introducing-our-artifacts-hub-and",
-   "source": "rss:Interconnects",
-   "published_date": "2026-08-03T14:03:08",
-   "summary": "Scaling our curation and measurement of the open ecosystem.",
-   "tags": "",
-   "area": "other",
-   "first_seen": "2026-08-03T14:03:08",
-   "importance": 0.0
   }
  ]
 }

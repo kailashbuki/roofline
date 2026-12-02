@@ -1,7 +1,54 @@
 {
  "month": "2026-08",
- "count": 7,
+ "count": 11,
  "articles": [
+  {
+   "title": "Kimi K3, The Manos, The Mythos, The Legendos",
+   "url": "https://newsletter.semianalysis.com/p/kimi-k3-the-manos-the-mythos-the",
+   "source": "rss:SemiAnalysis",
+   "published_date": "2026-08-03T19:42:30",
+   "summary": "Kimi K3&#8217;s architecture: compressed memory, attention across depth, latent expert routing, and the inference performance",
+   "tags": "architecture,attention,inference",
+   "area": "architecture",
+   "first_seen": "2026-08-03T19:42:30",
+   "importance": 0.6,
+   "why": "Combines compressed memory, cross-depth attention, and latent routing to alter inference efficiency."
+  },
+  {
+   "title": "NVIDIA Vera Storage Benchmarks: Faster Encryption, Compression, Integrity Checking, and Recovery for AI-Native Storage",
+   "url": "https://developer.nvidia.com/blog/nvidia-vera-storage-benchmarks-faster-encryption-compression-integrity-checking-and-recovery-for-ai-native-storage",
+   "source": "rss:NVIDIA Developer Blog",
+   "published_date": "2026-08-03T16:00:00",
+   "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/07/image3-16-768x432.png\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"image3\" width=\"768\" />Storage is an active part of every agentic AI workflow. As agents retrieve enterprise knowledge, access persistent memory, reuse key-value (KV) cache data,...",
+   "tags": "systems,inference",
+   "area": "inference-engines",
+   "first_seen": "2026-10-14T15:43:22",
+   "importance": 0.4,
+   "why": "Accelerated cryptographic and compression primitives reduce latency for KV cache retrieval and persistent agent memory."
+  },
+  {
+   "title": "How to Run Isolated Tenant Kubernetes Clusters on Shared GPU Infrastructure",
+   "url": "https://developer.nvidia.com/blog/how-to-run-isolated-tenant-kubernetes-clusters-on-shared-gpu-infrastructure",
+   "source": "rss:NVIDIA Developer Blog",
+   "published_date": "2026-08-03T16:00:00",
+   "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/07/kai-scheduler-representation-768x432.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"kai-scheduler-representation\" width=\"768\" />Running a dedicated Kubernetes cluster per team often results in more isolation than an organization requires. While one cluster can be successfully shared...",
+   "tags": "systems,serving",
+   "area": "inference-engines",
+   "first_seen": "2026-10-14T15:43:22",
+   "importance": 0.4,
+   "why": "Multi-tenant GPU scheduling via isolated Kubernetes clusters improves resource utilization without cross-tenant interference."
+  },
+  {
+   "title": "Introducing our Artifacts Hub and Adoption Dashboard",
+   "url": "https://www.interconnects.ai/p/introducing-our-artifacts-hub-and",
+   "source": "rss:Interconnects",
+   "published_date": "2026-08-03T14:03:08",
+   "summary": "Scaling our curation and measurement of the open ecosystem.",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2026-08-03T14:03:08",
+   "importance": 0.0
+  },
   {
    "title": "Run MiniMax-H3 Locally with SGLang Diffusion on 2× RTX 5090s or 1× RTX Pro 6000",
    "url": "https://twitter.com/lmsysorg/status/2084110114022396018",
