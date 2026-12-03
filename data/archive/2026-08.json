@@ -1,7 +1,90 @@
 {
  "month": "2026-08",
- "count": 11,
+ "count": 18,
  "articles": [
+  {
+   "title": "Mach-1 Additive, a 35B model that can inference without multiplying",
+   "url": "https://xcancel.com/antibot/captcha",
+   "source": "hackernews",
+   "published_date": "2026-08-05T10:05:58",
+   "summary": "3 points, 1 comments on HackerNews",
+   "tags": "architecture,optimization",
+   "area": "architecture",
+   "first_seen": "2026-08-05T10:05:58",
+   "importance": 0.7,
+   "why": "Eliminates multipliers in a 35B model architecture, offering potential hardware efficiency gains."
+  },
+  {
+   "title": "Building a Rust Inference Engine That Matches Llama.cpp",
+   "url": "https://www.fratepietro.com/2026/ferrox-rust-gguf-inference-engine",
+   "source": "hackernews",
+   "published_date": "2026-08-05T09:00:07",
+   "summary": "23 points, 41 comments on HackerNews",
+   "tags": "inference,systems",
+   "area": "inference-engines",
+   "first_seen": "2026-08-05T09:00:07",
+   "importance": 0.4,
+   "why": "Rust implementation matches established C++ runtimes for local model execution."
+  },
+  {
+   "title": "You Have To Ask Me Nicely",
+   "url": "https://www.airealist.ai/p/you-have-to-ask-me-nicely",
+   "source": "airealist",
+   "published_date": "2026-08-04T17:44:12",
+   "summary": "OVH told Canada how to get the data it refused to hand over. On August 18, the European Union stops making the argument OVH is making in court.",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2026-08-04T17:44:12",
+   "importance": 0.0
+  },
+  {
+   "title": "Beyond VLAs: How World Action Models Reshape Robot Manipulation",
+   "url": "https://developer.nvidia.com/blog/beyond-vlas-how-world-action-models-reshape-robot-manipulation",
+   "source": "rss:NVIDIA Developer Blog",
+   "published_date": "2026-08-04T16:00:00",
+   "summary": "<img alt=\"A GIF of a robot following directions” with a description of the actual robot, task, objects, and motion shown.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"338\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/07/Cosmos-World-Models-Robot.gif\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"Cosmos-World-Models-Robot\" width=\"600\" />A central challenge in robotics is building policies that generalize beyond the demonstrations they’re trained on. A policy that succeeds in a training scene...",
+   "tags": "architecture,multimodal",
+   "area": "architecture",
+   "first_seen": "2026-10-14T15:43:22",
+   "importance": 0.5,
+   "why": "World action models replace traditional vision-language-action architectures to improve multi-step robot manipulation."
+  },
+  {
+   "title": "Generate Trajectories, Reasoning Traces, and Auto-Labels with NVIDIA Alpamayo 2 Super",
+   "url": "https://developer.nvidia.com/blog/generate-trajectories-reasoning-traces-and-auto-labels-with-nvidia-alpamayo-2-super",
+   "source": "rss:NVIDIA Developer Blog",
+   "published_date": "2026-08-04T15:00:00",
+   "summary": "<img alt=\"A GIF showing autonomous driving.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"338\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/Alpamayo-2-Super-Traffic.gif\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"Alpamayo-2-Super-Traffic\" width=\"600\" />Autonomous vehicle (AV) development often relies on separate models for trajectory generation, high-level intent prediction, scene understanding, and data...",
+   "tags": "multimodal,architecture",
+   "area": "new-models",
+   "first_seen": "2026-10-14T15:43:22",
+   "importance": 0.4,
+   "why": "Unified multimodal architectures combine trajectory generation and reasoning traces into a single autonomous driving framework."
+  },
+  {
+   "title": "I built an LLM debugger for fine-tuning failures",
+   "url": "https://github.com/gradian-ai/gradian",
+   "source": "hackernews",
+   "published_date": "2026-08-04T13:27:56",
+   "summary": "3 points, 3 comments on HackerNews",
+   "tags": "post-training,optimization",
+   "area": "training",
+   "first_seen": "2026-08-04T13:27:56",
+   "importance": 0.4,
+   "why": "Diagnostic tooling addressing failure modes in model weight adaptation."
+  },
+  {
+   "title": "Static vs. Dynamic vs. Continuous Batching in LLM Inference",
+   "url": "https://machinelearningmastery.com/static-vs-dynamic-vs-continuous-batching-in-llm-inference",
+   "source": "hackernews",
+   "published_date": "2026-08-04T12:20:27",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "serving,inference",
+   "area": "inference-engines",
+   "first_seen": "2026-08-04T12:20:27",
+   "importance": 0.2,
+   "why": "Technical overview of batching strategies in LLM serving architectures."
+  },
   {
    "title": "Kimi K3, The Manos, The Mythos, The Legendos",
    "url": "https://newsletter.semianalysis.com/p/kimi-k3-the-manos-the-mythos-the",
