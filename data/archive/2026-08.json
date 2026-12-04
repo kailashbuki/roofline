@@ -1,7 +1,90 @@
 {
  "month": "2026-08",
- "count": 18,
+ "count": 25,
  "articles": [
+  {
+   "title": "A requiem for Optane, Intel's KV cache killer that could have lowered RAM prices",
+   "url": "https://www.theregister.com/storage/2026/07/29/a-requiem-for-optane-intels-kv-cache-killer-that-could-have-eased-the-ram-price-crunch/5280063",
+   "source": "hackernews",
+   "published_date": "2026-08-06T08:17:57",
+   "summary": "14 points, 0 comments on HackerNews",
+   "tags": "hardware,inference,optimization",
+   "area": "silicon",
+   "first_seen": "2026-08-06T08:17:57",
+   "importance": 0.7,
+   "why": "Analyzes the impact of discontinued non-volatile memory technology on KV cache capacity and hardware memory economics."
+  },
+  {
+   "title": "",
+   "url": "https://www.together.ai/blog/deepseek-v4-flash-0731-vs-gpt-5-6-luna-on-deepswe-cost-and-coding",
+   "source": "rss:Together.ai Blog",
+   "published_date": "2026-08-06T00:00:00",
+   "summary": "We ran 900 DeepSWE rollouts on DeepSeek-V4 Flash and GPT-5.6 Luna. Luna leads pass@1 by 14 points; DeepSeek delivers 4.8x the solves per dollar.",
+   "tags": "llm,benchmarks",
+   "area": "inference-methods",
+   "first_seen": "2026-08-06T00:00:00",
+   "importance": 0.5,
+   "why": "Compares agentic rollouts on frontier models, highlighting tradeoffs between raw capability and cost efficiency."
+  },
+  {
+   "title": "The Hidden Tax of Memory in Model Inference",
+   "url": "https://cuecloud.substack.com/p/the-hidden-tax-of-memory-in-model",
+   "source": "hackernews",
+   "published_date": "2026-08-05T22:01:03",
+   "summary": "7 points, 1 comments on HackerNews",
+   "tags": "inference,systems",
+   "area": "inference-methods",
+   "first_seen": "2026-08-05T22:01:03",
+   "importance": 0.3,
+   "why": "Analyzes memory bottlenecks inherent in autoregressive generation."
+  },
+  {
+   "title": "NVIDIA’s Vera Whitepaper Has a Thread Loose",
+   "url": "https://chipsandcheese.com/p/nvidias-vera-whitepaper-has-a-thread",
+   "source": "rss:Chips and Cheese",
+   "published_date": "2026-08-05T19:19:22",
+   "summary": "Hello you fine Internet folks,",
+   "tags": "hardware,architecture",
+   "area": "architecture",
+   "first_seen": "2026-08-05T19:19:22",
+   "importance": 0.6,
+   "why": "Identifies architectural edge cases and consistency issues in hardware specifications."
+  },
+  {
+   "title": "From Google Brain to Google Drain",
+   "url": "https://www.airealist.ai/p/from-google-brain-to-google-drain",
+   "source": "airealist",
+   "published_date": "2026-08-05T18:22:33",
+   "summary": "What six weeks of exits say about the model Google hasn&#8217;t shipped.",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2026-08-05T18:22:33",
+   "importance": 0.0
+  },
+  {
+   "title": "New 16T parameter model with a 4B token context window released",
+   "url": "https://huggingface.co/tsfrm/vacuum-16t",
+   "source": "hackernews",
+   "published_date": "2026-08-05T17:07:54",
+   "summary": "8 points, 4 comments on HackerNews",
+   "tags": "architecture,llm",
+   "area": "new-models",
+   "first_seen": "2026-08-05T17:07:54",
+   "importance": 0.6,
+   "why": "Extremely large context window handling for massive parameter scales presents novel architectural scaling challenges."
+  },
+  {
+   "title": "Show HN: ExANS – Lossless KV cache compression at 622 GB/s on H100",
+   "url": "https://www.theopenlake.com/blog/exans-lossless-gpu-compression-for-bf16-kv-cache",
+   "source": "hackernews",
+   "published_date": "2026-08-05T16:59:15",
+   "summary": "15 points, 0 comments on HackerNews",
+   "tags": "inference,compression,systems",
+   "area": "inference-engines",
+   "first_seen": "2026-08-05T16:59:15",
+   "importance": 0.6,
+   "why": "Achieves high-speed lossless KV cache compression on modern GPU hardware."
+  },
   {
    "title": "Mach-1 Additive, a 35B model that can inference without multiplying",
    "url": "https://xcancel.com/antibot/captcha",
