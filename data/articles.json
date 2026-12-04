@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04T09:08:41Z",
- "previous_generated_at": "2026-12-03T13:09:12Z",
+ "generated_at": "2026-12-04T19:38:36Z",
+ "previous_generated_at": "2026-12-04T09:08:41Z",
  "hot_days": 120,
- "count": 4581,
- "total_collected": 4944,
+ "count": 4592,
+ "total_collected": 4955,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -23,6 +23,42 @@
   "rss:Together.ai Blog"
  ],
  "articles": [
+  {
+   "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+   "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
+   "source": "rss:NVIDIA Developer Blog",
+   "published_date": "2026-12-04T17:49:23",
+   "summary": "<img alt=\"Green cube containing a neural network, surrounded by circular arrows and smaller cubes on a purple background.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2024/11/nim-microservices-fine-tuning-featured-768x432.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"nim-microservices-fine-tuning-featured\" width=\"768\" />When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
+   "tags": "serving,inference,optimization,llm",
+   "area": "inference-engines",
+   "first_seen": "2026-12-04T19:38:13",
+   "importance": 0.4,
+   "why": "Microservice fine-tuning integration yields double throughput for open models."
+  },
+  {
+   "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+   "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
+   "source": "rss:NVIDIA Developer Blog",
+   "published_date": "2026-12-04T16:00:00",
+   "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/hpc-for-dev-efficiency-tech-blog-sc26-social-1920x1080-5948212-768x432.jpeg\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"HPC for Dev - Promo Pack - Energy Efficiency Tech Blog - SC26\" width=\"768\" />In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...",
+   "tags": "training,systems,hardware,llm",
+   "area": "training",
+   "first_seen": "2026-12-04T19:38:13",
+   "importance": 0.4,
+   "why": "Quantifies scale efficiency via tensor flop utilization metrics for large clusters."
+  },
+  {
+   "title": "Computed Permutation Trellis Coding (CPTC): Near-Optimal Quantization",
+   "url": "https://arxiv.org/abs/2611.22019",
+   "source": "hackernews",
+   "published_date": "2026-12-04T09:34:33",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "quantization,compression",
+   "area": "inference-methods",
+   "first_seen": "2026-12-04T19:36:49",
+   "importance": 0.4,
+   "why": "Applies trellis coding to achieve near-optimal quantization bounds."
+  },
   {
    "title": "The Everything Store Now Sells Annapurna Silicon",
    "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
@@ -851,6 +887,54 @@
    "why": "Compresses VLM parameters below one billion to enable efficient edge device execution."
   },
   {
+   "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+   "url": "https://arxiv.org/abs/2612.06318",
+   "source": "hf:papers",
+   "published_date": "2026-12-03T00:00:00",
+   "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framework. We observe that the Adaptive Layer Normalization (AdaLN) modulation parameters exhibit a low-rank structure, enabling LiteCa to build a more compact cache representation with an adjustable rank for different memory budgets. We further introduce Test-Time Correction to improve generation quality without changing the original forecasting method. Experiments on recent DiT models show that LiteCa reduces feature-cache memory by 90-99% compared with module-level caching, while improving both infe",
+   "tags": "inference,optimization,attention",
+   "area": "inference-methods",
+   "first_seen": "2026-12-04T19:36:32",
+   "importance": 0.6,
+   "why": "Introduces compressed feature caching to reduce the memory footprint of temporal extrapolation in diffusion transformers."
+  },
+  {
+   "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+   "url": "https://arxiv.org/abs/2612.06310",
+   "source": "hf:papers",
+   "published_date": "2026-12-03T00:00:00",
+   "summary": "A training-free role-aware acceleration framework reduces computation for video editing by separately optimizing source and target token processing, improving quality-compute trade-offs up to 10x FLOPs reduction.\n\nKeywords: video editing models, pretrained video generation models, source tokens, target tokens, denoising steps, neighboring frames, feature caching, temporal token reduction, role-aware acceleration, training-free, compute budget, quality-compute trade-off, FLOPs",
+   "tags": "inference,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-04T19:36:32",
+   "importance": 0.6,
+   "why": "Achieves a ten-fold FLOPs reduction in video editing by splitting token processing between source and target roles."
+  },
+  {
+   "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+   "url": "https://arxiv.org/abs/2612.06090",
+   "source": "hf:papers",
+   "published_date": "2026-12-03T00:00:00",
+   "summary": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vision-language backbone, \\ours models long visual history, multimodal embodied reasoning, and discrete actions in a shared token space, paired with a lightweight flow-matching decoder for low-latency continuous control. Conditioned on historical frames, the backbone generates structured text reasoning over completed steps, scene state, and immediate subtasks, while modeling future images and actions in both forward and inverse orders to internalize physical dynamics and goal-directed planning. Trained on roughly 18,000 hours of robot demonstrations and three million multimodal question-answer pairs, a single checkpoint executes completely new manipulation tasks zero-shot on its pre-training robots, ARX-ACONE and ARX-LIFT2, across mostly unseen objects and randomized placements without task-s",
+   "tags": "multimodal,architecture",
+   "area": "new-models",
+   "first_seen": "2026-12-04T19:36:32",
+   "importance": 0.55,
+   "why": "Unifies multimodal history, reasoning, and discrete action tokens within a single autoregressive backbone paired with flow matching."
+  },
+  {
+   "title": "Probabilistic Transformers for Generative Models",
+   "url": "https://arxiv.org/abs/2612.05810",
+   "source": "hf:papers",
+   "published_date": "2026-12-03T00:00:00",
+   "summary": "Probabilistic Transformers model each token as a Gaussian and propagate token-level uncertainty through pretrained Transformer blocks, enabling controlled visual generation and improving results.\n\nKeywords: Transformers, deterministic token representations, token-level uncertainty, Probabilistic Transformers (ProbFormer), probabilistic token, Gaussian, variance, pretrained Transformer blocks, auxiliary state, uncertainty propagation, visual generation, image refinement, video refinement, image diversification, high-uncertainty regions, visible artifacts, localized instability, deterministic features",
+   "tags": "architecture,multimodal",
+   "area": "architecture",
+   "first_seen": "2026-12-04T19:36:32",
+   "importance": 0.65,
+   "why": "Propagates token-level Gaussian uncertainty through fixed transformer blocks to enable variance-aware generative visual outputs."
+  },
+  {
    "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
    "url": "https://arxiv.org/abs/2612.05524",
    "source": "hf:papers",
@@ -861,6 +945,18 @@
    "first_seen": "2026-12-04T09:07:33",
    "importance": 0.45,
    "why": "Applies distributional trajectory regression to jointly supervise trajectory and distribution in few-step video diffusion distillation."
+  },
+  {
+   "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+   "url": "https://arxiv.org/abs/2612.05210",
+   "source": "hf:papers",
+   "published_date": "2026-12-03T00:00:00",
+   "summary": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original model, i.e., the teacher, verify it. However, it treats the draft and the teacher as alternatives, ignoring that an accepted draft can still be improved and that a rejected one still carries useful information. To tackle this, we present SpecWAM, a draft-and-correct framework in which the draft and the frozen teacher produce every executed chunk together. A cache-aware draft student reads the teacher's cache and drafts the whole chunk in one pass. An in-batch check-and-redraw then noises the draft to a low and a high level and takes one teacher step on each in a single batched call: the low-noise copy corrects an accepted draft, and the high-noise copy redraws a rejected one. Only 3.3M LoRA parameters are train",
+   "tags": "inference,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-04T19:36:32",
+   "importance": 0.65,
+   "why": "Applies draft-and-correct speculative decoding to action chunks in world action models to bypass multi-step denoising bottlenecks."
   },
   {
    "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
@@ -1700,6 +1796,18 @@
    "first_seen": "2026-12-03T13:08:02",
    "importance": 0.5,
    "why": "It inserts a dimension bottleneck and progressive training into a frozen VLM to unify pixel-space generation and text understanding."
+  },
+  {
+   "title": "Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction",
+   "url": "https://arxiv.org/abs/2612.03183",
+   "source": "hf:papers",
+   "published_date": "2026-12-02T00:00:00",
+   "summary": "Gradient noise in large language model pretraining decreases with sequence length only up to a data-dependent critical length, beyond which longer sequences add context without reducing noise, shaping batch-size and sequence-length trade-offs.\n\nKeywords: LLM pre-training, gradient noise, batch size, sequence length, per-token term, token correlations, critical sequence length S*, next-token training, GPT models, AdamW, raw-gradient, validation loss, intra-document attention masking, regime-aware rule, document packing",
+   "tags": "training,llm,systems",
+   "area": "training",
+   "first_seen": "2026-12-04T19:36:32",
+   "importance": 0.7,
+   "why": "Defines a mathematical threshold beyond which longer training sequences cease to reduce gradient noise in language models."
   },
   {
    "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
@@ -2732,6 +2840,18 @@
    "why": "It uses Suffix-Compatibility Estimation to generate local rewards for compacted contexts in agentic RL, solving sparse reward credit assignment."
   },
   {
+   "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+   "url": "https://arxiv.org/abs/2611.41408",
+   "source": "hf:papers",
+   "published_date": "2026-11-30T00:00:00",
+   "summary": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time. Before any question arrives, they consolidate the video into compressed memory banks or structured graphs and lose details that later questions need. We instead defer this decision to read time. Programmatic Multimodal Memory (PMM) writes a multi-scale temporal memory of timestamped captions and transcripts once, without consolidation, and keeps it aligned with the raw video. Single-round retrieval misses much of the evidence, so a Root model reads this memory with code over multiple turns in a persistent Python REPL. Its programs filter records across days, query a frozen submodel in batches, and inspect raw frames on demand. The Root now decides what matters, yet small open-weight models struggle zero-shot to coordinate code search and frame inspection. We therefore train Qwen3.",
+   "tags": "inference,systems,multimodal",
+   "area": "inference-methods",
+   "first_seen": "2026-12-04T19:36:32",
+   "importance": 0.65,
+   "why": "Defers video memory consolidation to read time via programmatic code generation instead of pre-compressing video frames."
+  },
+  {
    "title": "WorldCompiler: Learn What the View Shows, Execute How the World Changes",
    "url": "https://arxiv.org/abs/2611.41237",
    "source": "hf:papers",
@@ -3006,6 +3126,18 @@
    "first_seen": "2026-11-29T13:58:01",
    "importance": 0.75,
    "why": "Streaming layer computations on reduced hardware footprints lowers VRAM requirements for fine-tuning MoEs."
+  },
+  {
+   "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+   "url": "https://arxiv.org/abs/2611.38866",
+   "source": "hf:papers",
+   "published_date": "2026-11-28T00:00:00",
+   "summary": "Reading coordinate digits as probability distributions lets vision-language models point in a single pass, improving accuracy and speed over generating coordinates token by token.\n\nKeywords: vision-language models, coordinate tokens, forward passes, decision model, grounding, digit prefixes, next-digit probabilities, probability map, fine-tuning, self-check, Qwen3.5",
+   "tags": "inference,optimization,multimodal",
+   "area": "inference-methods",
+   "first_seen": "2026-12-04T19:36:32",
+   "importance": 0.6,
+   "why": "Replaces sequential coordinate generation with single-pass probability distribution reading over digit prefixes for faster grounding."
   },
   {
    "title": "Sharing Corrections across Tasks: A Study of Generalizable Action Editing for Pretrained Robot Policies",
