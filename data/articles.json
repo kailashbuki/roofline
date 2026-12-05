@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T14:02:36Z",
- "previous_generated_at": "2026-12-04T19:38:36Z",
+ "generated_at": "2026-12-05T22:56:07Z",
+ "previous_generated_at": "2026-12-05T14:02:36Z",
  "hot_days": 120,
  "count": 4593,
- "total_collected": 4960,
+ "total_collected": 4962,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -34,6 +34,18 @@
    "first_seen": "2026-12-05T14:02:05",
    "importance": 0.4,
    "why": "Custom PTX kernels replace standard runtimes to bypass overheads and improve raw generation throughput."
+  },
+  {
+   "title": "StepFun Step 5 API: pricing, context window and code",
+   "url": "https://www.together.ai/blog/step-5-api",
+   "source": "rss:Together.ai Blog",
+   "published_date": "2026-12-05T00:00:00",
+   "summary": "StepFun Step 5 API on Together AI: $1.00 per 1M input tokens, $2.70 per 1M output and a 1M-token context window. Model string, job costs and tested code.",
+   "tags": "inference,llm",
+   "area": "economics",
+   "first_seen": "2026-12-05T22:55:50",
+   "importance": 0.2,
+   "why": "Provides specific API pricing and context length for the Step 5 model on Together AI."
   },
   {
    "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
@@ -1016,6 +1028,18 @@
    "first_seen": "2026-12-05T14:00:13",
    "importance": 0.7,
    "why": "Eliminates separate draft KV caches via a diffusion-based in-model adapter to boost speculative decoding throughput."
+  },
+  {
+   "title": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2611.40308",
+   "source": "hf:papers",
+   "published_date": "2026-12-03T00:00:00",
+   "summary": "A reward method for test-time reinforcement learning of vision-language models distinguishes responses with the same answer by measuring how much each response relies on the image regions its reasoning attends to, improving benchmark scores without labels or region annotations.\n\nKeywords: consensus-based test-time reinforcement learning, vision-language models, unlabeled test data, answer-consensus rewards, visual dependence, language priors, reasoning-token attention, selective occlusion, Visual-Dependence Reward (ViDeR), attention-weighted token likelihood decrease, answer-frequency reward, region annotations",
+   "tags": "training,multimodal,inference,optimization",
+   "area": "training",
+   "first_seen": "2026-12-05T22:55:23",
+   "importance": 0.75,
+   "why": "Introduces visual dependence rewards for test-time RL, decoupling performance from answer consensus without manual region annotations."
   },
   {
    "title": "Quantization Everywhere with Rotated Fourier Surrogate",
@@ -54867,30 +54891,6 @@
    "first_seen": "2026-08-08T15:36:09",
    "importance": 0.3,
    "why": "Discusses inefficiencies in inference workloads."
-  },
-  {
-   "title": "KV Cache vs. Prompt Cache: What's the Difference, and How Are They Related?",
-   "url": "https://jaketao.com/language/en/kv-cache-vs-prompt-cache",
-   "source": "hackernews",
-   "published_date": "2026-08-07T20:15:17",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "inference,llm",
-   "area": "inference-methods",
-   "first_seen": "2026-08-07T20:15:17",
-   "importance": 0.2,
-   "why": "Educational breakdown of caching mechanisms for LLMs."
-  },
-  {
-   "title": "SpaceX 10GW in 2027 – Why It’s Real, Will Drive $300B ARR for SpaceX, and Why Microsoft Will Be the Largest Offtaker",
-   "url": "https://newsletter.semianalysis.com/p/spacex-10gw-in-2027-why-its-real",
-   "source": "rss:SemiAnalysis",
-   "published_date": "2026-08-07T20:08:04",
-   "summary": "Inference at 100B/GW/year, SpaceX's stellar pace, Microsoft's 10GW 2026 Awakening, Azure Can Grow Tiple-Digits",
-   "tags": "hardware,systems",
-   "area": "silicon",
-   "first_seen": "2026-08-07T20:08:04",
-   "importance": 0.4,
-   "why": "Macro infrastructure projections highlight future power constraints for large-scale AI clusters."
   }
  ]
 }

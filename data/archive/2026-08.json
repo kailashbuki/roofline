@@ -1,7 +1,31 @@
 {
  "month": "2026-08",
- "count": 29,
+ "count": 31,
  "articles": [
+  {
+   "title": "KV Cache vs. Prompt Cache: What's the Difference, and How Are They Related?",
+   "url": "https://jaketao.com/language/en/kv-cache-vs-prompt-cache",
+   "source": "hackernews",
+   "published_date": "2026-08-07T20:15:17",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "inference,llm",
+   "area": "inference-methods",
+   "first_seen": "2026-08-07T20:15:17",
+   "importance": 0.2,
+   "why": "Educational breakdown of caching mechanisms for LLMs."
+  },
+  {
+   "title": "SpaceX 10GW in 2027 – Why It’s Real, Will Drive $300B ARR for SpaceX, and Why Microsoft Will Be the Largest Offtaker",
+   "url": "https://newsletter.semianalysis.com/p/spacex-10gw-in-2027-why-its-real",
+   "source": "rss:SemiAnalysis",
+   "published_date": "2026-08-07T20:08:04",
+   "summary": "Inference at 100B/GW/year, SpaceX's stellar pace, Microsoft's 10GW 2026 Awakening, Azure Can Grow Tiple-Digits",
+   "tags": "hardware,systems",
+   "area": "silicon",
+   "first_seen": "2026-08-07T20:08:04",
+   "importance": 0.4,
+   "why": "Macro infrastructure projections highlight future power constraints for large-scale AI clusters."
+  },
   {
    "title": "INT2 KV-cache quantization is getting surprisingly good",
    "url": "https://arxiv.org/abs/2608.02691",
