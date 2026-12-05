@@ -1,7 +1,54 @@
 {
  "month": "2026-08",
- "count": 25,
+ "count": 29,
  "articles": [
+  {
+   "title": "INT2 KV-cache quantization is getting surprisingly good",
+   "url": "https://arxiv.org/abs/2608.02691",
+   "source": "hackernews",
+   "published_date": "2026-08-07T07:33:25",
+   "summary": "3 points, 0 comments on HackerNews",
+   "tags": "quantization,inference",
+   "area": "inference-methods",
+   "first_seen": "2026-08-07T07:33:25",
+   "importance": 0.4,
+   "why": "Demonstrates feasibility of extreme KV-cache compression without significant perplexity loss."
+  },
+  {
+   "title": "Gemini is Cooked but GCP is Cooking",
+   "url": "https://newsletter.semianalysis.com/p/gemini-is-cooked-but-gcp-is-cooking",
+   "source": "rss:SemiAnalysis",
+   "published_date": "2026-08-07T02:32:44",
+   "summary": "or why DeepMind's long term failure is GCP's short term gain",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2026-08-07T02:32:44",
+   "importance": 0.0
+  },
+  {
+   "title": "With software alone, one B200 beats the LPU and gets close to Cerebras",
+   "url": "https://runinfra.ai/news/b200-beats-the-lpu",
+   "source": "hackernews",
+   "published_date": "2026-08-06T22:15:10",
+   "summary": "11 points, 1 comments on HackerNews",
+   "tags": "inference,hardware,optimization",
+   "area": "inference-engines",
+   "first_seen": "2026-08-06T22:15:10",
+   "importance": 0.5,
+   "why": "Software optimizations close the performance gap between GPUs and specialized ASICs."
+  },
+  {
+   "title": "AMD acquires Taalas to boost inference performance by etching models in silicon",
+   "url": "https://www.theregister.com/systems/2026/08/06/amd-acquires-ai-chip-startup-taalas-to-boost-inference-performance-by-etching-models-into-silicon/5284344",
+   "source": "hackernews",
+   "published_date": "2026-08-06T20:23:11",
+   "summary": "949 points, 722 comments on HackerNews",
+   "tags": "hardware,inference",
+   "area": "silicon",
+   "first_seen": "2026-08-06T20:23:11",
+   "importance": 0.6,
+   "why": "Etching models directly into silicon shifts paradigm toward fixed-function hardware inference accelerators."
+  },
   {
    "title": "A requiem for Optane, Intel's KV cache killer that could have lowered RAM prices",
    "url": "https://www.theregister.com/storage/2026/07/29/a-requiem-for-optane-intels-kv-cache-killer-that-could-have-eased-the-ram-price-crunch/5280063",

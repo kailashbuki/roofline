@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04T19:38:36Z",
- "previous_generated_at": "2026-12-04T09:08:41Z",
+ "generated_at": "2026-12-05T14:02:36Z",
+ "previous_generated_at": "2026-12-04T19:38:36Z",
  "hot_days": 120,
- "count": 4592,
- "total_collected": 4955,
+ "count": 4593,
+ "total_collected": 4960,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -23,6 +23,29 @@
   "rss:Together.ai Blog"
  ],
  "articles": [
+  {
+   "title": "Decodrs – optimised inference engine using ptx based kernels",
+   "url": "https://github.com/lingster/decodrs",
+   "source": "hackernews",
+   "published_date": "2026-12-05T11:54:15",
+   "summary": "2 points, 1 comments on HackerNews",
+   "tags": "inference,serving,optimization",
+   "area": "inference-engines",
+   "first_seen": "2026-12-05T14:02:05",
+   "importance": 0.4,
+   "why": "Custom PTX kernels replace standard runtimes to bypass overheads and improve raw generation throughput."
+  },
+  {
+   "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+   "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+   "source": "rss:SemiAnalysis",
+   "published_date": "2026-12-04T22:19:30",
+   "summary": "Mr. Huang, Meet Washington! GPU Smuggling Undeniable, Implications of the BIS IFR, More Legislation On The Way (RASA, MATCH), China&#8217;s Response, and Future Predictions",
+   "tags": "",
+   "area": "silicon",
+   "first_seen": "2026-12-05T14:02:16",
+   "importance": 0.0
+  },
   {
    "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
    "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
@@ -899,6 +922,18 @@
    "why": "Introduces compressed feature caching to reduce the memory footprint of temporal extrapolation in diffusion transformers."
   },
   {
+   "title": "ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?",
+   "url": "https://arxiv.org/abs/2612.06314",
+   "source": "hf:papers",
+   "published_date": "2026-12-03T00:00:00",
+   "summary": "A continuous visual tokenizer with aspect-aware positional embeddings decouples latent sequence length from the patch grid and shows that square-root visual budget allocation can preserve reconstruction and generation quality at reduced diffusion transformer cost.\n\nKeywords: generative vision models, patch-based tokenizers, visual token count, self-attention, diffusion transformer (DiT), continuous visual tokenizer, latent sequence length, patch grid, Continuous Aspect-Aware Positional Embeddings (CAPE), aspect ratio, interpolation, fixed allocation, square-root allocation, linear allocation, ImageNet-1K geometries, ViT-B/16 backbone, reconstruction FID, generation FID, DiT-XL, denoising step, visual budget, padded text positions, register-like role",
+   "tags": "architecture,attention,optimization",
+   "area": "architecture",
+   "first_seen": "2026-12-05T14:00:13",
+   "importance": 0.6,
+   "why": "Applies aspect-aware positional embeddings and square-root token allocation to decouple latent sequence length from patch grids."
+  },
+  {
    "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
    "url": "https://arxiv.org/abs/2612.06310",
    "source": "hf:papers",
@@ -969,6 +1004,18 @@
    "first_seen": "2026-12-04T09:07:33",
    "importance": 0.4,
    "why": "Shifts world model prediction targets from raw observations to product-level program behavior changes for coding agents."
+  },
+  {
+   "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
+   "url": "https://arxiv.org/abs/2612.04814",
+   "source": "hf:papers",
+   "published_date": "2026-12-03T00:00:00",
+   "summary": "DStreamer is a lossless speculative decoding framework that uses a diffusion-based in-model adapter and acceptance-aligned training to improve throughput in LLM serving and online RLVR without a separate draft KV cache.\n\nKeywords: LLM serving, online reinforcement learning with verifiable rewards (RLVR), speculative decoding, target-model invocation, proposal and state overhead, drafter, lossless speculative decoding, single-pass diffusion-based in-model adapter, cached KV state, draft KV cache, consistency distillation, acceptance-aligned reinforcement-learning objective, autoregressive verification, prefix-sensitive criterion, speculative utility, continuous-batched serving, long-form generation, synchronous online RLVR, serving frontier, DFlash, EAGLE-3, autoregressive decoding, acceptance-oriented training, evolving policies, exact on-policy rollouts, end-to-end RLVR speedup, Qwen3-4B, Qwen3-8B, Qwen3-14B, synchronous 8xH100 training",
+   "tags": "inference,serving,optimization,llm",
+   "area": "inference-engines",
+   "first_seen": "2026-12-05T14:00:13",
+   "importance": 0.7,
+   "why": "Eliminates separate draft KV caches via a diffusion-based in-model adapter to boost speculative decoding throughput."
   },
   {
    "title": "Quantization Everywhere with Rotated Fourier Surrogate",
@@ -10714,6 +10761,18 @@
    "first_seen": "2026-11-24T03:10:40",
    "importance": 0.75,
    "why": "Direct weight manipulation via executable programs bypasses standard gradient updates, installing capabilities without retraining."
+  },
+  {
+   "title": "LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models",
+   "url": "https://arxiv.org/abs/2611.25460",
+   "source": "hf:papers",
+   "published_date": "2026-11-19T00:00:00",
+   "summary": "Training Vision-Language-Action (VLA) models and World-Action Models (WAMs) is computationally expensive, while their heterogeneous architectures and fragmented training stacks make system optimizations difficult to reuse across models. To address these challenges, we present LoongForge-Embodied, a native-PyTorch framework that unifies and accelerates the training of heterogeneous embodied models. At its core, LoongForge-Embodied introduces a common abstraction layer that decouples model-specific implementations from shared training infrastructure, enabling cross-model reuse without constraining individual architectures or execution requirements. Buildingon this unified infrastructure, the framework combines reusable acceleration mechanisms with model-specific and hardware-aware optimization strategies across computation, execution, memory, data I/O, and distributed communication, including FP8-based communication optimizations for DDP and FSDP. Beyond training acceleration, LoongForge",
+   "tags": "training,systems,multimodal",
+   "area": "training",
+   "first_seen": "2026-12-05T14:00:13",
+   "importance": 0.5,
+   "why": "Unifies PyTorch execution stacks for heterogeneous VLA and WAM models to eliminate training fragmentation overhead."
   },
   {
    "title": "DiLE: Discrimination-Aware Latent-Space Learning for Universal Multimodal Embeddings",
@@ -54832,53 +54891,6 @@
    "first_seen": "2026-08-07T20:08:04",
    "importance": 0.4,
    "why": "Macro infrastructure projections highlight future power constraints for large-scale AI clusters."
-  },
-  {
-   "title": "INT2 KV-cache quantization is getting surprisingly good",
-   "url": "https://arxiv.org/abs/2608.02691",
-   "source": "hackernews",
-   "published_date": "2026-08-07T07:33:25",
-   "summary": "3 points, 0 comments on HackerNews",
-   "tags": "quantization,inference",
-   "area": "inference-methods",
-   "first_seen": "2026-08-07T07:33:25",
-   "importance": 0.4,
-   "why": "Demonstrates feasibility of extreme KV-cache compression without significant perplexity loss."
-  },
-  {
-   "title": "Gemini is Cooked but GCP is Cooking",
-   "url": "https://newsletter.semianalysis.com/p/gemini-is-cooked-but-gcp-is-cooking",
-   "source": "rss:SemiAnalysis",
-   "published_date": "2026-08-07T02:32:44",
-   "summary": "or why DeepMind's long term failure is GCP's short term gain",
-   "tags": "",
-   "area": "other",
-   "first_seen": "2026-08-07T02:32:44",
-   "importance": 0.0
-  },
-  {
-   "title": "With software alone, one B200 beats the LPU and gets close to Cerebras",
-   "url": "https://runinfra.ai/news/b200-beats-the-lpu",
-   "source": "hackernews",
-   "published_date": "2026-08-06T22:15:10",
-   "summary": "11 points, 1 comments on HackerNews",
-   "tags": "inference,hardware,optimization",
-   "area": "inference-engines",
-   "first_seen": "2026-08-06T22:15:10",
-   "importance": 0.5,
-   "why": "Software optimizations close the performance gap between GPUs and specialized ASICs."
-  },
-  {
-   "title": "AMD acquires Taalas to boost inference performance by etching models in silicon",
-   "url": "https://www.theregister.com/systems/2026/08/06/amd-acquires-ai-chip-startup-taalas-to-boost-inference-performance-by-etching-models-into-silicon/5284344",
-   "source": "hackernews",
-   "published_date": "2026-08-06T20:23:11",
-   "summary": "949 points, 722 comments on HackerNews",
-   "tags": "hardware,inference",
-   "area": "silicon",
-   "first_seen": "2026-08-06T20:23:11",
-   "importance": 0.6,
-   "why": "Etching models directly into silicon shifts paradigm toward fixed-function hardware inference accelerators."
   }
  ]
 }

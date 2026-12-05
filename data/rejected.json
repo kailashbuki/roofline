@@ -1,5 +1,5 @@
 {
- "count": 4328,
+ "count": 4339,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -4328,6 +4328,17 @@
   "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects",
   "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
   "https://openai.com/index/expanding-ai-access-california-government",
-  "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt"
+  "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+  "https://arxiv.org/abs/2612.04874",
+  "https://arxiv.org/abs/2611.33145",
+  "https://arxiv.org/abs/2603.26738",
+  "https://arxiv.org/abs/2612.03276",
+  "https://arxiv.org/abs/2612.03578",
+  "https://ai-inference-engineering-from-scrat.vercel.app/",
+  "https://github.com/topics/quantization",
+  "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
+  "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
+  "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly"
  ]
 }
