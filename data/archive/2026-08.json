@@ -1,7 +1,19 @@
 {
  "month": "2026-08",
- "count": 31,
+ "count": 32,
  "articles": [
+  {
+   "title": "The Waste Inference Engine",
+   "url": "https://marcobambini.substack.com/p/the-waste-inference-engine",
+   "source": "hackernews",
+   "published_date": "2026-08-08T15:36:09",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "inference,optimization",
+   "area": "inference-engines",
+   "first_seen": "2026-08-08T15:36:09",
+   "importance": 0.3,
+   "why": "Discusses inefficiencies in inference workloads."
+  },
   {
    "title": "KV Cache vs. Prompt Cache: What's the Difference, and How Are They Related?",
    "url": "https://jaketao.com/language/en/kv-cache-vs-prompt-cache",

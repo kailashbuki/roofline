@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06T14:12:02Z",
- "previous_generated_at": "2026-12-05T22:56:07Z",
+ "generated_at": "2026-12-06T23:05:48Z",
+ "previous_generated_at": "2026-12-06T14:12:02Z",
  "hot_days": 120,
  "count": 4594,
- "total_collected": 4963,
+ "total_collected": 4964,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -23,6 +23,18 @@
   "rss:Together.ai Blog"
  ],
  "articles": [
+  {
+   "title": "Qw4 – CPU inference engine for Qwen4-35B-A3B in C11 and hand-written assembly",
+   "url": "https://github.com/Eric-Lautanen/qw4",
+   "source": "hackernews",
+   "published_date": "2026-12-06T16:06:17",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "inference,serving,hardware",
+   "area": "inference-engines",
+   "first_seen": "2026-12-06T23:05:21",
+   "importance": 0.4,
+   "why": "Hand-written assembly CPU execution enables local deployment of large mixture-of-experts models without accelerators."
+  },
   {
    "title": "Decodrs – optimised inference engine using ptx based kernels",
    "url": "https://github.com/lingster/decodrs",
@@ -54891,18 +54903,6 @@
    "first_seen": "2026-08-09T08:15:12",
    "importance": 0.6,
    "why": "Training infrastructure and scaling dynamics for 10T parameter models provide valuable large-scale distributed insights."
-  },
-  {
-   "title": "The Waste Inference Engine",
-   "url": "https://marcobambini.substack.com/p/the-waste-inference-engine",
-   "source": "hackernews",
-   "published_date": "2026-08-08T15:36:09",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "inference,optimization",
-   "area": "inference-engines",
-   "first_seen": "2026-08-08T15:36:09",
-   "importance": 0.3,
-   "why": "Discusses inefficiencies in inference workloads."
   }
  ]
 }

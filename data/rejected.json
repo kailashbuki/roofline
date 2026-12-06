@@ -1,5 +1,5 @@
 {
- "count": 4343,
+ "count": 4346,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -4343,6 +4343,9 @@
   "https://github.com/haschka/qe",
   "https://openai.com/index/joint-statement-recent-advances-cryptography",
   "https://indeed-datasette.wasmer.app/chart",
-  "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv"
+  "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
+  "https://arxiv.org/abs/2612.04936",
+  "https://latent.space/p/aisys",
+  "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026"
  ]
 }
