@@ -1,5 +1,5 @@
 {
- "count": 4341,
+ "count": 4343,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -4341,6 +4341,8 @@
   "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
   "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly",
   "https://github.com/haschka/qe",
-  "https://openai.com/index/joint-statement-recent-advances-cryptography"
+  "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "https://indeed-datasette.wasmer.app/chart",
+  "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv"
  ]
 }

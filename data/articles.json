@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T22:56:07Z",
- "previous_generated_at": "2026-12-05T14:02:36Z",
+ "generated_at": "2026-12-06T14:12:02Z",
+ "previous_generated_at": "2026-12-05T22:56:07Z",
  "hot_days": 120,
- "count": 4593,
- "total_collected": 4962,
+ "count": 4594,
+ "total_collected": 4963,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -2849,6 +2849,18 @@
    "first_seen": "2026-12-02T08:30:21",
    "importance": 0.4,
    "why": "Recursive self-improvement loops over traceable behavioral maps automate data-centric tool agent post-training."
+  },
+  {
+   "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+   "url": "https://arxiv.org/abs/2611.41874",
+   "source": "hf:papers",
+   "published_date": "2026-11-30T00:00:00",
+   "summary": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 18 Pro, it generates 14.1 tokens/s at short context and 9.9 tokens/s when answering a question about a million-token document. Millie 2 streams model weights by predicting which experts a layer will use and favoring experts whose weights are already in RAM. We propose Residency-Biased Attention (RBA) for streaming attention data. Millie 2 uses an earlier layer's state to score a compact index of the full history, giving a bonus to blocks whose keys and values are already in RAM. The model fetches missing blocks while earlier layers compute. The destination layer then computes attention with the per-token keys and values of its selected blocks. To recover model quality, we keep the compressed weights fixed and train their shared scales under the same expert-selection constraints used on the ",
+   "tags": "inference,systems,llm,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-06T14:11:21",
+   "importance": 0.9,
+   "why": "Streams a 177B parameter model with million-token context on mobile RAM via expert prediction."
   },
   {
    "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
