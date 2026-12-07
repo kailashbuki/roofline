@@ -1,7 +1,43 @@
 {
  "month": "2026-08",
- "count": 32,
+ "count": 35,
  "articles": [
+  {
+   "title": "The Model Is the Machine",
+   "url": "https://www.airealist.ai/p/the-model-is-the-machine",
+   "source": "airealist",
+   "published_date": "2026-08-09T15:36:09",
+   "summary": "AMD just bought a chip company whose product runs exactly one model. That is the point.",
+   "tags": "hardware,architecture",
+   "area": "silicon",
+   "first_seen": "2026-08-09T15:36:09",
+   "importance": 0.6,
+   "why": "Analyzes the hardware trend toward single-model application-specific accelerators."
+  },
+  {
+   "title": "Lessons from the hacks",
+   "url": "https://www.interconnects.ai/p/lessons-from-the-hacks",
+   "source": "rss:Interconnects",
+   "published_date": "2026-08-09T14:57:11",
+   "summary": "Musings on model alignment, what determines safety, and where we go from here.",
+   "tags": "post-training,llm",
+   "area": "training",
+   "first_seen": "2026-08-09T14:57:11",
+   "importance": 0.4,
+   "why": "Reflections on alignment vulnerabilities and safety mitigation techniques in modern LLMs."
+  },
+  {
+   "title": "ByteDance Pretraining 10T Parameter Model",
+   "url": "https://arstechnica.com/ai/2026/08/bytedance-trains-massive-ai-model-in-bid-to-rival-anthropic",
+   "source": "hackernews",
+   "published_date": "2026-08-09T08:15:12",
+   "summary": "4 points, 0 comments on HackerNews",
+   "tags": "training,systems,llm",
+   "area": "training",
+   "first_seen": "2026-08-09T08:15:12",
+   "importance": 0.6,
+   "why": "Training infrastructure and scaling dynamics for 10T parameter models provide valuable large-scale distributed insights."
+  },
   {
    "title": "The Waste Inference Engine",
    "url": "https://marcobambini.substack.com/p/the-waste-inference-engine",
