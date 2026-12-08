@@ -1,7 +1,79 @@
 {
  "month": "2026-08",
- "count": 38,
+ "count": 44,
  "articles": [
+  {
+   "title": "Optimizing an NVFP4 Blockscaled GEMM on RTX Pro 6000 Blackwell GPU (SM120)",
+   "url": "https://research.colfax-intl.com/optimizing-an-nvfp4-blockscaled-gemm-on-rtx-pro-6000-blackwell-gpu-sm120",
+   "source": "hackernews",
+   "published_date": "2026-08-10T19:11:55",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "hardware,quantization,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-08-10T19:11:55",
+   "importance": 0.6,
+   "why": "Details low-level implementation of NVFP4 blockscaled matrix multiplication on Blackwell GPUs."
+  },
+  {
+   "title": "Run Local Agentic AI Workflows with Meta’s Muse Glimmer on NVIDIA",
+   "url": "https://developer.nvidia.com/blog/run-local-agentic-ai-workflows-with-metas-muse-glimmer-on-nvidia",
+   "source": "rss:NVIDIA Developer Blog",
+   "published_date": "2026-08-10T13:27:19",
+   "summary": "<img alt=\"Open model launch image.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/Open-Model-768x432.png\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"Open-Model\" width=\"768\" />Meta returns to the open source ecosystem with the release of Muse Glimmer,&nbsp;a 30B open-weight dense model with a 120K+ context window built for local AI...",
+   "tags": "llm,multimodal",
+   "area": "new-models",
+   "first_seen": "2026-10-14T15:43:22",
+   "importance": 0.4,
+   "why": "Releasing dense open-weight models with large context windows expands local agent execution capabilities."
+  },
+  {
+   "title": "5 useful things you'll learn in my new post-training textbook (shipping now!)",
+   "url": "https://www.interconnects.ai/p/5-useful-things-youll-learn-in-my",
+   "source": "rss:Interconnects",
+   "published_date": "2026-08-10T13:02:42",
+   "summary": "After a few long years of finding time to document my lessons from training open models, my post-training book is done!",
+   "tags": "post-training,training",
+   "area": "training",
+   "first_seen": "2026-08-10T13:02:42",
+   "importance": 0.3,
+   "why": "Educational post-training material summarizing established fine-tuning methodologies."
+  },
+  {
+   "title": "In-House LLM Serving at Netflix",
+   "url": "https://netflixtechblog.com/in-house-llm-serving-at-netflix-a5a8e799ea2c",
+   "source": "hackernews",
+   "published_date": "2026-08-10T12:03:26",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "serving,systems",
+   "area": "inference-engines",
+   "first_seen": "2026-08-10T12:03:26",
+   "importance": 0.5,
+   "why": "Real-world production case study detailing infrastructure patterns for scaling enterprise LLM serving."
+  },
+  {
+   "title": "Meta releases a 30B agent model that fits in ~17GB",
+   "url": "https://huggingface.co/meta-models",
+   "source": "hackernews",
+   "published_date": "2026-08-10T10:28:56",
+   "summary": "6 points, 0 comments on HackerNews",
+   "tags": "llm,optimization",
+   "area": "new-models",
+   "first_seen": "2026-08-10T10:28:56",
+   "importance": 0.5,
+   "why": "A 30B agent model optimized to fit within 17GB highlights efficient memory design for edge deployment."
+  },
+  {
+   "title": "Meta releases Muse Glimmer, 30B parameter open-weight edge model",
+   "url": "https://twitter.com/finkd/status/2086755195535413696",
+   "source": "hackernews",
+   "published_date": "2026-08-10T10:20:42",
+   "summary": "18 points, 1 comments on HackerNews",
+   "tags": "llm",
+   "area": "new-models",
+   "first_seen": "2026-08-10T10:20:42",
+   "importance": 0.4,
+   "why": "Open-weight 30B edge model expands availability of capable mid-sized models for local deployment."
+  },
   {
    "title": "Ultra-High Interactivity on NVIDIA GPUs? - TileRT InferenceX",
    "url": "https://newsletter.semianalysis.com/p/ultra-high-interactivity-on-nvidia",
