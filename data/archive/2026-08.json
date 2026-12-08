@@ -1,7 +1,43 @@
 {
  "month": "2026-08",
- "count": 35,
+ "count": 38,
  "articles": [
+  {
+   "title": "Ultra-High Interactivity on NVIDIA GPUs? - TileRT InferenceX",
+   "url": "https://newsletter.semianalysis.com/p/ultra-high-interactivity-on-nvidia",
+   "source": "rss:SemiAnalysis",
+   "published_date": "2026-08-10T04:51:35",
+   "summary": "Can TileRT software on NVIDIA GPU compete with Cerebras, Groq LPU, SambaNova? Batch Size 1, Disaggregated engine, high throughput engine Prefill, high interactivity engine decode",
+   "tags": "inference,serving,optimization",
+   "area": "inference-engines",
+   "first_seen": "2026-08-10T04:51:35",
+   "importance": 0.6,
+   "why": "Presents specialized disaggregated software architectures to achieve high interactivity on Nvidia GPUs."
+  },
+  {
+   "title": "Neural Scaling Law",
+   "url": "https://en.wikipedia.org/wiki/Neural_scaling_law",
+   "source": "hackernews",
+   "published_date": "2026-08-09T22:10:36",
+   "summary": "3 points, 0 comments on HackerNews",
+   "tags": "training,llm",
+   "area": "training",
+   "first_seen": "2026-08-09T22:10:36",
+   "importance": 0.5,
+   "why": "Discusses fundamental scaling laws governing model capacity and compute efficiency."
+  },
+  {
+   "title": "TPU: Tensor-Processing-Unit – Open-Source Verilog TPU",
+   "url": "https://github.com/leo47007/TPU-Tensor-Processing-Unit",
+   "source": "hackernews",
+   "published_date": "2026-08-09T19:38:24",
+   "summary": "3 points, 0 comments on HackerNews",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-08-09T19:38:24",
+   "importance": 0.5,
+   "why": "Open-source Verilog implementation of tensor processing units for hardware prototyping."
+  },
   {
    "title": "The Model Is the Machine",
    "url": "https://www.airealist.ai/p/the-model-is-the-machine",
