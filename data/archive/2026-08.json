@@ -1,7 +1,78 @@
 {
  "month": "2026-08",
- "count": 49,
+ "count": 55,
  "articles": [
+  {
+   "title": "Serve Qwen3.8-2.4T-A95B, a 2.4T-Parameter Model, with Configurable Reasoning on NVIDIA GB300 NVL72",
+   "url": "https://developer.nvidia.com/blog/serve-qwen3-8-2-4t-a95b-a-2-4t-parameter-model-with-configurable-reasoning-on-nvidia-gb300-nvl72",
+   "source": "rss:NVIDIA Developer Blog",
+   "published_date": "2026-08-12T18:23:13",
+   "summary": "<img alt=\"Decorative object.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/Qwen-Open-Source-768x432.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"Qwen-Open-Source\" width=\"768\" />Alibaba released the open weights for&nbsp;Qwen3.8-2.4T-A95B (Qwen3.8-Max), its largest open-weight model, bringing near-frontier capabilities to the open...",
+   "tags": "llm,serving,inference",
+   "area": "inference-engines",
+   "first_seen": "2026-10-14T15:43:22",
+   "importance": 0.5,
+   "why": "Serving a 2.4-trillion-parameter model with configurable reasoning on NVL72 hardware pushes massive-scale inference limits."
+  },
+  {
+   "title": "I wrote an AI textbook — how long until AI can do it better?",
+   "url": "https://www.interconnects.ai/p/i-wrote-an-ai-textbook-how-long-until",
+   "source": "rss:Interconnects",
+   "published_date": "2026-08-12T13:01:16",
+   "summary": "Reflections on AI's writing ability and how AI models get more capable.",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2026-08-12T13:01:16",
+   "importance": 0.0
+  },
+  {
+   "title": "Empty shelves or lost keys? Recall is the bottleneck for parametric factuality",
+   "url": "https://research.google/blog/empty-shelves-or-lost-keys-recall-is-the-bottleneck-for-parametric-factuality",
+   "source": "rss:Google AI Blog",
+   "published_date": "2026-08-12T09:51:00",
+   "summary": "Generative AI",
+   "tags": "architecture,llm",
+   "area": "architecture",
+   "first_seen": "2026-08-12T09:51:00",
+   "importance": 0.5,
+   "why": "Explores how memory retrieval limits parametric factuality in generative models."
+  },
+  {
+   "title": "The case for disaggregated LLM serving",
+   "url": "https://blog.doubleword.ai/when-to-disaggregate",
+   "source": "hackernews",
+   "published_date": "2026-08-12T08:46:51",
+   "summary": "4 points, 0 comments on HackerNews",
+   "tags": "inference,serving,systems",
+   "area": "inference-engines",
+   "first_seen": "2026-08-12T08:46:51",
+   "importance": 0.6,
+   "why": "Argues for separating prefill and decode workloads to optimize LLM serving throughput."
+  },
+  {
+   "title": "llama.cpp",
+   "url": "https://llama.app/",
+   "source": "hackernews",
+   "published_date": "2026-08-12T04:51:59",
+   "summary": "364 points, 164 comments on HackerNews",
+   "tags": "inference,quantization,optimization",
+   "area": "inference-engines",
+   "first_seen": "2026-08-12T04:51:59",
+   "importance": 0.7,
+   "why": "Core local inference runtime enabling efficient LLM execution across diverse consumer hardware."
+  },
+  {
+   "title": "Show HN: Kernelspace- interactive course on systems programming for LLM Serving",
+   "url": "https://kernelspace.naigap.com/",
+   "source": "hackernews",
+   "published_date": "2026-08-12T01:20:07",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "serving,systems",
+   "area": "inference-engines",
+   "first_seen": "2026-08-12T01:20:07",
+   "importance": 0.4,
+   "why": "Educational resource focusing on low-level systems programming for LLM serving infrastructure."
+  },
   {
    "title": "Advancing AMIE towards expert-level audio-visual clinical consultations",
    "url": "https://research.google/blog/advancing-amie-towards-expert-level-audio-visual-clinical-consultations",
