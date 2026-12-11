@@ -1,7 +1,67 @@
 {
  "month": "2026-08",
- "count": 55,
+ "count": 60,
  "articles": [
+  {
+   "title": "Mistral lab started to sell competitors models in its inference platform",
+   "url": "https://mistral.ai/news/regional-inference-open-models-new-compute",
+   "source": "hackernews",
+   "published_date": "2026-08-13T17:08:01",
+   "summary": "3 points, 0 comments on HackerNews",
+   "tags": "serving",
+   "area": "inference-engines",
+   "first_seen": "2026-08-13T17:08:01",
+   "importance": 0.2,
+   "why": "Commercial offering update for third-party model multi-tenancy."
+  },
+  {
+   "title": "Spec Sheets Are Not Kernels: INT8 Availability on Nvidia Blackwell Ultra",
+   "url": "https://arxiv.org/abs/2608.11693",
+   "source": "hackernews",
+   "published_date": "2026-08-13T13:54:25",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "hardware,quantization",
+   "area": "silicon",
+   "first_seen": "2026-08-13T13:54:25",
+   "importance": 0.4,
+   "why": "Analyzes practical INT8 execution constraints on upcoming Blackwell hardware."
+  },
+  {
+   "title": "Information Abundance Paradox: Long-Context Training Undermines Parametric",
+   "url": "https://arxiv.org/abs/2608.12218",
+   "source": "hackernews",
+   "published_date": "2026-08-13T11:07:06",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "training,llm",
+   "area": "architecture",
+   "first_seen": "2026-08-13T11:07:06",
+   "importance": 0.6,
+   "why": "Analyzes how extensive long-context training negatively impacts parametric knowledge retrieval."
+  },
+  {
+   "title": "Nvidia doubles RTX PRO 6000 Blackwell's MSRP to a staggering $16,000",
+   "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-doubles-rtx-pro-6000-blackwells-msrp-to-a-staggering-usd16-000-96gb-card-started-pre-orders-below-usd8-000-last-year",
+   "source": "hackernews",
+   "published_date": "2026-08-13T07:28:54",
+   "summary": "37 points, 20 comments on HackerNews",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-08-13T07:28:54",
+   "importance": 0.2,
+   "why": "Pricing updates do not contribute technical insights to the AI hardware stack."
+  },
+  {
+   "title": "DLLM: Minimal, clean coding agent built directly on llama.cpp without overhead",
+   "url": "https://github.com/DannyArends/DLLM",
+   "source": "hackernews",
+   "published_date": "2026-08-12T22:34:15",
+   "summary": "9 points, 3 comments on HackerNews",
+   "tags": "inference,llm",
+   "area": "inference-engines",
+   "first_seen": "2026-08-12T22:34:15",
+   "importance": 0.4,
+   "why": "Demonstrates a minimal coding agent implementation directly interfacing with llama.cpp."
+  },
   {
    "title": "Serve Qwen3.8-2.4T-A95B, a 2.4T-Parameter Model, with Configurable Reasoning on NVIDIA GB300 NVL72",
    "url": "https://developer.nvidia.com/blog/serve-qwen3-8-2-4t-a95b-a-2-4t-parameter-model-with-configurable-reasoning-on-nvidia-gb300-nvl72",
