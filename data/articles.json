@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11T21:44:19Z",
- "previous_generated_at": "2026-12-10T20:38:10Z",
+ "generated_at": "2026-12-12T20:26:56Z",
+ "previous_generated_at": "2026-12-11T21:44:19Z",
  "hot_days": 120,
- "count": 5013,
- "total_collected": 5411,
+ "count": 5017,
+ "total_collected": 5415,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -23,6 +23,29 @@
   "rss:Together.ai Blog"
  ],
  "articles": [
+  {
+   "title": "How US and Chinese LLMs Build on Each Other",
+   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+   "source": "rss:Ahead of AI",
+   "published_date": "2026-12-12T12:21:28",
+   "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2026-12-12T20:26:48",
+   "importance": 0.0
+  },
+  {
+   "title": "Is the US Running Out of People to Build Datacenters?",
+   "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+   "source": "rss:SemiAnalysis",
+   "published_date": "2026-12-12T08:22:29",
+   "summary": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State",
+   "tags": "systems,hardware",
+   "area": "economics",
+   "first_seen": "2026-12-12T20:26:36",
+   "importance": 0.5,
+   "why": "Quantifies electrician wage premiums and state-level labor constraints governing datacenter capital expenditure and grid buildout speed."
+  },
   {
    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
    "url": "https://arxiv.org/abs/2509.24372",
@@ -873,6 +896,18 @@
    "first_seen": "2026-12-11T21:43:24",
    "importance": 0.6,
    "why": "It maps parametric knowledge mechanisms through targeted interventions to systematically characterize internal model storage."
+  },
+  {
+   "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
+   "url": "https://arxiv.org/abs/2612.17232",
+   "source": "hf:papers",
+   "published_date": "2026-12-10T00:00:00",
+   "summary": "EfficientStream enables streaming video assistants to process live video efficiently by caching context, offloading evicted key-value pairs to disk, and using timing correction to answer once per event, achieving faster inference and higher timing accuracy.\n\nKeywords: streaming video LLMs, context caching, context rebuilding, hybrid models, attention layers, evicted keys and values, disk offloading, re-encoding, training streams, rollouts, relabeling, timing correction, OVO-Timing F1, accuracy-latency frontier, time to first token, EfficientStream, EfficientStream-0.8B",
+   "tags": "inference,attention,systems",
+   "area": "inference-methods",
+   "first_seen": "2026-12-12T20:26:12",
+   "importance": 0.6,
+   "why": "Introduces disk offloading for evicted KV pairs with timing correction for real-time mobile video streaming assistants."
   },
   {
    "title": "DONK: Multiplayer World Models with Generative World State",
@@ -8515,6 +8550,18 @@
    "first_seen": "2026-12-07T16:41:56",
    "importance": 0.4,
    "why": "Applies projective steering to specific attention heads to improve vision-language spatial relation prediction without retraining."
+  },
+  {
+   "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+   "url": "https://arxiv.org/abs/2611.38678",
+   "source": "hf:papers",
+   "published_date": "2026-11-28T00:00:00",
+   "summary": "Causal Self Forcing trains few-step autoregressive video world models by having a Diffusion-Forcing teacher score on-policy student rollouts under noised history, improving long video generation over matched distillation baselines and larger models.\n\nKeywords: Distribution Matching Distillation (DMD), autoregressive video world models, bidirectional teachers, causal students, causal teachers, multi-step autoregressive generation, student rollouts, Causal Self Forcing (CSF), Diffusion-Forcing (DF) teacher, on-policy student rollouts, noised history context, few-step distillation, Wan2.2-5B, world models, long video generation",
+   "tags": "inference,multimodal,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-12T20:26:12",
+   "importance": 0.65,
+   "why": "Replaces bidirectional video distillation teachers with causal variants, enabling stable multi-step autoregressive video world models."
   },
   {
    "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",

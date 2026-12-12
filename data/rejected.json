@@ -1,5 +1,5 @@
 {
- "count": 4738,
+ "count": 4747,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -4738,6 +4738,15 @@
   "https://openai.com/business/customer-stories/mozilla-firefox-security",
   "https://openai.com/policies/au-privacy-information",
   "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-  "https://latent.space/p/lovable"
+  "https://latent.space/p/lovable",
+  "https://arxiv.org/abs/2612.14093",
+  "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+  "https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656",
+  "https://securebio.substack.com/p/open-weight-bio-capabilities",
+  "https://www.jmir.org/2025/1/e76048",
+  "https://www.manning.com/books/llm-customization-and-fine-tuning",
+  "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron",
+  "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
+  "https://latent.space/p/ainews-template-substack-style-02ee96225573512b"
  ]
 }
