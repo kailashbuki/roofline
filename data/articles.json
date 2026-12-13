@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12T20:26:56Z",
- "previous_generated_at": "2026-12-11T21:44:19Z",
+ "generated_at": "2026-12-13T19:44:40Z",
+ "previous_generated_at": "2026-12-12T20:26:56Z",
  "hot_days": 120,
- "count": 5017,
- "total_collected": 5415,
+ "count": 5020,
+ "total_collected": 5423,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -20,9 +20,46 @@
   "rss:OpenAI Blog",
   "rss:PyTorch Blog",
   "rss:SemiAnalysis",
-  "rss:Together.ai Blog"
+  "rss:Together.ai Blog",
+  "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "SpAtten: Efficient Sparse Attention Architecture with Cascade Token Head Pruning",
+   "url": "https://github.com/mit-han-lab/spatten",
+   "source": "hackernews",
+   "published_date": "2026-12-13T18:05:34",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "architecture,attention,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-13T19:44:06",
+   "importance": 0.75,
+   "why": "Introduces cascade token head pruning to dynamically slash attention compute."
+  },
+  {
+   "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+   "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors",
+   "source": "hackernews",
+   "published_date": "2026-12-13T01:03:29",
+   "summary": "133 points, 19 comments on HackerNews",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-12-13T19:44:06",
+   "importance": 0.85,
+   "why": "Demonstrates high pilot-line yield for novel graphene transistor manufacturing."
+  },
+  {
+   "title": "Expert Streaming Engine – 1M-context MoE inference on 10 GB VRAM",
+   "url": "https://github.com/xero00000/expert-streaming-engine",
+   "source": "hackernews",
+   "published_date": "2026-12-12T14:44:27",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "inference,quantization,optimization,llm",
+   "area": "inference-engines",
+   "first_seen": "2026-12-13T19:44:06",
+   "importance": 0.8,
+   "why": "Streams 1M context MoE using only 10GB VRAM, lowering hardware barriers."
+  },
   {
    "title": "How US and Chinese LLMs Build on Each Other",
    "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
@@ -862,6 +899,18 @@
    "why": "Compares upcoming sub-2nm process nodes and advanced packaging architectures enabling future accelerator density."
   },
   {
+   "title": "Funding incentives for OSS are changing",
+   "url": "https://jyn.dev/funding-incentives-for-oss-are-changing",
+   "source": "rss:jyn.dev",
+   "published_date": "2026-12-10T00:00:00",
+   "summary": "LLMs are making software cheap, but not hardware",
+   "tags": "hardware,llm",
+   "area": "economics",
+   "first_seen": "2026-12-13T19:44:37",
+   "importance": 0.4,
+   "why": "It highlights the hardware cost bottleneck diverging from software generation costs in the AI stack."
+  },
+  {
    "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
    "url": "https://arxiv.org/abs/2612.17346",
    "source": "hf:papers",
@@ -1004,6 +1053,18 @@
    "first_seen": "2026-12-11T21:43:24",
    "importance": 0.7,
    "why": "It converts autoregressive language models into blockwise continuous-state diffusion generators via joint endpoint reconstruction."
+  },
+  {
+   "title": "How to Train a Frontier LLM-based ASR Model",
+   "url": "https://arxiv.org/abs/2612.15931",
+   "source": "hf:papers",
+   "published_date": "2026-12-10T00:00:00",
+   "summary": "An end-to-end ASR system using CTC pre-training, supervised fine-tuning, and GRPO reinforcement learning achieves state-of-the-art English ASR performance in the 1-billion-parameter class while ablating key design choices.\n\nKeywords: automatic speech recognition, acoustic encoder, pre-trained large language model, pre-training, supervised fine-tuning, reinforcement learning, CTC pre-training, adapter, language model decoder, RL post-training, GRPO, word error rate",
+   "tags": "training,post-training,llm",
+   "area": "training",
+   "first_seen": "2026-12-13T19:43:48",
+   "importance": 0.7,
+   "why": "Combines CTC pre-training, SFT, and GRPO reinforcement learning for a billion-parameter speech recognition architecture."
   },
   {
    "title": "Vercel: Open-weight models went from 7% to 62% of AI Gateway tokens in 2026",
@@ -1833,6 +1894,18 @@
    "why": "BRIDGE improves VLA in-context learning by binding action tokens to observation tokens and reconstructing demonstrations."
   },
   {
+   "title": "Preserving Task Principles in Recursive Self-Play",
+   "url": "https://arxiv.org/abs/2612.14114",
+   "source": "hf:papers",
+   "published_date": "2026-12-09T00:00:00",
+   "summary": "Retention-Guided Self-Play improves language models' task performance and adherence to reasoning principles by generating and validating tasks while constraining updates with retained references.\n\nKeywords: recursive self-play, language models, task generation, evolving curricula, principle forgetting, Constraint Fidelity, Protocol, Grounding, Representation, Retention-Guided Self-Play, Questioner, Solver, reference tasks, verification, candidate task-response pairs, dynamically refreshed reference bank, reference negative log-likelihood (NLL), gradient projection, retained references, Skill Self-Play, recursive self-improvement, Qwen, Gemma, API-Bank, ZebraLogic, MATH, DeepMath, BFCL, call-stage protocol adherence",
+   "tags": "training,post-training,llm",
+   "area": "training",
+   "first_seen": "2026-12-13T19:43:48",
+   "importance": 0.6,
+   "why": "Applies retention constraints during recursive self-play to prevent principle forgetting in language model curricula."
+  },
+  {
    "title": "Exploring Visual Representations for World-Action Models",
    "url": "https://arxiv.org/abs/2612.12528",
    "source": "hf:papers",
@@ -2611,6 +2684,18 @@
    "first_seen": "2026-12-10T20:36:47",
    "importance": 0.7,
    "why": "Evaluating coding harnesses across identical checkpoints reveals a threefold token cost variation driven by harness design."
+  },
+  {
+   "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+   "url": "https://arxiv.org/abs/2612.13611",
+   "source": "hf:papers",
+   "published_date": "2026-12-08T00:00:00",
+   "summary": "A method uses visual changes in individual robot body-part motion to detect action boundaries and guide a vision-language model in annotating subtasks, improving temporal annotation and supervision for high-level policies, vision-language-action models, and world models.\n\nKeywords: robot foundation models, high-level policies, vision-language-action (VLA) policies, vision-language models (VLMs), subtask annotations, high-level planning, subtask-conditioned action generation, Visual Action-Grounded subtask Annotation (VAGA), action event boundaries, boundary frames, VLA models, world models",
+   "tags": "training,multimodal",
+   "area": "training",
+   "first_seen": "2026-12-13T19:43:48",
+   "importance": 0.6,
+   "why": "Uses body-part visual motion changes to automate subtask boundary detection and supervision for vision-language models."
   },
   {
    "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions",
@@ -4263,6 +4348,18 @@
    "first_seen": "2026-12-05T22:55:50",
    "importance": 0.2,
    "why": "Provides specific API pricing and context length for the Step 5 model on Together AI."
+  },
+  {
+   "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+   "url": "https://arxiv.org/abs/2612.08451",
+   "source": "hf:papers",
+   "published_date": "2026-12-05T00:00:00",
+   "summary": "EffiMem reduces the cost of long-horizon multimodal agents by jointly optimizing compressed visual memory fidelity and cache-aware execution while preserving task performance.\n\nKeywords: multimodal agents, historical visual observations, long-horizon decisions, key-value (KV) cache, memory management, compression-conditioned visual adaptation, loss-guided memory allocation, cache-aware execution, historical representation levels, memory fidelity, rewrite boundaries, predicted decision loss, serving cost, shared suffix reconstruction, fixed-batch memory controller, resident KV usage, uncached computation, joint planning",
+   "tags": "inference,multimodal,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-13T19:43:48",
+   "importance": 0.7,
+   "why": "Jointly optimizes visual memory compression and KV caching to lower long-horizon multimodal agent execution costs."
   },
   {
    "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
@@ -59896,66 +59993,6 @@
    "first_seen": "2026-08-16T00:53:38",
    "importance": 0.4,
    "why": "Local-first client integration leverages specialized caching branches for efficient edge inference."
-  },
-  {
-   "title": "DeepSeek V4 Flash at 278 tok/s, full precision, no quantization",
-   "url": "https://runinfra.ai/inference-api/deepseek-v4-flash",
-   "source": "hackernews",
-   "published_date": "2026-08-15T13:26:44",
-   "summary": "10 points, 4 comments on HackerNews",
-   "tags": "serving,inference",
-   "area": "inference-engines",
-   "first_seen": "2026-08-15T13:26:44",
-   "importance": 0.5,
-   "why": "High token generation rates at full precision demonstrate advances in serving efficiency."
-  },
-  {
-   "title": "Building an AI Text Detector From Scratch",
-   "url": "https://magazine.sebastianraschka.com/p/ai-detector-from-scratch",
-   "source": "rss:Ahead of AI",
-   "published_date": "2026-08-15T11:54:24",
-   "summary": "An End-to-End Project With Dataset Construction, Model Training, Local Deployment, and RLVR",
-   "tags": "training,post-training",
-   "area": "training",
-   "first_seen": "2026-08-15T11:54:24",
-   "importance": 0.4,
-   "why": "End-to-end pipeline implementation showcases custom dataset curation and reinforcement learning verification."
-  },
-  {
-   "title": "Qwen3.8 27B Coming to Cerebras",
-   "url": "https://twitter.com/cerebras/status/2088419572416147582",
-   "source": "hackernews",
-   "published_date": "2026-08-15T08:04:58",
-   "summary": "3 points, 1 comments on HackerNews",
-   "tags": "hardware,serving",
-   "area": "silicon",
-   "first_seen": "2026-08-15T08:04:58",
-   "importance": 0.4,
-   "why": "Integrating modern dense models onto wafer-scale hardware expands accelerator deployment options."
-  },
-  {
-   "title": "Show HN: Kvcachescope – Why Nvidia-smi is blind to vLLM KV cache leaks",
-   "url": "https://github.com/brian-mwirigi/kvcachescope",
-   "source": "hackernews",
-   "published_date": "2026-08-14T23:11:14",
-   "summary": "4 points, 0 comments on HackerNews",
-   "tags": "serving,systems,inference",
-   "area": "inference-engines",
-   "first_seen": "2026-08-14T23:11:14",
-   "importance": 0.6,
-   "why": "Diagnostic tooling for KV-cache memory leaks addresses critical production serving blind spots."
-  },
-  {
-   "title": "GLM-5.3: How Chinese labs keep stride with the frontier",
-   "url": "https://www.interconnects.ai/p/glm-53-how-chinese-labs-keep-stride",
-   "source": "rss:Interconnects",
-   "published_date": "2026-08-14T21:23:35",
-   "summary": "Hint: It&#8217;s really not a distillation story.",
-   "tags": "architecture,llm,training",
-   "area": "new-models",
-   "first_seen": "2026-08-14T21:23:35",
-   "importance": 0.5,
-   "why": "Frontier architectural developments from international labs maintain competitive baseline progression."
   }
  ]
 }
