@@ -1,7 +1,43 @@
 {
  "month": "2026-08",
- "count": 65,
+ "count": 68,
  "articles": [
+  {
+   "title": "Cutting GPU Inference Energy Use Without Touching the Model",
+   "url": "https://startupfortune.com/hexstellar-founder-on-cutting-gpu-inference-energy-use-without-touching-the-model",
+   "source": "hackernews",
+   "published_date": "2026-08-16T21:14:35",
+   "summary": "2 points, 1 comments on HackerNews",
+   "tags": "hardware,optimization,serving",
+   "area": "inference-engines",
+   "first_seen": "2026-08-16T21:14:35",
+   "importance": 0.5,
+   "why": "System-level energy reduction strategies for GPUs optimize operational costs without model changes."
+  },
+  {
+   "title": "The End of Cheap Data: Rethinking the Scaling Laws",
+   "url": "https://nikolaosvasiloglou.substack.com/p/the-end-of-cheap-data-rethinking",
+   "source": "hackernews",
+   "published_date": "2026-08-16T15:12:57",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "training,llm",
+   "area": "training",
+   "first_seen": "2026-08-16T15:12:57",
+   "importance": 0.6,
+   "why": "Re-evaluating scaling laws in the face of data scarcity redefines pre-training strategies."
+  },
+  {
+   "title": "Privibe - LLM Cli Local first+privacy focus+llama.cpp cache branch + Qwen3.x",
+   "url": "https://github.com/alainnothere/privibe/tree/main",
+   "source": "hackernews",
+   "published_date": "2026-08-16T00:53:38",
+   "summary": "2 points, 1 comments on HackerNews",
+   "tags": "inference,quantization",
+   "area": "inference-engines",
+   "first_seen": "2026-08-16T00:53:38",
+   "importance": 0.4,
+   "why": "Local-first client integration leverages specialized caching branches for efficient edge inference."
+  },
   {
    "title": "DeepSeek V4 Flash at 278 tok/s, full precision, no quantization",
    "url": "https://runinfra.ai/inference-api/deepseek-v4-flash",
