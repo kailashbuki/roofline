@@ -1,7 +1,19 @@
 {
  "month": "2026-08",
- "count": 79,
+ "count": 80,
  "articles": [
+  {
+   "title": "GGUF Quantization Compared: Q4_K_M vs. IQ4_XS vs. IQ4_NL",
+   "url": "https://kaitchup.substack.com/p/choosing-a-gguf-model-k-quants-i",
+   "source": "hackernews",
+   "published_date": "2026-08-18T04:26:08",
+   "summary": "4 points, 0 comments on HackerNews",
+   "tags": "quantization,inference",
+   "area": "inference-methods",
+   "first_seen": "2026-08-18T04:26:08",
+   "importance": 0.4,
+   "why": "Empirical comparison of modern quantization formats helps practitioners balance memory and accuracy."
+  },
   {
    "title": "",
    "url": "https://www.together.ai/blog/deepseek-v4-pro-0813-vs-gpt-5-6-sol-on-deepswe-cost-coding-and-routing",
