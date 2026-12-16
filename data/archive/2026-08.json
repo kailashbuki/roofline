@@ -1,7 +1,31 @@
 {
  "month": "2026-08",
- "count": 80,
+ "count": 82,
  "articles": [
+  {
+   "title": "SK hynix and the HBM Revolution [video]",
+   "url": "https://www.youtube.com/watch?v=Cg5tAujp6Go",
+   "source": "hackernews",
+   "published_date": "2026-08-18T19:05:52",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-08-18T19:05:52",
+   "importance": 0.3,
+   "why": "High-bandwidth memory advancements dictate hardware constraints for modern LLM scaling."
+  },
+  {
+   "title": "Run Massive-Scale UMAP in Minutes Using Multiple GPUs—Without Losing Accuracy",
+   "url": "https://developer.nvidia.com/blog/run-massive-scale-umap-in-minutes-using-multiple-gpus-without-losing-accuracy",
+   "source": "rss:NVIDIA Developer Blog",
+   "published_date": "2026-08-18T16:48:08",
+   "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/agentic-ai-visual-data-processing-768x432.png\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"agentic-ai-visual-data-processing\" width=\"768\" />Uniform Manifold Approximation and Projection (UMAP) is a dimensionality reduction technique widely used for visualization and feature extraction. Applications...",
+   "tags": "systems,optimization",
+   "area": "inference-engines",
+   "first_seen": "2026-10-14T15:43:22",
+   "importance": 0.4,
+   "why": "Multi-GPU distributed UMAP acceleration scales data preprocessing pipelines without sacrificing projection accuracy."
+  },
   {
    "title": "GGUF Quantization Compared: Q4_K_M vs. IQ4_XS vs. IQ4_NL",
    "url": "https://kaitchup.substack.com/p/choosing-a-gguf-model-k-quants-i",

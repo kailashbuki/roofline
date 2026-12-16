@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16T15:53:21Z",
- "previous_generated_at": "2026-12-16T00:57:49Z",
+ "generated_at": "2026-12-16T23:21:27Z",
+ "previous_generated_at": "2026-12-16T15:53:21Z",
  "hot_days": 120,
- "count": 5216,
- "total_collected": 5634,
+ "count": 5223,
+ "total_collected": 5643,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -24,6 +24,18 @@
   "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names",
+   "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names",
+   "source": "rss:PyTorch Blog",
+   "published_date": "2026-12-16T18:50:09",
+   "summary": "<p>If you tune performance in SGLang, TensorRT-LLM, or vLLM, you&#8217;ve probably seen a profiler trace full of kernels with no hint of which PyTorch layer each one came from. This...</p>\n<p>The post <a href=\"https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/\">Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names</a> appeared first on <a href=\"https://pytorch.org\">PyTorch</a>.</p>",
+   "tags": "inference,serving,systems,optimization",
+   "area": "inference-engines",
+   "first_seen": "2026-12-16T23:20:39",
+   "importance": 0.6,
+   "why": "Links low-level CUDA graph kernels to high-level PyTorch layers, easing production serving bottlenecks."
+  },
   {
    "title": "Geographic extraction in 84ms using speculative decoding and custom GPU kernels",
    "url": "https://www.intrace.ai/resources/article/geographic-extraction-physical-risk-intelligence",
@@ -49,6 +61,18 @@
    "why": "Implements GPU-driven KV cache offloading from SSDs to achieve HBM-like latency at scale."
   },
   {
+   "title": "Multi-teacher on-policy distillation (MOPD)",
+   "url": "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
+   "source": "rss:Together.ai Blog",
+   "published_date": "2026-12-16T00:00:00",
+   "summary": "We implement multi-teacher on-policy distillation on Qwen3.8-27B with one Together AI post-training resource: three GRPO experts fused into one student that scores within 1.5 points of each expert, for about $122 of GPU time.",
+   "tags": "training,post-training,optimization,llm",
+   "area": "training",
+   "first_seen": "2026-12-16T23:20:59",
+   "importance": 0.75,
+   "why": "Fuses three GRPO experts into a single student via on-policy distillation for low cost."
+  },
+  {
    "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
    "url": "https://arxiv.org/abs/2612.25141",
    "source": "arxiv",
@@ -70,6 +94,18 @@
    "first_seen": "2026-12-16T15:50:09",
    "importance": 0.6,
    "why": "Makes pretrained diffusion transformers elastic across sparsities without retraining weights."
+  },
+  {
+   "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+   "url": "https://arxiv.org/abs/2612.25128",
+   "source": "arxiv",
+   "published_date": "2026-12-15T18:56:04",
+   "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-frequency pitch. We introduce Pitch-RoPE, a lightweight side stream that brings rotary position embeddings (RoPE) to pitch. It rotates attention by log-frequency, making intervals invariant to transposition. A third-order chroma bispectrum separates chords that share the same pairwise intervals, such as major and minor. A gate reading only the question learns by itself whether a question needs relative pitch, absolute pitch or neither, without routing labels and even for unseen phrasings. Trained on about 49k pitch items from four synthetic waveforms, Pitch-RoPE on Qwen2.5-Omni-7B raises the official PitchBench relative-pitch score from 36.3% for same-data fine-tuning to 51.9% and harmony fro",
+   "tags": "architecture,multimodal,attention",
+   "area": "architecture",
+   "first_seen": "2026-12-16T23:19:58",
+   "importance": 0.6,
+   "why": "Pitch-RoPE introduces log-frequency translation symmetry into rotary position embeddings to fix the relative pitch deficit in audio language models."
   },
   {
    "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
@@ -163,6 +199,30 @@
    "first_seen": "2026-12-16T15:50:09",
    "importance": 0.5,
    "why": "Replaces continuous sequence model invocation with weight-space conditioning for offline reinforcement learning."
+  },
+  {
+   "title": "Observation-Adaptive Spatiotemporal Positional Encoding: A State-Space Perspective",
+   "url": "https://arxiv.org/abs/2612.24951",
+   "source": "arxiv",
+   "published_date": "2026-12-15T17:35:44",
+   "summary": "Spatiotemporal perception is central to physical intelligence. Existing approaches focus primarily on the spatial structure of observations and adopt clock time as the time coordinate. In essence, clock time is measured by reference to physical processes external to the system being modeled, historically the rotation of the Earth and, in modern timekeeping, atomic transitions in cesium-133. A key limitation of using clock time is that the elapsed time does not necessarily reflect the magnitude of state changes in the physical system. To address this limitation, we introduce an intrinsic time coordinate whose increments depend on the magnitude of the system's own state changes. Specifically, we employ a state-space model to estimate these increments from noisy observations and accumulate them to model the intrinsic time coordinate. We then combine this intrinsic time coordinate with spatial coordinates to construct SpatiotemporalPE, a positional encoding method that allows Transformers ",
+   "tags": "architecture,optimization",
+   "area": "architecture",
+   "first_seen": "2026-12-16T23:19:58",
+   "importance": 0.5,
+   "why": "Replaces clock time with observation-adaptive spatiotemporal positional encoding derived from state-space model formulations."
+  },
+  {
+   "title": "AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout",
+   "url": "https://arxiv.org/abs/2612.24915",
+   "source": "arxiv",
+   "published_date": "2026-12-15T17:19:13",
+   "summary": "Binary verification gives no credit for repairing a broken connection if another remains open. Nominal simulation can miss failures under device mismatch. We introduce AMS-LayoutBench, a benchmark for language model agents on 18 fixed analog and mixed-signal netlists in SKY130. We score design rule compliance at individual locations and connectivity on the extracted circuit graph. In controlled tests on all 18 netlists, reconnecting a gate raised the connectivity score in 98.6% of cases where other connections remained open. For layouts that pass physical verification, paired simulations isolate the effect of spatial gradients at fixed local mismatch. Across 216 attempts by four agents, 39 of the 77 layouts that passed without mismatch also passed under mismatch. Even with three attempts per circuit, each agent solved at least one third fewer circuits under mismatch.",
+   "tags": "benchmarks,multimodal",
+   "area": "new-models",
+   "first_seen": "2026-12-16T23:19:58",
+   "importance": 0.4,
+   "why": "AMS-LayoutBench provides graded physical verification and mismatch-aware netlist graph evaluation for analog circuit layout agents."
   },
   {
    "title": "FlashFix: Live Failure Recovery for Distributed Training via Node Hot-Swapping",
@@ -678,6 +738,18 @@
    "importance": 0.0
   },
   {
+   "title": "Velocity-Profile Rescheduling of Pretrained Flow-Matching Image Generators at Small Step Budgets",
+   "url": "https://arxiv.org/abs/2612.24199",
+   "source": "arxiv",
+   "published_date": "2026-12-15T10:44:11",
+   "summary": "Flow-matching image generators sample by integrating an ordinary differential equation, and every integration step costs one network function evaluation (NFE). The study evaluates velocity-profile rescheduling of pretrained models at small step budgets and determines how the best profile depends on the model and the budget. Unlike nonuniform grids designed for diffusion models, the grid of a pretrained flow-matching text-to-image model is set here by a polynomial velocity profile composed with the model's native time shift; this allowed nonlinear profiles to be used with Stable Diffusion 3.5 without retraining. Six profiles were tested on Stable Diffusion 3.5 Medium with the Parti and DrawBench prompts at 2-100 NFE and on a pretrained CIFAR-10 model. With 4 NFE, the ease-in-out profile raised CLIPScore on Parti and DrawBench by 1.52 and 0.94 points over the linear profile and by 3.95 and 2.87 points over the native schedule; with 6 NFE it matched the native schedule run with 8. At 16-2",
+   "tags": "inference,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-16T23:19:58",
+   "importance": 0.5,
+   "why": "Velocity-profile rescheduling modifies the integration grid of pretrained flow-matching generators at low step budgets without retraining."
+  },
+  {
    "title": "CNMSearch: Residency-Preserving Whole-Program Compilation for Compute-Near-Memory Systems",
    "url": "https://arxiv.org/abs/2612.24197",
    "source": "arxiv",
@@ -688,6 +760,18 @@
    "first_seen": "2026-12-16T15:50:09",
    "importance": 0.6,
    "why": "Implements residency-preserving whole-program compilation to optimize data locality on compute-near-memory hardware."
+  },
+  {
+   "title": "A Scalable Autoregressive Foundation Model for Versatile Cardiovascular Signal Generation",
+   "url": "https://arxiv.org/abs/2612.24164",
+   "source": "arxiv",
+   "published_date": "2026-12-15T10:18:59",
+   "summary": "Cardiovascular diseases account for nearly one in three deaths worldwide. Continuous monitoring of cardiac electrical activity and haemodynamics supports early detection and diagnosis. However, artefacts, interruptions, reliance on invasive sensors and limited observation windows complicate simultaneous signal acquisition. Here we introduce OmniCardio, the first autoregressive foundation model for versatile cardiovascular signal generation. By performing next-token prediction over compressed waveform tokens, we scale pretraining to 8,424 hours of recordings, from which OmniCardio learns how signals relate within each heartbeat and evolve across successive heartbeats. It unifies denoising, imputation and cross-modal translation across 33 settings, with any combination of photoplethysmography (PPG), electrocardiography (ECG) and arterial blood pressure (ABP) signals as input and each as the target. OmniCardio achieves substantially lower mean absolute errors than its diffusion-based coun",
+   "tags": "multimodal,llm",
+   "area": "new-models",
+   "first_seen": "2026-12-16T23:19:58",
+   "importance": 0.6,
+   "why": "OmniCardio applies an autoregressive foundation model architecture to generate continuous cardiovascular signals."
   },
   {
    "title": "From Offline Trajectories to Online Adaptation: A Multimodal JEPA Pretraining Study on Pokemon Red",
@@ -720,8 +804,10 @@
    "published_date": "2026-12-15T10:13:13",
    "summary": "The ALICE GPU TPC reconstruction is implemented by many GPU functions (kernels). Each kernel requires a block and a grid size to control GPU thread spawning, and may also need additional parameters like memory buffer sizes or pre-processing flags. Moreover, ALICE undertakes an aggressive GPU optimization by mapping grid and block sizes to launch bounds, optional compiler hints affecting hardware resource usage. By exploiting RunTime Compilation, this compile-time optimization is made available at runtime, unlocking a further level of performance tuning. Several kernels may run concurrently on ",
    "tags": "optimization,hardware",
-   "area": "other",
-   "first_seen": "2026-12-16T15:50:09"
+   "area": "inference-engines",
+   "first_seen": "2026-12-16T15:50:09",
+   "importance": 0.4,
+   "why": "Automates runtime compilation tuning using execution feedback, reducing kernel execution time without manual intervention."
   },
   {
    "title": "On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models",
@@ -729,9 +815,11 @@
    "source": "arxiv",
    "published_date": "2026-12-15T10:12:59",
    "summary": "We show that any exponentially-tilted diffusion model trained on a joint distribution solves an entropy-regularized optimal transport (OT) problem with the data coupling as reference, which we denote ``data-regularized'' entropic OT problem. We show that our proposed solution is optimal with respect to shifted marginals and we derive its exact relation to the classical entropic OT plan through a mutual information identity. Thanks to the flexibility in choosing data couplings and cost functions, our framework readily applies across diverse domains in chemistry and biology that typically requir",
-   "tags": "",
-   "area": "other",
-   "first_seen": "2026-12-16T15:50:09"
+   "tags": "training,optimization",
+   "area": "new-models",
+   "first_seen": "2026-12-16T15:50:09",
+   "importance": 0.5,
+   "why": "Establishes a mathematical equivalence between exponentially-tilted diffusion models and entropy-regularized optimal transport."
   },
   {
    "title": "Discrete-to-Continuous Latent Mapping for Autoregressive Text Rendering",
@@ -740,8 +828,10 @@
    "published_date": "2026-12-15T09:58:54",
    "summary": "Autoregressive (AR) models have emerged as a unified framework for vision-language understanding and generation, demonstrating strong semantic planning and instruction-following capabilities. However, AR models remain less reliable than diffusion models in text rendering. Discrete visual tokenizers discard local details during vector quantization (VQ), while prior work mainly addresses this issue by designing stronger tokenizers, which typically requires retraining or adapting the AR backbone when the tokenizer interface changes. We take a fundamentally different route: mapping internal VQ-dom",
    "tags": "quantization",
-   "area": "other",
-   "first_seen": "2026-12-16T15:50:09"
+   "area": "architecture",
+   "first_seen": "2026-12-16T15:50:09",
+   "importance": 0.6,
+   "why": "Introduces a discrete-to-continuous latent mapping to bridge the text-rendering reliability gap in autoregressive vision-language models."
   },
   {
    "title": "KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU",
@@ -750,8 +840,10 @@
    "published_date": "2026-12-15T09:43:57",
    "summary": "As AI workloads demand more computation, accelerating operators that account for a substantial share of runtime can reduce overall latency. Large language models (LLMs) can use hardware feedback to iteratively refine kernel implementations and adapt them to different accelerators. However, existing benchmarks provide limited insight into how effectively LLMs optimize performance-critical operators across diverse hardware platforms under a common evaluation protocol. We introduce KernelRank, a comprehensive benchmark for evaluating how LLMs optimize kernels through recursive self-improvement (R",
    "tags": "optimization,hardware,llm",
-   "area": "other",
-   "first_seen": "2026-12-16T15:50:09"
+   "area": "inference-engines",
+   "first_seen": "2026-12-16T15:50:09",
+   "importance": 0.5,
+   "why": "Provides a multi-accelerator benchmark suite evaluating LLM-driven iterative operator optimization across diverse hardware backends."
   },
   {
    "title": "Reverse-Verify-then-Forward: Building Optimal Synthetic Data for Training Small Language Models on Incremental Clinical Note Generation",
@@ -760,8 +852,10 @@
    "published_date": "2026-12-15T09:42:37",
    "summary": "Training a small language model for incremental clinical note generation requires intermediate document states: partial notes reflecting what should be documented after each segment of a conversation. These do not exist in any standard dataset. We treat their generation as a pipeline engineering problem. Using five frontier language models as both generators and evaluators, we work through each design decision: which model writes the best initial notes, whether intermediates should be built forward from scratch or peeled back from the complete note, which model verifies most reliably, and how ",
    "tags": "llm",
-   "area": "other",
-   "first_seen": "2026-12-16T15:50:09"
+   "area": "training",
+   "first_seen": "2026-12-16T15:50:09",
+   "importance": 0.5,
+   "why": "Uses multi-model consensus pipelines to generate missing intermediate document states for clinical note training data."
   },
   {
    "title": "Chinese AI developers shrink KV cache to skirt AI's memory wall",
@@ -1722,6 +1816,18 @@
    "why": "Irodori-TTS v5 introduces a four-step distilled diffusion transformer variant for efficient continuous latent speech synthesis."
   },
   {
+   "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+   "url": "https://arxiv.org/abs/2612.20089",
+   "source": "hf:papers",
+   "published_date": "2026-12-12T00:00:00",
+   "summary": "Visual reasoning is framed as compute-constrained active perceptual inference, where models decide what to observe, retain, and when to answer, and evaluation should test responsiveness to visual evidence under matched compute budgets.\n\nKeywords: visual reasoning, compute-constrained active perceptual inference, multimodal training, latent reasoning, agentic vision, video understanding, inference efficiency, training signals, latent states, bounded memory, adaptive allocation of compute, matched compute budgets, fixed policy",
+   "tags": "inference,multimodal,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-16T23:20:00",
+   "importance": 0.7,
+   "why": "It models visual reasoning as compute-constrained active perception, optimizing active inference under strict budget limits."
+  },
+  {
    "title": "Valen-Decision-1.5 Technical Report",
    "url": "https://arxiv.org/abs/2612.19976",
    "source": "hf:papers",
@@ -2439,6 +2545,18 @@
    "first_seen": "2026-12-14T21:59:47",
    "importance": 0.6,
    "why": "CoWISE jointly trains a shared-backbone world model and agent so task outcomes directly shape predictions in smaller models."
+  },
+  {
+   "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+   "url": "https://arxiv.org/abs/2612.18018",
+   "source": "hf:papers",
+   "published_date": "2026-12-11T00:00:00",
+   "summary": "InferGen is a compiler and runtime that enables model-agnostic ad hoc inference by automatically transforming training forward computations into efficient incremental execution and lowering them to existing inference engines without modifying original model implementations.\n\nKeywords: large language models (LLMs), inference engines, model-agnostic ad hoc inference, operator semantics, forward computation, incremental execution, state management semantics, vLLM, SGLang, HuggingFace Transformers, standalone native runtime, full-prefix execution, compiled plans, Qwen3-8B, LFM2-2.6B",
+   "tags": "inference,serving,systems,llm",
+   "area": "inference-engines",
+   "first_seen": "2026-12-16T23:20:00",
+   "importance": 0.8,
+   "why": "InferGen compiles arbitrary PyTorch training graphs into incremental inference runs without engine-specific modifications."
   },
   {
    "title": "The Open Data Behind Nemotron Models",
@@ -62304,30 +62422,6 @@
    "first_seen": "2026-08-19T00:14:25",
    "importance": 0.4,
    "why": "New rack-scale hardware design pushes cluster performance limits for dense AI workloads."
-  },
-  {
-   "title": "SK hynix and the HBM Revolution [video]",
-   "url": "https://www.youtube.com/watch?v=Cg5tAujp6Go",
-   "source": "hackernews",
-   "published_date": "2026-08-18T19:05:52",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "hardware",
-   "area": "silicon",
-   "first_seen": "2026-08-18T19:05:52",
-   "importance": 0.3,
-   "why": "High-bandwidth memory advancements dictate hardware constraints for modern LLM scaling."
-  },
-  {
-   "title": "Run Massive-Scale UMAP in Minutes Using Multiple GPUs—Without Losing Accuracy",
-   "url": "https://developer.nvidia.com/blog/run-massive-scale-umap-in-minutes-using-multiple-gpus-without-losing-accuracy",
-   "source": "rss:NVIDIA Developer Blog",
-   "published_date": "2026-08-18T16:48:08",
-   "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/agentic-ai-visual-data-processing-768x432.png\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"agentic-ai-visual-data-processing\" width=\"768\" />Uniform Manifold Approximation and Projection (UMAP) is a dimensionality reduction technique widely used for visualization and feature extraction. Applications...",
-   "tags": "systems,optimization",
-   "area": "inference-engines",
-   "first_seen": "2026-10-14T15:43:22",
-   "importance": 0.4,
-   "why": "Multi-GPU distributed UMAP acceleration scales data preprocessing pipelines without sacrificing projection accuracy."
   }
  ]
 }

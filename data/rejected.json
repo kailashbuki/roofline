@@ -1,5 +1,5 @@
 {
- "count": 4966,
+ "count": 4988,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -4966,6 +4966,28 @@
   "https://huggingface.co/blog/tokenizers-v1-release",
   "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
   "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
-  "https://www.anthropic.com/research/economic-index-december-2026-report"
+  "https://www.anthropic.com/research/economic-index-december-2026-report",
+  "https://arxiv.org/abs/2612.25135",
+  "https://arxiv.org/abs/2612.25092",
+  "https://arxiv.org/abs/2612.25088",
+  "https://arxiv.org/abs/2612.24970",
+  "https://arxiv.org/abs/2612.24873",
+  "https://arxiv.org/abs/2612.24235",
+  "https://arxiv.org/abs/2612.24215",
+  "https://arxiv.org/abs/2612.24183",
+  "https://arxiv.org/abs/2612.24168",
+  "https://arxiv.org/abs/2612.24166",
+  "https://arxiv.org/abs/2612.24137",
+  "https://arxiv.org/abs/2612.24121",
+  "https://arxiv.org/abs/2612.12963",
+  "https://arxiv.org/abs/2612.07945",
+  "https://arxiv.org/abs/2612.20272",
+  "https://nostrface.co/",
+  "https://developers.openai.com/api/docs/deprecations",
+  "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
+  "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance",
+  "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills",
+  "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson"
  ]
 }
