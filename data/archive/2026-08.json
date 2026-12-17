@@ -1,7 +1,67 @@
 {
  "month": "2026-08",
- "count": 88,
+ "count": 93,
  "articles": [
+  {
+   "title": "Inference Engineering: A free book on the systems behind AI inference",
+   "url": "https://www.baseten.co/inference-engineering",
+   "source": "hackernews",
+   "published_date": "2026-08-19T18:00:59",
+   "summary": "3 points, 1 comments on HackerNews",
+   "tags": "inference,serving,systems",
+   "area": "inference-engines",
+   "first_seen": "2026-08-19T18:00:59",
+   "importance": 0.3,
+   "why": "Educational resource covering production AI inference system architecture."
+  },
+  {
+   "title": "Unsloth releases Dynamic v3 quantizations of Qwen3.8-27B",
+   "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/discussions/74",
+   "source": "hackernews",
+   "published_date": "2026-08-19T17:59:25",
+   "summary": "4 points, 0 comments on HackerNews",
+   "tags": "quantization,compression",
+   "area": "inference-methods",
+   "first_seen": "2026-08-19T17:59:25",
+   "importance": 0.3,
+   "why": "Releases new dynamic quantization schemes for efficient LLM execution."
+  },
+  {
+   "title": "Cerebras chips rival Nvidia GPUs for AI [video]",
+   "url": "https://www.youtube.com/watch?v=qC_lCFTOJU0",
+   "source": "hackernews",
+   "published_date": "2026-08-19T16:51:23",
+   "summary": "4 points, 1 comments on HackerNews",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-08-19T16:51:23",
+   "importance": 0.5,
+   "why": "Evaluates waferscale accelerator performance against traditional GPU clusters."
+  },
+  {
+   "title": "Show HN: nanoAlphaZero – Train a grandmaster-level chess model in 24h with TPUs",
+   "url": "https://github.com/wtedw/nanoAlphaZero",
+   "source": "hackernews",
+   "published_date": "2026-08-19T16:26:42",
+   "summary": "3 points, 0 comments on HackerNews",
+   "tags": "training,hardware",
+   "area": "training",
+   "first_seen": "2026-08-19T16:26:42",
+   "importance": 0.4,
+   "why": "Reproducible implementation for training grandmaster-level chess models efficiently on TPUs."
+  },
+  {
+   "title": "Marvell gives Google option to buy $12.2B stake in TPU deal",
+   "url": "https://www.reuters.com/technology/marvell-grants-google-122-billion-stock-warrant-custom-chip-deal-2026-08-19",
+   "source": "hackernews",
+   "published_date": "2026-08-19T15:45:23",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-08-19T15:45:23",
+   "importance": 0.5,
+   "why": "Financial structure of Google's custom chip manufacturing partnership with Marvell."
+  },
   {
    "title": "Cerebras Overclocks WSE-3 Waferscale Engine to Boost Inference in \"Nexus\" CS-4",
    "url": "https://www.nextplatform.com/compute/2026/08/19/cerebras-overclocks-wse-3-waferscale-engine-to-boost-inference-oomph-in-nexus-cs-4/5289400",
