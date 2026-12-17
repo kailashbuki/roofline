@@ -1,7 +1,79 @@
 {
  "month": "2026-08",
- "count": 82,
+ "count": 88,
  "articles": [
+  {
+   "title": "Cerebras Overclocks WSE-3 Waferscale Engine to Boost Inference in \"Nexus\" CS-4",
+   "url": "https://www.nextplatform.com/compute/2026/08/19/cerebras-overclocks-wse-3-waferscale-engine-to-boost-inference-oomph-in-nexus-cs-4/5289400",
+   "source": "hackernews",
+   "published_date": "2026-08-19T09:04:01",
+   "summary": "5 points, 0 comments on HackerNews",
+   "tags": "hardware,inference",
+   "area": "silicon",
+   "first_seen": "2026-08-19T09:04:01",
+   "importance": 0.6,
+   "why": "Hardware overclocking of waferscale engines to improve LLM inference throughput."
+  },
+  {
+   "title": "Thoughts about Scaling Law (from Z.ai Cofounder)",
+   "url": "https://xcancel.com/jietang/status/2089941544581403107",
+   "source": "hackernews",
+   "published_date": "2026-08-19T08:24:19",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "training,llm",
+   "area": "training",
+   "first_seen": "2026-08-19T08:24:19",
+   "importance": 0.4,
+   "why": "Industry perspectives on scaling laws and compute efficiency limits."
+  },
+  {
+   "title": "Thoughts About Scaling Law",
+   "url": "https://twitter.com/jietang/status/2089941544581403107",
+   "source": "hackernews",
+   "published_date": "2026-08-19T05:52:03",
+   "summary": "7 points, 3 comments on HackerNews",
+   "tags": "training,llm",
+   "area": "training",
+   "first_seen": "2026-08-19T05:52:03",
+   "importance": 0.4,
+   "why": "Analysis of neural scaling behaviors and compute-optimal training frontiers."
+  },
+  {
+   "title": "Cerebras's Next Generation CS-4: Fast Just Got Faster",
+   "url": "https://newsletter.semianalysis.com/p/cerebrass-next-generation-cs-4-fast",
+   "source": "rss:SemiAnalysis",
+   "published_date": "2026-08-19T01:32:08",
+   "summary": "Double the Performance with Double the Power",
+   "tags": "hardware,inference",
+   "area": "silicon",
+   "first_seen": "2026-08-19T01:32:08",
+   "importance": 0.6,
+   "why": "Hardware generation update doubling performance per watt for waferscale processors."
+  },
+  {
+   "title": "Cerebras CS-4",
+   "url": "https://www.cerebras.ai/cs4",
+   "source": "hackernews",
+   "published_date": "2026-08-19T00:28:18",
+   "summary": "464 points, 275 comments on HackerNews",
+   "tags": "hardware,inference",
+   "area": "silicon",
+   "first_seen": "2026-08-19T00:28:18",
+   "importance": 0.6,
+   "why": "Community discussion and technical reception of new waferscale AI accelerator hardware."
+  },
+  {
+   "title": "Cerebras CS-4 rack systems juice chips for every last drop of AI performance",
+   "url": "https://www.theregister.com/systems/2026/08/19/cerebras-cs-4-rack-systems-juice-chips-for-every-last-drop-of-ai-performance/5289286",
+   "source": "hackernews",
+   "published_date": "2026-08-19T00:14:25",
+   "summary": "4 points, 1 comments on HackerNews",
+   "tags": "hardware,systems",
+   "area": "silicon",
+   "first_seen": "2026-08-19T00:14:25",
+   "importance": 0.4,
+   "why": "New rack-scale hardware design pushes cluster performance limits for dense AI workloads."
+  },
   {
    "title": "SK hynix and the HBM Revolution [video]",
    "url": "https://www.youtube.com/watch?v=Cg5tAujp6Go",
