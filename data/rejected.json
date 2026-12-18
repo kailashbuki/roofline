@@ -1,5 +1,5 @@
 {
- "count": 5058,
+ "count": 5075,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5058,6 +5058,23 @@
   "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology",
   "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
   "https://latent.space/p/top-5-ai-dev-trends-2026",
-  "https://latent.space/p/langchain-agents"
+  "https://latent.space/p/langchain-agents",
+  "https://arxiv.org/abs/2612.23279",
+  "https://arxiv.org/abs/2612.28044",
+  "https://arxiv.org/abs/2612.25928",
+  "https://arxiv.org/abs/2612.29005",
+  "https://arxiv.org/abs/2612.29408",
+  "https://arxiv.org/abs/2612.26425",
+  "https://arxiv.org/abs/2612.29238",
+  "https://arxiv.org/abs/2612.22854",
+  "https://arxiv.org/abs/2612.27404",
+  "https://arxiv.org/abs/2612.17885",
+  "https://arxiv.org/abs/2612.06836",
+  "https://arxiv.org/abs/2612.25719",
+  "https://arxiv.org/abs/2612.21142",
+  "https://arxiv.org/abs/2612.27224",
+  "https://github.com/SikamikanikoBG/patzer",
+  "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "https://latent.space/p/ainews-claude-conjectures"
  ]
 }
