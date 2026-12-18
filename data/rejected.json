@@ -1,5 +1,5 @@
 {
- "count": 5078,
+ "count": 5099,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5078,6 +5078,27 @@
   "https://latent.space/p/ainews-claude-conjectures",
   "https://huggingface.co/blog/qwen4-harness-adapters",
   "https://openai.com/index/introducing-gpt-live-1-2",
-  "https://latent.space/p/atlassian"
+  "https://latent.space/p/atlassian",
+  "https://arxiv.org/abs/2612.29117",
+  "https://arxiv.org/abs/2612.28947",
+  "https://arxiv.org/abs/2612.28879",
+  "https://arxiv.org/abs/2612.28835",
+  "https://arxiv.org/abs/2612.28764",
+  "https://arxiv.org/abs/2612.28730",
+  "https://arxiv.org/abs/2612.29393",
+  "https://arxiv.org/abs/2612.25628",
+  "https://arxiv.org/abs/2612.29367",
+  "https://arxiv.org/abs/2612.28814",
+  "https://arxiv.org/abs/2612.28817",
+  "https://arxiv.org/abs/2612.29327",
+  "https://arxiv.org/abs/2612.09051",
+  "https://arxiv.org/abs/2612.21511",
+  "https://github.com/shenli/mini-infer",
+  "https://research.google/blog/mathematical-proof-discovery-with-gemini",
+  "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+  "https://openai.com/index/human-oversight-of-ai-research",
+  "https://openai.com/index/how-we-built-intelligent-ui",
+  "https://openai.com/index/market-beyond-your-means",
+  "https://latent.space/p/databricks-unity-ontology"
  ]
 }

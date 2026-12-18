@@ -1,7 +1,66 @@
 {
  "month": "2026-08",
- "count": 96,
+ "count": 101,
  "articles": [
+  {
+   "title": "Teaching a local LLM to reason about a new domain through continued pretraining",
+   "url": "https://www.teachmecoolstuff.com/viewarticle/teaching-a-local-llm-a-new-domain",
+   "source": "hackernews",
+   "published_date": "2026-08-20T20:52:00",
+   "summary": "6 points, 0 comments on HackerNews",
+   "tags": "training,llm",
+   "area": "training",
+   "first_seen": "2026-08-20T20:52:00",
+   "importance": 0.4,
+   "why": "Practical evaluation of domain adaptation via continued pretraining for localized reasoners."
+  },
+  {
+   "title": "Benchmarking Speculative Decoding on DGX Spark: 11.5 → 29.5 tok/s",
+   "url": "https://alephinitesimal.com/posts/bandwidth-ceiling.html",
+   "source": "hackernews",
+   "published_date": "2026-08-20T18:59:52",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "inference,optimization,hardware",
+   "area": "inference-engines",
+   "first_seen": "2026-08-20T18:59:52",
+   "importance": 0.4,
+   "why": "Demonstrates substantial speculative decoding speedups on specific hardware configurations."
+  },
+  {
+   "title": "vLLM Running Natively on Windows with ROCm for AMD RDNA2 (RX 6000)",
+   "url": "https://github.com/sebastianmechno-sys/vllm-rocm-windows-rdna2",
+   "source": "hackernews",
+   "published_date": "2026-08-20T17:46:42",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "inference,serving,hardware",
+   "area": "inference-engines",
+   "first_seen": "2026-08-20T17:46:42",
+   "importance": 0.3,
+   "why": "Expands vLLM deployment reach to AMD consumer hardware via ROCm."
+  },
+  {
+   "title": "The Watcher Is the Product",
+   "url": "https://www.airealist.ai/p/the-watcher-is-the-product",
+   "source": "airealist",
+   "published_date": "2026-08-20T17:27:43",
+   "summary": "DeepSeek gave the agent harness away. OpenAI is taxing itself to watch its own. SpaceX paid $60 billion for one. All three just told you where the value went.",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2026-08-20T17:27:43",
+   "importance": 0.0
+  },
+  {
+   "title": "Up to 3.2x Faster Inference with LFM2.5-DSpark",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm25-dspark",
+   "source": "rss:Hugging Face Blog",
+   "published_date": "2026-08-20T16:52:57",
+   "summary": "",
+   "tags": "inference,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-08-20T16:52:57",
+   "importance": 0.4,
+   "why": "Provides significant inference acceleration using specialized liquid foundation model architectures."
+  },
   {
    "title": "Show HN: Ullis – Local Ternary Moe-Kan Training and Inference Engine in Rust",
    "url": "https://github.com/Vladislav-Kalinkin/ullis",

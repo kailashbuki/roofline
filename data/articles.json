@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T16:41:46Z",
- "previous_generated_at": "2026-12-18T11:00:32Z",
+ "generated_at": "2026-12-18T20:58:41Z",
+ "previous_generated_at": "2026-12-18T16:41:46Z",
  "hot_days": 120,
- "count": 5371,
- "total_collected": 5805,
+ "count": 5382,
+ "total_collected": 5821,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -24,6 +24,18 @@
   "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+   "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo",
+   "source": "rss:NVIDIA Developer Blog",
+   "published_date": "2026-12-18T17:00:00",
+   "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/dynamo-crop-768x432.png\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"dynamo crop\" width=\"768\" />An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+   "tags": "inference,serving,systems",
+   "area": "inference-engines",
+   "first_seen": "2026-12-18T20:58:23",
+   "importance": 0.4,
+   "why": "Containerization of inference engines isolates deployments, addressing the gap between raw hardware throughput and actual user-facing gains."
+  },
   {
    "title": "DeepSeek's 3FS adds erasure coding and a dedicated KV cache client",
    "url": "https://github.com/deepseek-ai/3FS/tree/vnext",
@@ -46,6 +58,18 @@
    "area": "other",
    "first_seen": "2026-12-18T10:59:26",
    "importance": 0.0
+  },
+  {
+   "title": "Multi-cluster is where you start, not where you end up",
+   "url": "https://www.together.ai/blog/multi-cluster-fine-tuning",
+   "source": "rss:Together.ai Blog",
+   "published_date": "2026-12-18T00:00:00",
+   "summary": "Why a fine-tuning service is multi-cluster from day one, and how we run ours: a portable dataplane, a cluster per workload, and GPUs that scale with the job queue.",
+   "tags": "serving,systems,inference",
+   "area": "inference-engines",
+   "first_seen": "2026-12-18T20:58:20",
+   "importance": 0.4,
+   "why": "A portable dataplane architecture decouples fine-tuning workloads across isolated clusters for dynamic GPU scaling."
   },
   {
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -489,6 +513,18 @@
    "why": "Combines atomic-task training, thinking allowance rewards, and context dropping to reduce robot agent training costs."
   },
   {
+   "title": "Stability of deep test-time-training memories: divergence and silent collapse",
+   "url": "https://arxiv.org/abs/2612.29065",
+   "source": "arxiv",
+   "published_date": "2026-12-17T16:22:51",
+   "summary": "Test-time-training memories, popularised by Titans and ATLAS, store the past in the weights of a small neural network. This network keeps learning while the model reads the input sequence: each new token triggers a gradient step on the network's prediction error. The memory thus updates at a fixed cost, regardless of the context length. The mechanism is fragile. The memory is a network continuously rewritten by the data it must retain, and several works report instabilities. Yet no stability condition has been established for a memory that is itself a deep network. We study this stability on two independent implementations, ours and the most widely used open implementation. We find two ways in which these memories fail. The first is divergence. The error on which the memory learns, its inner loss, has a curvature that depends on the memory's weights themselves. When the weights grow, the curvature grows, the next gradient step makes them grow further, and they tend to infinity within a",
+   "tags": "architecture,training,llm",
+   "area": "architecture",
+   "first_seen": "2026-12-18T20:57:17",
+   "importance": 0.75,
+   "why": "Identifies hidden gradient-step instabilities in test-time training memory networks, revealing silent divergence risks."
+  },
+  {
    "title": "When One Sequence Stops: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving",
    "url": "https://arxiv.org/abs/2612.29041",
    "source": "arxiv",
@@ -535,6 +571,18 @@
    "first_seen": "2026-12-18T10:58:07",
    "importance": 0.55,
    "why": "Proposes a hyperdimensional computing framework for digital codebook beamforming to lower edge and on-board inference energy."
+  },
+  {
+   "title": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
+   "url": "https://arxiv.org/abs/2612.29028",
+   "source": "arxiv",
+   "published_date": "2026-12-17T16:05:59",
+   "summary": "Long-term memory systems enable LLM agents to retain and reuse information across long-horizon interactions. Existing systems often achieve strong performance through scenario-specific prompt engineering and manually configured workflows, where memory operations are tailored to particular tasks. Although effective within their target settings, such designs require repeated policy engineering as memory characteristics and task requirements change. We therefore formulate long-term memory management as instance-conditioned policy specialization over a shared space of executable decisions. We present MemDirector, an adaptive memory-management framework that couples a shared memory execution pipeline with a learnable policy router. Conditioned on the memory context and downstream questions, the router selects a structured skill specifying the writing preference, conflict policy, topic policy, retrieval mode, fusion policy, and answer policy. Each skill component is then dispatched to its co",
+   "tags": "inference,optimization,llm",
+   "area": "inference-methods",
+   "first_seen": "2026-12-18T20:57:17",
+   "importance": 0.65,
+   "why": "Replaces manual prompt engineering with instance-conditioned policy routing to manage long-term agent memory dynamically."
   },
   {
    "title": "What Does Logit Distillation Preserve in Pre-Trained Class-Incremental Learning?",
@@ -631,6 +679,18 @@
    "first_seen": "2026-12-18T10:58:07",
    "importance": 0.7,
    "why": "Models how compute restrictions, subsidies, and independent hosts impact model design and API pricing in the LLM market."
+  },
+  {
+   "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
+   "url": "https://arxiv.org/abs/2612.28931",
+   "source": "arxiv",
+   "published_date": "2026-12-17T15:31:31",
+   "summary": "Streaming video understanding requires retaining visual history before future queries are known and identifying relevant evidence once they arrive.We present \\textbf{InMem}, a framework that uses a frozen answering model's forward representations to organize history and backward prediction signals to guide evidence selection.During streaming, InMem detects event transitions in decoder hidden states and groups frames into event blocks with compact low-resolution caches.At query time, integrated gradients estimate each block's contribution to answer predictions and guide selection under a fixed visual token budget.For multiple-choice queries, attribution differences across candidate answers favor blocks that distinguish competing hypotheses.The same model then revisits selected source frames at higher spatial resolution with denser temporal sampling to confirm or revise its preliminary prediction.InMem thus couples compact memory with detailed evidence processing, requiring neither auxil",
+   "tags": "inference,multimodal,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-18T20:57:17",
+   "importance": 0.7,
+   "why": "Uses frozen VLM hidden states and backward prediction signals to organize video streaming memory without extra training."
   },
   {
    "title": "GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation",
@@ -739,6 +799,42 @@
    "why": "Formulates neural networks as an alternating sequence of alignment and folding operations across architectures."
   },
   {
+   "title": "Approximation Theory for Transformers",
+   "url": "https://arxiv.org/abs/2612.28866",
+   "source": "arxiv",
+   "published_date": "2026-12-17T15:00:43",
+   "summary": "We establish the first comprehensive approximation theory for positional transformers that parallels classical approximation theory for neural networks (NNs). (i) We prove universal approximation uniformly on compact sets; in $L_μ^p$; uniformly on compact sets together with derivatives up to order $k$; in weighted Sobolev norms. (ii) We establish $L^p$, Sobolev, $C^k$, and Barron approximation rates. (iii) The $L^p$ rate is optimal under continuous parameter selection. The dimension-dependent rates also account for local and sparse token dependence. All these results follow from an exact realization theorem, showing that a positional transformer with masked attention, acting on $n$ tokens, realizes families of NNs with shared weights and affine positional biases. This yields a transfer principle by which transformers inherit NN universality results and approximation rates.",
+   "tags": "architecture,llm",
+   "area": "architecture",
+   "first_seen": "2026-12-18T20:57:17",
+   "importance": 0.8,
+   "why": "Provides the first comprehensive universal approximation theory and convergence rates specifically for positional transformers."
+  },
+  {
+   "title": "APEX: Accuracy Projection from Verifier-Labeled Experience for Offline RLVR",
+   "url": "https://arxiv.org/abs/2612.28864",
+   "source": "arxiv",
+   "published_date": "2026-12-17T15:00:14",
+   "summary": "Reinforcement learning with verifiable rewards (RLVR) is often presented as online KL-regularized policy improvement, while practical offline pipelines cache responses and reuse verifier labels. After logging, the learner cannot explore beyond reference support, so those labels can only justify a reference-supported policy. Reward-weighted and rejection-sampling SFT convert verifier labels into imitation weights or filters, but they do not isolate the policy target induced by binary-verifier RLVR. We identify that target as the accuracy-optimal reference projection, which is the zero-temperature limit of KL-regularized RLVR and, equivalently, the minimum-KL reference-supported policy with unit verifier accuracy. This projection formulates offline RLVR as a Bernoulli density-ratio problem in which correct responses support the projected policy and incorrect responses identify reference mass to remove. APEX (Accuracy Projection from Verifier-Labeled Experience) fits the KL reward-policy ",
+   "tags": "training,post-training,llm",
+   "area": "training",
+   "first_seen": "2026-12-18T20:57:17",
+   "importance": 0.7,
+   "why": "Projects offline policy improvement accuracy limits from verifier-labeled cached experience without extra exploration."
+  },
+  {
+   "title": "Kwen: From Post-Trained Qwen to Fixed-State Recurrence",
+   "url": "https://arxiv.org/abs/2612.28848",
+   "source": "arxiv",
+   "published_date": "2026-12-17T14:55:13",
+   "summary": "Full attention lets language models access any past token, but its key-value (KV) cache grows with context length. Kimi Delta Attention (KDA) avoids this growth by compressing key-value pairs into a fixed-size recurrent state, but later updates can overwrite earlier associations before a relevant query arrives, impairing long-range retrieval. We propose Kwen (KDA reborn in Qwen), a fully recurrent model obtained by converting post-trained Qwen3.5 teachers. Kwen replaces the teacher's Gated Delta Network (GDN) layers with ordinary KDA and the teacher's full-attention layers with expanded-state KDA (ES-KDA), doubling the recurrent state capacity at those former attention layers. We transfer compatible teacher projections and GDN decay parameters, then adapt the replacement mixers under teacher supervision before fine-tuning the full model. Together, state expansion and parameter transfer support capability recovery after full attention is removed. At 2B and 4B scales, the converted model",
+   "tags": "architecture,inference,llm",
+   "area": "architecture",
+   "first_seen": "2026-12-18T20:57:17",
+   "importance": 0.8,
+   "why": "Converts post-trained attention models into fixed-state recurrent states via KDA rebirth to eliminate KV cache growth."
+  },
+  {
    "title": "The Evolution of Foundation Models for Power Systems: From Cross-Domain Foundation Models to Grid-Native Intelligence",
    "url": "https://arxiv.org/abs/2612.28845",
    "source": "arxiv",
@@ -760,6 +856,18 @@
    "first_seen": "2026-12-17T20:58:01",
    "importance": 0.5,
    "why": "Analyzing gradient regression during constrained low-memory fine-tuning identifies hyperparameter degradation causes."
+  },
+  {
+   "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+   "url": "https://arxiv.org/abs/2612.28819",
+   "source": "arxiv",
+   "published_date": "2026-12-17T14:41:16",
+   "summary": "Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget. However, many latent reasoning methods rely solely on outcome-rewarding objectives which mainly supervise whether the latent chain reaches an answer state while giving little guidance to the reasoning space itself. In this paper, we study latent reasoning from the perspective of global reasoning geometry. Based on compact singular value decomposition, we introduce a geometric decomposition of the latent reasoning chain, separating the reasoning space into the principal direction and the orthogonal subspace. We empirically connect the two geometric objects with different aspects of reasoning logic: the principal direction is associated with the core logical form, while the orthogonal subspace is associated with semantic transitional logic in reasoning. Furthermore, we propose a geometric decomposition-based auxiliary objective for dist",
+   "tags": "architecture,training,llm",
+   "area": "architecture",
+   "first_seen": "2026-12-18T20:57:17",
+   "importance": 0.75,
+   "why": "Applies geometric decomposition to supervise continuous latent reasoning states beyond simple outcome-rewarding objectives."
   },
   {
    "title": "Pushing the Limits of Compression: Sub-1-Bit Conformer via Variable-Rank Binary Decomposition",
@@ -865,6 +973,18 @@
    "first_seen": "2026-12-18T10:58:07",
    "importance": 0.8,
    "why": "Eliminates serialization bottlenecks in GPU graph-based approximate nearest neighbor search via parallel state management."
+  },
+  {
+   "title": "When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators",
+   "url": "https://arxiv.org/abs/2612.28750",
+   "source": "arxiv",
+   "published_date": "2026-12-17T14:13:52",
+   "summary": "A policy gradient inside a model -- an exact simulator or a learned world model -- can be computed pathwise, by differentiating returns through the model (first order, FO), or from sampled returns via a score-function estimator such as REINFORCE or PPO (zeroth order, ZO). Practice has switched between the two without a mechanistic account: Dreamer moved from pathwise gradients (V1, and V2 on continuous control) to REINFORCE (V3), while imitation trackers require different reference mechanisms by estimator (PPO needs resets to reference states; differentiable physics needs demonstration replay). We argue that the estimator matters less than two problem properties: how the objective is smoothed, and where the optimizer has support. We establish three results. (1) An imperfect reference creates a spurious local maximum beyond a scale-free threshold; sufficient exploration noise removes it, and since noisy FO and ZO have identical expected gradients at every noise level, noise -- not the e",
+   "tags": "training,optimization",
+   "area": "training",
+   "first_seen": "2026-12-18T20:57:17",
+   "importance": 0.7,
+   "why": "Provides a mechanistic account contrasting pathwise gradients with REINFORCE regarding smoothing and support in models."
   },
   {
    "title": "Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models",
@@ -975,6 +1095,30 @@
    "why": "Combining action excitation with inverse dynamics improves planning beyond expert demonstrations in joint-embedding predictive architectures."
   },
   {
+   "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+   "url": "https://arxiv.org/abs/2612.28290",
+   "source": "hf:papers",
+   "published_date": "2026-12-17T09:52:55",
+   "summary": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.\n\nKeywords: search agents, post-training, SFT, asynchronous RL, outcome-gated reward, evidence graphs, context compression, policy, question synthesis, cold start, verification-guided loop, high-throughput loop, multi-agent configuration",
+   "tags": "training,post-training,llm",
+   "area": "training",
+   "first_seen": "2026-12-18T20:57:21",
+   "importance": 0.65,
+   "why": "Combines self-synthesized questions with asynchronous reinforcement learning to train search agents on local corpora, improving long-horizon reasoning."
+  },
+  {
+   "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
+   "url": "https://arxiv.org/abs/2612.28238",
+   "source": "hf:papers",
+   "published_date": "2026-12-17T09:17:04",
+   "summary": "Depth-MOPD improves multi-teacher on-policy distillation by fusing intermediate predictions and dynamically selecting high-loss layers, yielding better specialist fusion and recovery with less training compute.\n\nKeywords: multi-teacher on-policy distillation, MOPD, reinforcement learning, RL specialists, student model, output-only distillation, intermediate layers, teacher-student gaps, Depth-MOPD, fusion of minds across depth, student trajectories, intermediate predictions, dynamic layer selection, high-loss layers, full-depth supervision, domain-routed MOPD, base-to-specialist gap, specialist fusion, final outputs, on-policy distillation",
+   "tags": "training,post-training,compression",
+   "area": "training",
+   "first_seen": "2026-12-18T20:57:21",
+   "importance": 0.6,
+   "why": "Fuses intermediate predictions across dynamic layers to perform multi-teacher on-policy distillation with reduced training compute."
+  },
+  {
    "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
    "url": "https://arxiv.org/abs/2612.28028",
    "source": "hf:papers",
@@ -1023,6 +1167,18 @@
    "why": "Using self-distillation for multi-agent collaboration replaces standard human feedback loops with automated agent consensus."
   },
   {
+   "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+   "url": "https://arxiv.org/abs/2612.29445",
+   "source": "hf:papers",
+   "published_date": "2026-12-17T00:00:00",
+   "summary": "A framework called OctoPhys improves the physical plausibility of generated videos with multiple simultaneous events by separating independent events and aligning each with plausible dynamics.\n\nKeywords: video generation models, physical plausibility, concurrent physical events, disentangling, orthogonality objective, alignment objective, OctoPhys, VideoPhy2, OctoPhysBench, Physics-IQ",
+   "tags": "architecture,multimodal",
+   "area": "architecture",
+   "first_seen": "2026-12-18T20:57:21",
+   "importance": 0.5,
+   "why": "Separates concurrent video events into orthogonal streams using dedicated alignment objectives to improve physical plausibility in generation."
+  },
+  {
    "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
    "url": "https://arxiv.org/abs/2612.29142",
    "source": "hf:papers",
@@ -1045,6 +1201,30 @@
    "first_seen": "2026-12-17T11:28:06",
    "importance": 0.6,
    "why": "Deploys wafer-scale accelerators alongside standard GPUs to construct a heterogeneous cloud serving topology."
+  },
+  {
+   "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+   "url": "https://arxiv.org/abs/2612.27545",
+   "source": "hf:papers",
+   "published_date": "2026-12-16T21:20:47",
+   "summary": "ULoC is a pretrained prior-data fitted network that unifies causal graph discovery, observational prediction, intervention, data fusion, and individual counterfactual inference for tabular data using sparse row and induced column attention.\n\nKeywords: prior-data fitted network, structural causal models, causal graph discovery, observational prediction, interventions, fusion of observational and experimental data, individual counterfactuals, sparse row attention, induced column attention, pretrained network",
+   "tags": "architecture,attention",
+   "area": "architecture",
+   "first_seen": "2026-12-18T20:57:21",
+   "importance": 0.6,
+   "why": "Uses sparse row and induced column attention in a prior-data fitted network to unify tabular causal discovery and counterfactual inference."
+  },
+  {
+   "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",
+   "url": "https://arxiv.org/abs/2612.27478",
+   "source": "hf:papers",
+   "published_date": "2026-12-16T20:01:44",
+   "summary": "PixelPrism decouples high-resolution pixel diffusion generation into a frozen low-resolution coarse branch that previews semantic structure and a lightweight high-resolution prism branch that adds fine detail via closed-form timestep matching, enabling faster and preview-consistent sampling.\n\nKeywords: pixel diffusion models, text-to-image generators, high pixel-level fidelity, high-resolution generation, pixel space, unified denoising framework, coarse branch, frozen pretrained pixel diffusion model, semantic structure, generation preview, prism branch, fine detail, closed-form timestep matching, sampling loop, DeCo, PRX-Pixel, PixelPrism",
+   "tags": "architecture,inference,optimization",
+   "area": "architecture",
+   "first_seen": "2026-12-18T20:57:21",
+   "importance": 0.6,
+   "why": "Decouples high-res pixel diffusion into a frozen low-res coarse branch and a lightweight prism branch via closed-form timestep matching."
   },
   {
    "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
@@ -8238,6 +8418,18 @@
    "first_seen": "2026-12-09T18:43:27",
    "importance": 0.6,
    "why": "Filters decoding steps based on success criteria probability to tune LLM outputs without altering successful generations."
+  },
+  {
+   "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
+   "url": "https://arxiv.org/abs/2612.11030",
+   "source": "hf:papers",
+   "published_date": "2026-12-07T00:00:00",
+   "summary": "A controllable testbed for long-horizon language agents shows that failures can stem from missing actions as context grows or from acting on incorrect held state, which compaction does not resolve, indicating that agent harnesses should verify state against its source.\n\nKeywords: language agents, long-horizon benchmarks, context window, context compaction, agent harnesses, frontier models, held state, agent systems, Vendor Onboarding, controlled interventions",
+   "tags": "inference,systems,llm",
+   "area": "inference-methods",
+   "first_seen": "2026-12-18T20:57:21",
+   "importance": 0.5,
+   "why": "Demonstrates that context compaction fails to resolve held-state errors in long-horizon agents, highlighting harness-level verification needs."
   },
   {
    "title": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation",
@@ -64122,65 +64314,6 @@
    "first_seen": "2026-08-20T23:17:09",
    "importance": 0.5,
    "why": "Demonstrates replacing complex agent graphs with monolithic LLM architectures."
-  },
-  {
-   "title": "Teaching a local LLM to reason about a new domain through continued pretraining",
-   "url": "https://www.teachmecoolstuff.com/viewarticle/teaching-a-local-llm-a-new-domain",
-   "source": "hackernews",
-   "published_date": "2026-08-20T20:52:00",
-   "summary": "6 points, 0 comments on HackerNews",
-   "tags": "training,llm",
-   "area": "training",
-   "first_seen": "2026-08-20T20:52:00",
-   "importance": 0.4,
-   "why": "Practical evaluation of domain adaptation via continued pretraining for localized reasoners."
-  },
-  {
-   "title": "Benchmarking Speculative Decoding on DGX Spark: 11.5 → 29.5 tok/s",
-   "url": "https://alephinitesimal.com/posts/bandwidth-ceiling.html",
-   "source": "hackernews",
-   "published_date": "2026-08-20T18:59:52",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "inference,optimization,hardware",
-   "area": "inference-engines",
-   "first_seen": "2026-08-20T18:59:52",
-   "importance": 0.4,
-   "why": "Demonstrates substantial speculative decoding speedups on specific hardware configurations."
-  },
-  {
-   "title": "vLLM Running Natively on Windows with ROCm for AMD RDNA2 (RX 6000)",
-   "url": "https://github.com/sebastianmechno-sys/vllm-rocm-windows-rdna2",
-   "source": "hackernews",
-   "published_date": "2026-08-20T17:46:42",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "inference,serving,hardware",
-   "area": "inference-engines",
-   "first_seen": "2026-08-20T17:46:42",
-   "importance": 0.3,
-   "why": "Expands vLLM deployment reach to AMD consumer hardware via ROCm."
-  },
-  {
-   "title": "The Watcher Is the Product",
-   "url": "https://www.airealist.ai/p/the-watcher-is-the-product",
-   "source": "airealist",
-   "published_date": "2026-08-20T17:27:43",
-   "summary": "DeepSeek gave the agent harness away. OpenAI is taxing itself to watch its own. SpaceX paid $60 billion for one. All three just told you where the value went.",
-   "tags": "",
-   "area": "other",
-   "first_seen": "2026-08-20T17:27:43",
-   "importance": 0.0
-  },
-  {
-   "title": "Up to 3.2x Faster Inference with LFM2.5-DSpark",
-   "url": "https://huggingface.co/blog/LiquidAI/lfm25-dspark",
-   "source": "rss:Hugging Face Blog",
-   "published_date": "2026-08-20T16:52:57",
-   "summary": "",
-   "tags": "inference,optimization",
-   "area": "inference-methods",
-   "first_seen": "2026-08-20T16:52:57",
-   "importance": 0.4,
-   "why": "Provides significant inference acceleration using specialized liquid foundation model architectures."
   }
  ]
 }
