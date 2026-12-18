@@ -1,5 +1,5 @@
 {
- "count": 5075,
+ "count": 5078,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5075,6 +5075,9 @@
   "https://arxiv.org/abs/2612.27224",
   "https://github.com/SikamikanikoBG/patzer",
   "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-  "https://latent.space/p/ainews-claude-conjectures"
+  "https://latent.space/p/ainews-claude-conjectures",
+  "https://huggingface.co/blog/qwen4-harness-adapters",
+  "https://openai.com/index/introducing-gpt-live-1-2",
+  "https://latent.space/p/atlassian"
  ]
 }

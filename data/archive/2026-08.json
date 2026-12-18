@@ -1,7 +1,43 @@
 {
  "month": "2026-08",
- "count": 93,
+ "count": 96,
  "articles": [
+  {
+   "title": "Show HN: Ullis – Local Ternary Moe-Kan Training and Inference Engine in Rust",
+   "url": "https://github.com/Vladislav-Kalinkin/ullis",
+   "source": "hackernews",
+   "published_date": "2026-08-20T14:36:47",
+   "summary": "3 points, 0 comments on HackerNews",
+   "tags": "inference,hardware,quantization",
+   "area": "inference-engines",
+   "first_seen": "2026-08-20T14:36:47",
+   "importance": 0.4,
+   "why": "Implements a custom ternary Mixture-of-Experts engine in Rust for local execution."
+  },
+  {
+   "title": "Google strikes $12B AI chip deal with Marvell to develop TPUs",
+   "url": "https://www.ft.com/content/0fdb094c-fc03-4d3c-8da6-bd11af88ff63",
+   "source": "hackernews",
+   "published_date": "2026-08-20T13:46:48",
+   "summary": "7 points, 0 comments on HackerNews",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-08-20T13:46:48",
+   "importance": 0.6,
+   "why": "Strategic custom silicon partnership between Google and Marvell for TPU acceleration."
+  },
+  {
+   "title": "Hopf Spherical Compression and Quantization in C++23",
+   "url": "https://github.com/meridionalissoftware/hscq",
+   "source": "hackernews",
+   "published_date": "2026-08-20T11:44:09",
+   "summary": "3 points, 3 comments on HackerNews",
+   "tags": "compression,quantization",
+   "area": "inference-methods",
+   "first_seen": "2026-08-20T11:44:09",
+   "importance": 0.4,
+   "why": "Applies Hopf spherical geometry for model compression and quantization."
+  },
   {
    "title": "Inference Engineering: A free book on the systems behind AI inference",
    "url": "https://www.baseten.co/inference-engineering",

@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T11:00:32Z",
- "previous_generated_at": "2026-12-17T20:58:43Z",
+ "generated_at": "2026-12-18T16:41:46Z",
+ "previous_generated_at": "2026-12-18T11:00:32Z",
  "hot_days": 120,
- "count": 5369,
- "total_collected": 5800,
+ "count": 5371,
+ "total_collected": 5805,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -24,6 +24,18 @@
   "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "DeepSeek's 3FS adds erasure coding and a dedicated KV cache client",
+   "url": "https://github.com/deepseek-ai/3FS/tree/vnext",
+   "source": "hackernews",
+   "published_date": "2026-12-18T10:55:48",
+   "summary": "2 points, 1 comments on HackerNews",
+   "tags": "serving,systems,inference",
+   "area": "inference-methods",
+   "first_seen": "2026-12-18T16:40:14",
+   "importance": 0.6,
+   "why": "Introduces erasure coding and dedicated KV cache client to Firestorm for higher storage throughput."
+  },
   {
    "title": "Your Controls Are My Opportunity",
    "url": "https://www.airealist.ai/p/nvidia-huawei-us-controls-china-opportunity",
@@ -82,6 +94,18 @@
    "first_seen": "2026-12-18T10:58:07",
    "importance": 0.6,
    "why": "DARC corrects error accumulation in skipped trajectory steps for video world models without requiring model retraining."
+  },
+  {
+   "title": "Joint Discrete Diffusion",
+   "url": "https://arxiv.org/abs/2612.29437",
+   "source": "hf:papers",
+   "published_date": "2026-12-17T18:59:35",
+   "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling. Two ideas make this work in practice: a low-rank contextual parameterization of the pairwise transitions that adds little overhead, and a reveal-all objective that scores all missing tokens at once. Standard small-reveal ELBO training rarely reveals neighboring tokens together and therefore weakly supervises token dependence; reveal-all training removes this bottleneck and lets a single head work on any denoising budget. Across four frozen backbones (iLLaDA, Dream, MDLM, and Duo",
+   "tags": "architecture,llm",
+   "area": "architecture",
+   "first_seen": "2026-12-18T16:39:53",
+   "importance": 0.75,
+   "why": "Adds a linear-chain CRF head to model joint token distributions in discrete diffusion, enabling parallel generation."
   },
   {
    "title": "Hybrid Analytic Differentiability for Physics Simulation",
@@ -353,7 +377,8 @@
    "summary": "Distributed traces (graph-based records of individual request executions) are critical for understanding and operating production software systems across industries, supporting security, performance optimization, and debugging. However, they have received comparatively little attention in machine learning, despite rapid progress in both AI-driven software engineering and graph representation learning. We address this gap with Iditarod, the first multitask benchmark for distributed trace representation learning on real-world data. Iditarod combines a new corpus of 3.18 million traces from Datad",
    "tags": "inference,optimization,attention,multimodal",
    "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.0
   },
   {
    "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
@@ -362,8 +387,10 @@
    "published_date": "2026-12-17T16:56:37",
    "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent neste",
    "tags": "optimization",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "training",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.7,
+   "why": "Introduces nested loops to explicitly formalize recursive self-improvement and decouple task performance from improver capability."
   },
   {
    "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
@@ -384,8 +411,10 @@
    "published_date": "2026-12-17T16:51:08",
    "summary": "Rust is increasingly used to develop CUDA kernels. Implementing these kernels requires substantial engineering effort, motivating the use of large language model (LLM) coding agents. However, bugs in agent-generated kernels can silently corrupt numerical results, a serious risk in model training. We therefore seek to formally verify that agent-generated Rust CUDA kernels satisfy their specifications. Verus is a natural choice for this task, but verifying these kernels requires models of their single-precision arithmetic and parallel execution. Moreover, agents may bypass proof obligations, and",
    "tags": "hardware,llm",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "inference-engines",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.65,
+   "why": "Uses an agentic harness to formally verify agent-generated Rust CUDA kernels, preventing numerical corruption during execution."
   },
   {
    "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
@@ -394,8 +423,10 @@
    "published_date": "2026-12-17T16:50:53",
    "summary": "Coding agents spend substantial token budgets exploring repositories through text searches and code reads. These operations return line-based fragments, often prompting additional queries to identify complete definitions and follow relationships between symbols. Existing approaches reduce this overhead through context pruning or structured navigation, but may introduce additional dependencies, such as auxiliary models or dedicated analysis pipelines. Moreover, providing navigation tools alone does not ensure their effective use within existing agent workflows. We present SWELSP, a symbol-index",
    "tags": "compression,hardware",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "inference-methods",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.5,
+   "why": "Applies symbol-indexed repository navigation to reduce the token overhead of coding agents during code exploration."
   },
   {
    "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
@@ -404,8 +435,10 @@
    "published_date": "2026-12-17T16:48:43",
    "summary": "Weight-Space Programming (WSP) is a recent development in which general-purpose Large Language Models (LLMs) directly write the parameters of neural networks instead of learning them through gradient-based optimization. This work presents an empirical investigation of WSP for wearable Human Activity Recognition (HAR). Three Claude models (Haiku, Sonnet and Opus) are instructed to assign the weights and biases of a fixed, zero-initialized one-dimensional convolutional neural network on four public datasets, following a progressive protocol in which the available information increases from domai",
    "tags": "optimization,llm",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "new-models",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.6,
+   "why": "Replaces gradient optimization with direct weight-space programming by LLMs for wearable human activity recognition."
   },
   {
    "title": "Mosaic: Improving Out-of-Distribution Detection in Vision Transformers with Patch Representations",
@@ -414,8 +447,10 @@
    "published_date": "2026-12-17T16:38:37",
    "summary": "Out-of-distribution (OOD) detection is critical for reliable deployment of vision models in safety-sensitive applications. Existing post-hoc OOD detectors primarily rely on global representations from the penultimate layer, potentially missing distributional information retained in patch tokens. We first examine this gap using class-conditional Mahalanobis distances and find that global and patch representations detect partly different OOD samples at matched in-distribution acceptance. Motivated by this, we introduce Mosaic, a post-hoc OOD detector that aggregates patch-token representations i",
    "tags": "inference",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "architecture",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.45,
+   "why": "Leverages patch representations alongside global features to improve out-of-distribution detection in vision transformers."
   },
   {
    "title": "Transfer Learning of a Neural Ship Hydrodynamics Surrogate across Vessel Families",
@@ -425,7 +460,9 @@
    "summary": "Neural surrogates predict the hydrodynamics of a ship hull in a fraction of a second. Extending a surrogate to a new vessel type still requires a new set of costly simulations. Transfer learning can reduce this cost, but for ships it is unclear whether hull pressure and the free-surface wave field transfer equally well. This study extends the ShipNet surrogate to predict the wetted region, the hull pressure coefficient and the wave elevation from the dry hull geometry, the Froude number and the draft. We transfer the model in both directions between yachts and dredgers, using 840 nonlinear pot",
    "tags": "",
    "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.4,
+   "why": "Applies transfer learning to neural hydrodynamics surrogates to predict hull pressure across different vessel families."
   },
   {
    "title": "How Much Can Loops Replace Parameters? Sharp Parameter-Computation Frontiers for Looped Neural Networks",
@@ -434,8 +471,10 @@
    "published_date": "2026-12-17T16:28:52",
    "summary": "Reusing neural modules across depth is common in recurrent networks, iterative refinement, and recurrent-depth language models, as it enables more computation without a proportional increase in parameter storage. Despite promising recent results, how the amount and timing of reuse jointly determine approximation accuracy remains largely open. We study multi-stage looped ReLU networks with $J$ stored modules and a budget of $T$ calls. We first establish a sharp parameter-computation frontier: for bounded unit-Lipschitz functions on $[0,1]^d$, the optimal worst-case uniform error is of order $(J",
    "tags": "inference,llm",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "architecture",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.7,
+   "why": "Analyzes multi-stage looped ReLU networks to establish precise parameter-computation frontiers for recurrent module reuse."
   },
   {
    "title": "PEAR-Go: Learning to Use Robots Efficiently",
@@ -456,8 +495,10 @@
    "published_date": "2026-12-17T16:13:45",
    "summary": "In continuous batching, a server can change one request's answer simply by freezing another request that has finished. Such changes make evaluation runs hard to reproduce even when aggregate accuracy barely moves. In DiffusionGemma, freezing completed rows instead of continuing to update them changed the text of 16 out of 256 answers. Fixing the number of rows in each expert matrix multiplication eliminated the observed differences. Sensitivity to neighboring prompts also appeared in autoregressive models served over HTTP by vLLM. In separate direct engine calls, batch invariance raised mean G",
    "tags": "inference,optimization,hardware,llm",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "inference-engines",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.65,
+   "why": "Examines stopping semantics and matrix multiplication row-fixing to resolve reproducibility issues in diffusion language model serving."
   },
   {
    "title": "daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently",
@@ -465,9 +506,11 @@
    "source": "arxiv",
    "published_date": "2026-12-17T16:12:08",
    "summary": "Deep research agents are increasingly important for solving complex, information-intensive tasks that require sustained search and evidence integration, and training on synthetic trajectories has enabled open-source agents to achieve performance competitive with proprietary systems. We ask: Can a small set of high-quality trajectories elicit strong deep research capabilities data efficiently through supervised fine-tuning alone? We introduce daVinci-Searcher, which combines scalable task synthesis with trajectory selection. Our Wikidata-based pipeline constructs challenging, verifiable multi-e",
-   "tags": "",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "tags": "training,llm",
+   "area": "training",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.55,
+   "why": "Elicits deep research agent capabilities efficiently using a compact set of high-quality synthetic trajectories."
   },
   {
    "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
@@ -476,8 +519,10 @@
    "published_date": "2026-12-17T16:11:43",
    "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or te",
    "tags": "inference,compression",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "inference-methods",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.65,
+   "why": "Replaces iterative denoising with direct deterministic action chunk prediction in action experts to reduce inference computation."
   },
   {
    "title": "HyperBeam: Codebook-based beamforming for NextG networks",
@@ -486,8 +531,10 @@
    "published_date": "2026-12-17T16:08:43",
    "summary": "Beamforming is a key control function in NextG terrestrial and non-terrestrial networks, but existing neural beam management methods can be costly for edge and on-board platforms due to their latency, memory traffic, and inference-energy demands. This paper presents HyperBeam, a Hyperdimensional Computing (HDC) framework for digital codebook-based beamforming. HyperBeam encodes radar, channel, or communication features into high-dimensional vectors using Fourier feature encoding, learns beam-class prototypes, and performs beam selection through associative search over the learned codebook repr",
    "tags": "inference,optimization",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "silicon",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.55,
+   "why": "Proposes a hyperdimensional computing framework for digital codebook beamforming to lower edge and on-board inference energy."
   },
   {
    "title": "What Does Logit Distillation Preserve in Pre-Trained Class-Incremental Learning?",
@@ -496,8 +543,10 @@
    "published_date": "2026-12-17T16:05:43",
    "summary": "Stored-logit replay mitigates forgetting in class-incremental learning by caching earlier outputs of the model and regressing to them during later training. With a fixed classification head, however, every saved example also carries outputs for classes that had no positive training examples at the time of storage. Discarding those coordinates and distilling only over classes already observed appears to be a harmless simplification. We investigate what these omitted constraints preserve and show that the simplification is not harmless. Removing them consistently eases the acquisition of new cla",
    "tags": "compression,hardware",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "training",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.45,
+   "why": "Analyzes logit distillation dynamics during pre-trained class-incremental learning to mitigate catastrophic forgetting."
   },
   {
    "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
@@ -530,8 +579,10 @@
    "published_date": "2026-12-17T15:51:42",
    "summary": "Sparse linear algebra is critical to a wide range of fields, from machine learning to scientific simulations. Due to the compressed nature of sparse data formats, optimizing sparse kernels is inherently data-dependent. In particular, algorithms that scatter values into sparse output matrices must choose among different workspace strategies, each of which can perform significantly differently depending on the input. Selecting the optimal strategy is a time-consuming process that requires profiling for every new input. In this paper we introduce COAST, a tool that automatically selects the optim",
    "tags": "optimization,hardware",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "inference-engines",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.6,
+   "why": "Implements portable run-time workspace selection algorithms to optimize sparse tensor algebra kernels across diverse sparse data formats."
   },
   {
    "title": "Near-optimal PAC Learning for Low-rank MDPs",
@@ -540,8 +591,10 @@
    "published_date": "2026-12-17T15:49:42",
    "summary": "Low-rank Markov decision processes (MDPs) provide a general framework for reinforcement learning in large or continuous state spaces with unknown representations. However, whether near-optimal sample complexity can be achieved using only a maximum-likelihood estimation (MLE) oracle and polynomial additional computation remains unclear. In this work, we resolve this question for probably approximately correct (PAC) learning with known per-step rewards in $[0,1]$. We propose an uncertainty marking algorithm for both time-homogeneous and time-inhomogeneous MDPs. Its exploration bonus controls the",
    "tags": "optimization",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "training",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.5,
+   "why": "Achieves near-optimal PAC learning for low-rank Markov decision processes using an MLE oracle with polynomial computation."
   },
   {
    "title": "Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing",
@@ -550,8 +603,10 @@
    "published_date": "2026-12-17T15:49:08",
    "summary": "Although expert parallelism (EP) scales sparse Mixture-of-Experts (MoE) LLMs across GPUs, it remains bottlenecked by instantaneous straggler GPUs. Existing methods balance only the long-term average per-rank load, mitigating first-order mean skew while overlooking second-order fluctuations. In this study, we first decompose cross-rank load variance on real Inkling-FP8 and DeepSeek-V4.1-Flash serving traces, observing that the majority of total imbalance stems from second-order step-to-step fluctuation, i.e., co-activated experts on the same GPU fire together to create a straggler in one step, ",
    "tags": "inference,hardware,llm",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "inference-engines",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.75,
+   "why": "Decomposes cross-rank load variance to account for second-order fluctuations in mixture-of-experts expert parallel load balancing."
   },
   {
    "title": "Faster, lighter, better: compressed earth observation foundation models",
@@ -560,8 +615,10 @@
    "published_date": "2026-12-17T15:46:40",
    "summary": "Earth observation foundation models (EOFMs) support diverse geospatial tasks, but adapting and deploying them could be computationally expensive. We introduce NewOrder, a framework for structured pruning of EOFMs before full downstream fine-tuning. Structural importance can change as the pretrained encoder and a newly initialized decoder learn together, while heterogeneous EO data make importance estimates sensitive to the calibration inputs. NewOrder addresses these challenges by combining output-sensitive scoring, progressive pruning, and representative calibration. Across four encoders and ",
    "tags": "compression,hardware",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "training",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.55,
+   "why": "Introduces a structured pruning framework for earth observation foundation models prior to downstream fine-tuning."
   },
   {
    "title": "When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market",
@@ -570,8 +627,10 @@
    "published_date": "2026-12-17T15:43:42",
    "summary": "Some governments restrict the computing power used to train large language models, and others subsidize it. When can a subsidy offset a restriction? In our model, developers choose model size and training data under compute limits and then compete in application programming interface (API) prices, while independent hosts serve open-weight models at cost. A subsidy leaves a constrained developer's models unchanged until it covers the gap between the price of additional compute and its value to the developer. Market data do not reveal this gap, because developers that differ only in it choose th",
    "tags": "llm",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "economics",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.7,
+   "why": "Models how compute restrictions, subsidies, and independent hosts impact model design and API pricing in the LLM market."
   },
   {
    "title": "GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation",
@@ -580,8 +639,10 @@
    "published_date": "2026-12-17T15:24:07",
    "summary": "GUI agents trained on large corpora of mobile trajectories can solve diverse user tasks, yet adapting them to a specific application without increasing inference latency remains challenging. Exploring the application offline, storing application-specific knowledge, and retrieving relevant experience during navigation offers a promising solution, raising a key question: which previously observed screen should the agent retrieve next? We show that neither visual similarity nor goal progress alone suffices. Visually distinct screens may support equivalent useful actions for a task, whereas states",
    "tags": "inference,optimization",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "inference-methods",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.5,
+   "why": "Learns goal-conditioned functional similarity to retrieve and adapt mobile GUI navigation experiences without increasing inference latency."
   },
   {
    "title": "EnergyGradMem: Learning an Energy Function for Test-Time Memory Writing",
@@ -590,8 +651,10 @@
    "published_date": "2026-12-17T15:23:17",
    "summary": "Compressing context into a compact memory state lets a language model answer future queries without retaining or reprocessing the original context. GradMem constructs such memories by test-time optimization of a fixed context-reconstruction objective chosen a priori. We introduce EnergyGradMem, which instead learns a query-independent energy function from downstream supervision. Given a new context, it minimizes this energy by updating only the memory state, with model parameters fixed; subsequent predictions use only the memory state and query. On multi-query associative recall, learned-energ",
    "tags": "optimization,llm",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "inference-methods",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.7,
+   "why": "Learns a query-independent energy function for test-time context memory writing, bypassing context reprocessing."
   },
   {
    "title": "How Flexible Is Mixture-of-Experts Routing? Feasibility, Complexity, and Empirical Limits",
@@ -600,8 +663,10 @@
    "published_date": "2026-12-17T15:21:56",
    "summary": "How much freedom do we have to change expert routing without significantly changing the model's output, and can we use that freedom to improve load balancing? We study this question for mixture-of-experts (MoE) models, where each token is sent to a few experts and the slowest GPU sets each layer's latency. Replication or alternate routing can reduce overload only if outputs stay close to nominal. For factorized route sets with arbitrary expert replicas, we give an exact feasibility test and polynomial-time schedule. For coupled routes, we separate tractable cases from NP-complete and hard-to-a",
    "tags": "optimization,hardware",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "architecture",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.6,
+   "why": "Quantifies the feasibility and routing degrees of freedom in Mixture-of-Experts for load balancing."
   },
   {
    "title": "Chao Phraya ASR: Open Thai and Isan Speech Recognition from Public Data",
@@ -611,7 +676,8 @@
    "summary": "We describe Chao Phraya ASR, a 618M-parameter speech recogniser for Thai. It is obtained by fine-tuning Pathumma ASR RNNT 0.6B, an open Thai transducer, on 15,074 hours of public speech, most of which comes without a human transcript. Web and machine labels are kept when they agree with a teacher model or replaced when two teachers agree, and the spelling of a few frequent colloquial words is unified. The released weights interpolate between the starting and the fine-tuned model, with the interpolation weight chosen on development data. With greedy decoding the model reaches a weighted charact",
    "tags": "",
    "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.0
   },
   {
    "title": "SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads",
@@ -620,8 +686,10 @@
    "published_date": "2026-12-17T15:10:43",
    "summary": "Tokenization maps UTF-8 text to the token IDs consumed by LLM systems, from corpus pipelines to prefix-aware routers, token-indexed KV caches, and long-context prefill. Because routers and KV caches hash these IDs, a tokenizer must be bit-for-bit exact, sustain corpus-scale throughput, and encode megabyte prompts quickly. Existing tokenizers miss this triad: fast CPU engines saturate host memory channels, keep unbounded per-worker caches, and take milliseconds on megabyte prompts, while prior GPU tokenizers either alter regex splitting (changing IDs) or run slower than CPUs because hits and lo",
    "tags": "inference,optimization,attention,hardware,llm",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "inference-engines",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.7,
+   "why": "Executes stateless, exact GPU tokenization to eliminate CPU bottlenecks in batch prefix routing and KV caches."
   },
   {
    "title": "Evaluating the Potential of Small Language Models to Support Mathematics Education",
@@ -631,7 +699,8 @@
    "summary": "Small Language Models (SLMs) offer opportunities for resource-efficient AI applications in education, yet their capacity to support pedagogically meaningful tasks remains underexplored. Grounded in formative feedback and conceptual change theories, this study evaluates three SLMs in mathematical problem solving and explaining students' misconceptions. Using parameter-efficient fine-tuning, we assessed model performance on 1,319 mathematical problems and conducted a blinded evaluation in which 30 mathematics educators assessed explanations of 29 incorrect-answer cases. Results showed that SLMs ",
    "tags": "llm",
    "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.0
   },
   {
    "title": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy",
@@ -652,8 +721,10 @@
    "published_date": "2026-12-17T15:05:07",
    "summary": "In Mixture-of-Experts (MoE) inference, GPU kernels determine the destination and size of each transfer at run time. Two common software paths use host proxy threads or GPU threads to build work-queue entries (WQEs) for a remote direct memory access (RDMA) network interface card (RNIC). The former relies on host proxy threads; the latter brings RNIC-specific memory registration keys, queue state, and WQE formats into GPU code.\n  We present DIC, which decouples GPU-initiated communication from the RNIC's control interface. The initiator publishes a 64-byte Communication Offloading Request Descri",
    "tags": "inference,hardware",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "inference-engines",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.8,
+   "why": "Decouples GPU-initiated MoE communication from RNIC control interfaces to eliminate host proxy thread overheads."
   },
   {
    "title": "Aligning and Folding: What Networks Do Before They Learn",
@@ -661,9 +732,11 @@
    "source": "arxiv",
    "published_date": "2026-12-17T15:00:44",
    "summary": "Architectures are usually organized by name, which hides an elementary question: what are the reusable pieces from which they are assembled? We answer that a network is an alternation of two processes. An align exposes patterns on arbitrary supports in comparable coordinates; a fold combines responses and may identify distinctions. Convolutional networks, transformers, and state-space mixers are sub-families of this single class: residual blocks, a pre-norm transformer block, and the mixer of Mamba-130M agree with their translated programs to the order of $10^{-10}$ in forward values and per-p",
-   "tags": "",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "tags": "architecture,attention",
+   "area": "architecture",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.6,
+   "why": "Formulates neural networks as an alternating sequence of alignment and folding operations across architectures."
   },
   {
    "title": "The Evolution of Foundation Models for Power Systems: From Cross-Domain Foundation Models to Grid-Native Intelligence",
@@ -673,7 +746,8 @@
    "summary": "Foundation models (FMs) introduce a paradigm shift from task-specific learning toward reusable representations that can be adapted across tasks, domains, and operating conditions. This survey provides a comprehensive review of the evolution of FMs from cross-domain learning to grid-native intelligence. The first part establishes the technical foundations of modern FMs, covering input representations, embeddings, backbone architectures, pretraining, fine-tuning, and inference-time adaptation. The second part examines their application and specialization in power systems, organizing power- and e",
    "tags": "inference,multimodal",
    "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.0
   },
   {
    "title": "Fine-Tuning a 35B Coding Model on 16 GB VRAM: Why v1 Regressed",
@@ -694,8 +768,10 @@
    "published_date": "2026-12-17T14:40:02",
    "summary": "While Conformer-Transducers offer state-of-the-art ASR performance, their excessive memory footprints create a bottleneck for on-device deployment. Conventional integer quantization is fundamentally constrained by a discrete grid, imposing a structural lower bound of 1 bit per parameter. To address this challenge, we propose LittleASR, a mixed-precision framework based on variable-rank binary decomposition. Guided by a gradient-aware sensitivity metric, LittleASR identifies and compresses non-critical layers to the sub-1-bit regime, pushing the limits of compression beyond the boundaries of st",
    "tags": "quantization,inference,compression",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "silicon",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.7,
+   "why": "Applies variable-rank binary decomposition to push Conformer-Transducers below the 1-bit integer quantization floor."
   },
   {
    "title": "Flow-Lag: Sensitivity-Aware Primal-Dual Optimization for Safe Flow Policies",
@@ -705,7 +781,8 @@
    "summary": "Flow-based policies can represent expressive action distributions and have recently shown strong performance in reinforcement learning. However, enforcing safety constraints for flow-based policies remains challenging. Most flow-policy optimization methods optimize surrogate objectives defined over the internal flow process, such as flow-matching or path-space objectives, rather than the deployed endpoint policy directly. This creates a surrogate-endpoint mismatch in which the policy is optimized using surrogate objectives, while safety is ultimately determined by the endpoint actions executed",
    "tags": "optimization",
    "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.0
   },
   {
    "title": "SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning",
@@ -714,8 +791,10 @@
    "published_date": "2026-12-17T14:36:32",
    "summary": "World-action models (WAMs) enable robots to anticipate action outcomes but typically process closed-loop feedback in independent steps. This necessitates repeated image encoding and trajectory optimization, making frequent correction computationally expensive. By contrast, biological sensorimotor control efficiently combines sensory coding with internal prediction for adaptive behavior. Inspired by this, we propose SpikeWAM, a novel spiking world-action model for efficient goal-reaching under tight computational budgets. Our key idea is a coupled spiking forward-inverse architecture, where a g",
    "tags": "optimization",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "architecture",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.7,
+   "why": "Integrates spiking neural networks into world-action models to reduce closed-loop robotic control latency."
   },
   {
    "title": "Black-Box Parameter Recovery of Multilayer Transformers in FP16: Attack on Pythia-14M",
@@ -724,8 +803,10 @@
    "published_date": "2026-12-17T14:30:16",
    "summary": "We demonstrate end-to-end black-box parameter extraction of a pretrained multilayer Transformer under native FP16 inference. Our attack requires only continuous input embeddings and the corresponding residual outputs before the final LayerNorm. To overcome FP16 rounding errors, we introduce zero-carrier and asymmetric-scale probing to isolate attention signals and reconstruct intermediate hidden states. We further exploit the even--odd decomposition of GELU to recover feed-forward parameters. Using $408,640$ query sequences on Pythia-14M, we recover the exact six-layer ordering, correctly assi",
    "tags": "quantization,inference,attention,hardware",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "inference-methods",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.8,
+   "why": "Uses zero-carrier and asymmetric-scale probing to achieve black-box parameter extraction from native FP16 outputs."
   },
   {
    "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
@@ -734,8 +815,10 @@
    "published_date": "2026-12-17T14:29:36",
    "summary": "A growing line of work lets large language model (LLM) agents communicate through latent signals such as KV-caches, hidden states, embeddings, or fused caches, rather than text, reporting large speedups and accuracy gains over text-based multi-agent systems (MAS) and single agents. The case rests on a \"lossless\" intuition: passing continuous state preserves information that text serialization discards, so it should escape the information bottleneck of language. We ask whether, under matched configurations, latent communication actually buys accuracy. We answer with a reusable diagnostic, Laten",
    "tags": "optimization,attention,llm",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "inference-methods",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.6,
+   "why": "Diagnoses latent communication channels in multi-agent systems, revealing severe information loss."
   },
   {
    "title": "Optimization subject to Approachability",
@@ -745,7 +828,8 @@
    "summary": "We consider a repeated game with vector payoffs where one player aims to minimize a convex function of the long-run average payoff while approaching a feasible target set. Given the adversarial nature of the optimization, the best the player can achieve is the optimal approachable level of the objective. We call this problem optimization subject to approachability.\n  We combine online learning with scalar zero-sum games to guarantee asymptotic optimality without knowing this level in advance. For a smooth objective without constraints, a gradient method bounds objective excess by $O((\\log T)/T",
    "tags": "optimization",
    "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.0
   },
   {
    "title": "MosaicPFN: Behavioral Operator Tables for Agent World Modeling",
@@ -755,7 +839,8 @@
    "summary": "Interactive agents need environment models that predict how actions change a partially observed world, infer the rule governing each object, and reuse those rules in new layouts. A program can explain interactions in one layout without separating each object's rule from its connections to other objects. When states, inputs, and outputs are finite, we can express the local rule as an equivalent lookup table indexed by the object's current state and input. Inferring the rule then amounts to predicting the missing rows of this behavioral operator table from a partial trace. We introduce MosaicPFN",
    "tags": "hardware",
    "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.0
   },
   {
    "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
@@ -764,8 +849,10 @@
    "published_date": "2026-12-17T14:17:55",
    "summary": "Should developers optimize a single-agent system (SAS) or build a multi-agent system (MAS)? Intuition suggests that additional agents, through specialized workflows and separate context windows, should improve performance by scaling test-time compute, dividing subtasks, and avoiding context contamination; we ask whether an optimized SAS can match those gains on modern backbones. We compare optimized SAS and MAS across reasoning, business automation, document research, and software engineering tasks with Claude Sonnet 4.6 and 5, Gemini 3.8 Flash, and Qwen3-235B. With the newest models tested (S",
    "tags": "optimization",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "inference-methods",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.6,
+   "why": "Compares single-agent and multi-agent system performance under controlled test-time compute allocations."
   },
   {
    "title": "FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search",
@@ -774,8 +861,10 @@
    "published_date": "2026-12-17T14:16:52",
    "summary": "GPU graph-based ANNS exposes abundant parallelism in neighbor expansion and distance computation, but its per-query search loop is often limited by stateful candidate management. Generated candidates must claim query-local visited state, and promising candidates must update an ordered frontier that controls future expansion. These two paths introduce frequent serialization bottlenecks that conventional distance-centric GPU parallelism cannot solve. We present FlowShard, a CTA-local warp-sharded candidate-flow architecture that applies flow control before visited claiming and distributes the su",
    "tags": "hardware",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "inference-engines",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.8,
+   "why": "Eliminates serialization bottlenecks in GPU graph-based approximate nearest neighbor search via parallel state management."
   },
   {
    "title": "Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models",
@@ -784,8 +873,10 @@
    "published_date": "2026-12-17T14:13:07",
    "summary": "Masked diffusion language models such as LLaDA and Dream decode tokens in parallel under bidirectional attention, exposing even preference-aligned models to prefilled response anchors and masked prompt-slot attacks with 64-84% attack success rates. Existing inference-time defences either miss these attacks, degrade benign utility via prompt remasking, or monitor only final-layer states that weaken under anchor prefilling. We present a two-stage hidden-state monitor trained strictly on natural prompts without external classifiers or multi-step regeneration. Stage 1 probes initially masked posit",
    "tags": "inference,attention,llm",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "inference-methods",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.7,
+   "why": "Deploys hidden-state monitoring to prevent prompt-slot attacks in bidirectional masked diffusion language models."
   },
   {
    "title": "FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding",
@@ -794,8 +885,10 @@
    "published_date": "2026-12-17T14:12:10",
    "summary": "Linear attention replaces the growing key-value cache of Transformers with a fixed-size recurrent state, but repeatedly accessing this state can still incur substantial memory traffic during batched decoding. Low-rank approximation offers a natural way to reduce this cost. However, maintaining such representations online is challenging due to the cost of repeated singular value decompositions (SVDs). To address this, we introduce FastRebase, which selectively compresses recurrent states into a hybrid low-rank representation throughout inference without online SVDs. Our key insight is that rank",
    "tags": "inference,attention,compression",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "inference-engines",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.7,
+   "why": "Applies online low-rank state compression to eliminate memory traffic bottlenecks during linear-attention decoding."
   },
   {
    "title": "TwinCore: Native-Exact Heterogeneous CPU-GPU Serving for Memory-Constrained MoE Models",
@@ -804,8 +897,10 @@
    "published_date": "2026-12-17T13:58:43",
    "summary": "Offloading cold experts of Mixture-of-Experts (MoE) models to the CPU avoids PCIe transfers under tight VRAM budgets, yet standard CPU kernels differ subtly from GPU Tensor Core math, altering greedy trajectories and invalidating cached GPU prefixes. We ask whether a CPU can run cold experts at serving speed while matching a deployed GPU's pre-sampling logits bit-for-bit.\n  We present TwinCore, which maps output channels onto AVX2 lanes to mirror native Tensor Core and fused-activation arithmetic, shares one host weight layout with the GPU to avoid duplication and repacking, and pairs an eligi",
    "tags": "inference,optimization,hardware",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "inference-engines",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.8,
+   "why": "Executes CPU-GPU heterogeneous MoE serving with bit-exact tensor math to bypass PCIe memory limits."
   },
   {
    "title": "Don't Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models",
@@ -814,8 +909,10 @@
    "published_date": "2026-12-17T13:58:12",
    "summary": "Large-scale vision-language pretraining strongly benefits from data filtering, as poorly aligned image-text pairs provide noisy contrastive supervision and are often better discarded. We show that this intuition does not fully carry over to vision-language distillation. During distillation, weakly aligned pairs may indeed be harmful to the image-text contrastive objective but still provide valuable teacher supervision through feature, relation, or representation distillation. Rather than removing such samples, we propose to adapt how they are used. Specifically, we introduce Alignment-aWare Di",
    "tags": "inference,compression,llm",
-   "area": "other",
-   "first_seen": "2026-12-18T10:58:07"
+   "area": "training",
+   "first_seen": "2026-12-18T10:58:07",
+   "importance": 0.5,
+   "why": "Retaining weakly aligned image-text pairs during distillation transfers richer supervision than contrastive filtering alone."
   },
   {
    "title": "DP-ZAO: Differentially Private Zeroth-Order Adaptive Optimization for Fine-Tuning LLMs",
@@ -864,6 +961,18 @@
    "first_seen": "2026-12-18T10:58:32",
    "importance": 0.5,
    "why": "Streams action-conditioned world models to simulate physical interactions efficiently across diverse embodiments."
+  },
+  {
+   "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+   "url": "https://arxiv.org/abs/2612.28528",
+   "source": "hf:papers",
+   "published_date": "2026-12-17T12:24:06",
+   "summary": "A$^2$-JEPA combines action excitation and action inference to improve goal-conditioned planning in JEPA world models on goals beyond expert demonstrations.\n\nKeywords: Joint-embedding predictive architecture (JEPA), world models, goal-conditioned planning, latent space, expert demonstrations, action excitation, action inference, inverse dynamics, representation, Meta-World tasks, planners",
+   "tags": "architecture,optimization",
+   "area": "architecture",
+   "first_seen": "2026-12-18T16:39:53",
+   "importance": 0.5,
+   "why": "Combining action excitation with inverse dynamics improves planning beyond expert demonstrations in joint-embedding predictive architectures."
   },
   {
    "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
@@ -1366,6 +1475,17 @@
    "first_seen": "2026-12-17T11:27:41",
    "importance": 0.5,
    "why": "Replaces independent layers with a looped physics-based core operating over complex oscillator fields."
+  },
+  {
+   "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
+   "url": "https://arxiv.org/abs/2612.27258",
+   "source": "hf:papers",
+   "published_date": "2026-12-16T12:46:14",
+   "summary": "Understudy prevents text-to-image models from generating protected intellectual property on saturated prompts by auditing early images and selectively rewriting prompts or applying image anchors, while preserving unrelated outputs.\n\nKeywords: text-to-image models, training-free method, saturated prompts, named prompts, attribute-based prompts, prompt rewriting, anchor-based concept erasure, image anchors, FLUX.1-dev, LLM, VLM, IP detection rates, early generation step, steering generation",
+   "tags": "inference,hardware,multimodal,llm",
+   "area": "other",
+   "first_seen": "2026-12-18T16:39:53",
+   "importance": 0.0
   },
   {
    "title": "CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models",
@@ -8667,6 +8787,18 @@
    "first_seen": "2026-12-09T18:43:27",
    "importance": 0.5,
    "why": "Calibrates extrapolated targets to control generation entropy, stabilizing on-policy self-distillation loops."
+  },
+  {
+   "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
+   "url": "https://arxiv.org/abs/2612.09152",
+   "source": "hf:papers",
+   "published_date": "2026-12-05T20:14:26",
+   "summary": "High-resolution text-to-image generation aims to synthesize images far beyond the training resolution of a diffusion model from a text prompt alone. Existing training-free methods either run a large backbone on the whole canvas, which leaves its trained token grid and pays quadratic attention at the target size, or fuse predictions over native-resolution windows. The latter keeps every call native, yet suffers from layout inconsistency, because each window sees only its own crop, and content-blind computation, because a clear sky and dense texture receive the same network depth. We observe that a higher resolution mostly adds detail to a fixed layout, and that a lower-resolution image already shows where this detail is needed, which suits a looped transformer: its shared blocks can run a different number of times per window, and extra loops refine texture rather than layout. We thus present LoopHR, a training-free sampler that generates high-resolution images with a compact frozen Loop",
+   "tags": "inference,optimization,attention",
+   "area": "inference-methods",
+   "first_seen": "2026-12-18T16:39:53",
+   "importance": 0.6,
+   "why": "Detail-aware loop allocation avoids quadratic attention scaling during high-resolution text-to-image diffusion generation."
   },
   {
    "title": "Decodrs – optimised inference engine using ptx based kernels",
@@ -64049,42 +64181,6 @@
    "first_seen": "2026-08-20T16:52:57",
    "importance": 0.4,
    "why": "Provides significant inference acceleration using specialized liquid foundation model architectures."
-  },
-  {
-   "title": "Show HN: Ullis – Local Ternary Moe-Kan Training and Inference Engine in Rust",
-   "url": "https://github.com/Vladislav-Kalinkin/ullis",
-   "source": "hackernews",
-   "published_date": "2026-08-20T14:36:47",
-   "summary": "3 points, 0 comments on HackerNews",
-   "tags": "inference,hardware,quantization",
-   "area": "inference-engines",
-   "first_seen": "2026-08-20T14:36:47",
-   "importance": 0.4,
-   "why": "Implements a custom ternary Mixture-of-Experts engine in Rust for local execution."
-  },
-  {
-   "title": "Google strikes $12B AI chip deal with Marvell to develop TPUs",
-   "url": "https://www.ft.com/content/0fdb094c-fc03-4d3c-8da6-bd11af88ff63",
-   "source": "hackernews",
-   "published_date": "2026-08-20T13:46:48",
-   "summary": "7 points, 0 comments on HackerNews",
-   "tags": "hardware",
-   "area": "silicon",
-   "first_seen": "2026-08-20T13:46:48",
-   "importance": 0.6,
-   "why": "Strategic custom silicon partnership between Google and Marvell for TPU acceleration."
-  },
-  {
-   "title": "Hopf Spherical Compression and Quantization in C++23",
-   "url": "https://github.com/meridionalissoftware/hscq",
-   "source": "hackernews",
-   "published_date": "2026-08-20T11:44:09",
-   "summary": "3 points, 3 comments on HackerNews",
-   "tags": "compression,quantization",
-   "area": "inference-methods",
-   "first_seen": "2026-08-20T11:44:09",
-   "importance": 0.4,
-   "why": "Applies Hopf spherical geometry for model compression and quantization."
   }
  ]
 }
