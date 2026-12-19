@@ -1,5 +1,5 @@
 {
- "count": 5115,
+ "count": 5118,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5115,6 +5115,9 @@
   "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images",
   "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
   "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-  "https://latent.space/p/ainews-gpt-live-1-2"
+  "https://latent.space/p/ainews-gpt-live-1-2",
+  "https://arxiv.org/abs/2612.22924",
+  "https://arxiv.org/abs/2612.28106",
+  "https://thinkingmachines.ai/news/tinkerbench"
  ]
 }

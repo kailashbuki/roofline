@@ -1,7 +1,18 @@
 {
  "month": "2026-08",
- "count": 108,
+ "count": 109,
  "articles": [
+  {
+   "title": "How mobility gives language models a deeper understanding of place",
+   "url": "https://research.google/blog/how-mobility-gives-language-models-a-deeper-understanding-of-place",
+   "source": "rss:Google AI Blog",
+   "published_date": "2026-08-21T10:54:00",
+   "summary": "Algorithms & Theory",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2026-08-21T10:54:00",
+   "importance": 0.0
+  },
   {
    "title": "Pretraining a Mini Kimi K3",
    "url": "https://books.vizuara.ai/book/pretraining-a-mini-k3",

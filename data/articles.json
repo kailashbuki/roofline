@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-19T10:29:02Z",
- "previous_generated_at": "2026-12-18T20:58:41Z",
+ "generated_at": "2026-12-19T15:42:06Z",
+ "previous_generated_at": "2026-12-19T10:29:02Z",
  "hot_days": 120,
- "count": 5388,
- "total_collected": 5834,
+ "count": 5390,
+ "total_collected": 5837,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -24,6 +24,41 @@
   "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+   "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+   "source": "rss:Interconnects",
+   "published_date": "2026-12-19T14:24:43",
+   "summary": "Dear Anthropic: Knowledge in your hands isn&#8217;t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+   "tags": "",
+   "area": "training",
+   "first_seen": "2026-12-19T15:41:54",
+   "importance": 0.0
+  },
+  {
+   "title": "Next Olmo: 72.6B MoE trained on 14T tokens in 17.8 days on 3,072 TPUs",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus",
+   "source": "hackernews",
+   "published_date": "2026-12-19T14:09:28",
+   "summary": "3 points, 1 comments on HackerNews",
+   "tags": "training,architecture,llm",
+   "area": "silicon",
+   "first_seen": "2026-12-19T15:41:40",
+   "importance": 0.7,
+   "why": "Demonstrates training scaling efficiency across thousands of TPUs for large mixture-of-experts models."
+  },
+  {
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+   "source": "rss:Ahead of AI",
+   "published_date": "2026-12-19T12:51:30",
+   "summary": "December 2026 LLM Research Roundup",
+   "tags": "architecture,llm,hardware",
+   "area": "architecture",
+   "first_seen": "2026-12-19T15:41:59",
+   "importance": 0.4,
+   "why": "Surveys looped transformer mechanics and hardware execution on DGX Spark clusters."
+  },
   {
    "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
    "url": "https://arxiv.org/abs/2612.14168",
@@ -64378,17 +64413,6 @@
    "first_seen": "2026-08-21T16:40:02",
    "importance": 0.5,
    "why": "Benchmarks performance convergence trends between open-weight and proprietary model ecosystems."
-  },
-  {
-   "title": "How mobility gives language models a deeper understanding of place",
-   "url": "https://research.google/blog/how-mobility-gives-language-models-a-deeper-understanding-of-place",
-   "source": "rss:Google AI Blog",
-   "published_date": "2026-08-21T10:54:00",
-   "summary": "Algorithms & Theory",
-   "tags": "",
-   "area": "other",
-   "first_seen": "2026-08-21T10:54:00",
-   "importance": 0.0
   }
  ]
 }
