@@ -1,7 +1,88 @@
 {
  "month": "2026-08",
- "count": 101,
+ "count": 108,
  "articles": [
+  {
+   "title": "Pretraining a Mini Kimi K3",
+   "url": "https://books.vizuara.ai/book/pretraining-a-mini-k3",
+   "source": "hackernews",
+   "published_date": "2026-08-21T06:44:22",
+   "summary": "2 points, 1 comments on HackerNews",
+   "tags": "training,llm",
+   "area": "training",
+   "first_seen": "2026-08-21T06:44:22",
+   "importance": 0.4,
+   "why": "Case study on pretraining a miniature long-context style model for research accessibility."
+  },
+  {
+   "title": "GLM-5.3 vs. GPT-5.6 Sol on DeepSWE: Cost, Coding, and Routing",
+   "url": "https://www.together.ai/blog/glm-5-3-vs-gpt-5-6-sol-on-deepswe-cost-coding-and-routing",
+   "source": "rss:Together.ai Blog",
+   "published_date": "2026-08-21T00:00:00",
+   "summary": "We ran 904 DeepSWE rollouts on GLM-5.3 and GPT-5.6 Sol. Sol leads pass@1 by 3.7 points; GLM-5.3 wins pass@4 at half the cost, and a GLM-first cascade hits 85.9%.",
+   "tags": "inference,serving,benchmarks",
+   "area": "inference-engines",
+   "first_seen": "2026-08-21T00:00:00",
+   "importance": 0.65,
+   "why": "Analyzes cost-performance trade-offs and routing strategies for executing complex software engineering agent workloads."
+  },
+  {
+   "title": "GLM-5.3 vs. Claude Fable 5 on DeepSWE: Cost, Coding, and Routing",
+   "url": "https://www.together.ai/blog/glm-5-3-vs-claude-fable-5-on-deepswe-cost-coding-and-routing",
+   "source": "rss:Together.ai Blog",
+   "published_date": "2026-08-21T00:00:00",
+   "summary": "We ran 904 DeepSWE rollouts on GLM-5.3 and Claude Fable 5. A tie on pass@1, but GLM-5.3 wins pass@4 and costs 5.4x less: \\$3.99 per rollout vs. \\$21.63.",
+   "tags": "llm,benchmarks,inference",
+   "area": "inference-methods",
+   "first_seen": "2026-08-21T00:00:00",
+   "importance": 0.4,
+   "why": "Compares cost and performance trade-offs of frontier coding models on software engineering benchmarks."
+  },
+  {
+   "title": "How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code",
+   "url": "https://huggingface.co/blog/pwc-search",
+   "source": "rss:Hugging Face Blog",
+   "published_date": "2026-08-21T00:00:00",
+   "summary": "",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2026-08-21T00:00:00",
+   "importance": 0.0
+  },
+  {
+   "title": "Measuring benchmark optimization in speech recognition",
+   "url": "https://huggingface.co/blog/asr-benchmark-optimization",
+   "source": "rss:Hugging Face Blog",
+   "published_date": "2026-08-21T00:00:00",
+   "summary": "",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2026-08-21T00:00:00",
+   "importance": 0.0
+  },
+  {
+   "title": "Schrödinger's Code Repository: Have LLMs Learned SWE-bench or Memorized It?",
+   "url": "https://arxiv.org/abs/2609.27891",
+   "source": "hf:papers",
+   "published_date": "2026-08-21T00:00:00",
+   "summary": "Repository-level coding benchmarks have become the standard for evaluating coding agents, yet they inherently suffer from data leakage because they are built upon popular open-source repositories repeatedly used for training. Consequently, strong performance may reflect memorization of canonical repository cues rather than robust repository reasoning. We propose SchrodingerRepo (Schrödinger's Repository), an evaluation framework for testing coding agents under dynamically instantiated repository representations. Instead of repeatedly using a static representation of the test repository, Schrod",
+   "tags": "inference,llm",
+   "area": "other",
+   "first_seen": "2026-09-24T06:21:36",
+   "importance": 0.0
+  },
+  {
+   "title": "We replaced our 223-node agent graph with a single open-source LLM",
+   "url": "https://www.netic.ai/replacing-node-agent-graph-with-open-source-llm",
+   "source": "hackernews",
+   "published_date": "2026-08-20T23:17:09",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "architecture,llm",
+   "area": "new-models",
+   "first_seen": "2026-08-20T23:17:09",
+   "importance": 0.5,
+   "why": "Demonstrates replacing complex agent graphs with monolithic LLM architectures."
+  },
   {
    "title": "Teaching a local LLM to reason about a new domain through continued pretraining",
    "url": "https://www.teachmecoolstuff.com/viewarticle/teaching-a-local-llm-a-new-domain",

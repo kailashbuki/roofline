@@ -1,5 +1,5 @@
 {
- "count": 5099,
+ "count": 5115,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5099,6 +5099,22 @@
   "https://openai.com/index/human-oversight-of-ai-research",
   "https://openai.com/index/how-we-built-intelligent-ui",
   "https://openai.com/index/market-beyond-your-means",
-  "https://latent.space/p/databricks-unity-ontology"
+  "https://latent.space/p/databricks-unity-ontology",
+  "https://arxiv.org/abs/2612.29410",
+  "https://arxiv.org/abs/2612.29385",
+  "https://arxiv.org/abs/2612.29325",
+  "https://arxiv.org/abs/2612.29306",
+  "https://arxiv.org/abs/2612.29304",
+  "https://arxiv.org/abs/2612.29218",
+  "https://arxiv.org/abs/2612.29162",
+  "https://arxiv.org/abs/2612.29148",
+  "https://github.com/Dmytroportianka/local-ai-toolkit",
+  "https://openai.com/index/faster-inference-with-etched",
+  "https://epoch.ai/publications/evidence-of-distillation",
+  "https://dmnk.co/ferrislm/app",
+  "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images",
+  "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
+  "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "https://latent.space/p/ainews-gpt-live-1-2"
  ]
 }

@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T20:58:41Z",
- "previous_generated_at": "2026-12-18T16:41:46Z",
+ "generated_at": "2026-12-19T10:29:02Z",
+ "previous_generated_at": "2026-12-18T20:58:41Z",
  "hot_days": 120,
- "count": 5382,
- "total_collected": 5821,
+ "count": 5388,
+ "total_collected": 5834,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -24,6 +24,30 @@
   "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+   "url": "https://arxiv.org/abs/2612.14168",
+   "source": "hackernews",
+   "published_date": "2026-12-18T23:14:46",
+   "summary": "27 points, 3 comments on HackerNews",
+   "tags": "hardware,systems",
+   "area": "silicon",
+   "first_seen": "2026-12-19T10:28:26",
+   "importance": 0.7,
+   "why": "Applies formal theorem provers to guarantee correctness of low-level hardware accelerator kernels."
+  },
+  {
+   "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
+   "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service",
+   "source": "rss:PyTorch Blog",
+   "published_date": "2026-12-18T21:55:35",
+   "summary": "<p>TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads....</p>\n<p>The post <a href=\"https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/\">Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service</a> appeared first on <a href=\"https://pytorch.org\">PyTorch</a>.</p>",
+   "tags": "inference,systems,optimization",
+   "area": "inference-engines",
+   "first_seen": "2026-12-19T10:28:32",
+   "importance": 0.6,
+   "why": "Integrating CUDA graphs into multi-threaded speech services exposes stream synchronization pitfalls and memory management limits."
+  },
   {
    "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
    "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo",
@@ -70,6 +94,18 @@
    "first_seen": "2026-12-18T20:58:20",
    "importance": 0.4,
    "why": "A portable dataplane architecture decouples fine-tuning workloads across isolated clusters for dynamic GPU scaling."
+  },
+  {
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "source": "rss:OpenAI Blog",
+   "published_date": "2026-12-18T00:00:00",
+   "summary": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+   "tags": "inference,optimization,llm",
+   "area": "inference-methods",
+   "first_seen": "2026-12-19T10:28:40",
+   "importance": 0.5,
+   "why": "It reports specific improvements in inference speed and token reduction across model generations."
   },
   {
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -144,6 +180,18 @@
    "why": "Hybrid analytic differentiation provides stable GPU gradients for physics simulation without altering forward dynamics or contact mechanics."
   },
   {
+   "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+   "url": "https://arxiv.org/abs/2612.29403",
+   "source": "arxiv",
+   "published_date": "2026-12-17T18:53:52",
+   "summary": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a step sits in a solution. Pooled over several corpora, it also rewards knowing which corpus a step came from. Because AUROC is an average over pairs of steps, both shortcuts can be measured exactly. On our held-out set under absorbing labels, 93.84% of the pairs compare steps from different corpora, and a scorer that reads no text and knows only the corpus, fit on a separate split, reaches pooled AUROC 0.9228, against 0.9151 for a fine-tuned 31B verifier. Imposing absorbing labels on otherwise identical data raises the AUROC of a position-only score by as much as 0.3124. We propose A[hazard], a family of first-error metrics whose headline form keeps each solution only up to its first error and c",
+   "tags": "training,benchmarks,llm",
+   "area": "new-models",
+   "first_seen": "2026-12-19T10:28:10",
+   "importance": 0.4,
+   "why": "Exposes evaluation flaws in process reward models caused by positional artifacts rather than genuine reasoning steps."
+  },
+  {
    "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
    "url": "https://arxiv.org/abs/2612.29397",
    "source": "arxiv",
@@ -178,6 +226,30 @@
    "first_seen": "2026-12-18T10:58:07",
    "importance": 0.8,
    "why": "Prefix-cache thrashing causes catastrophic performance collapse in LLM agent serving under high hit-rate concurrency, necessitating specialized admission control."
+  },
+  {
+   "title": "WAMology: What Matters in World Action Modeling",
+   "url": "https://arxiv.org/abs/2612.29375",
+   "source": "arxiv",
+   "published_date": "2026-12-17T18:47:30",
+   "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint video loss, and the conditioning of actions on the predicted future. Our findings show that, first, removing the video loss barely affects LIBERO but reduces RoboLab success from 38% to 3% when training on DROID. Second, video pretraining matters most under strong visual perturbations in low-data regimes, but its importance relative to the other components diminishes as data scales. Third, conditio",
+   "tags": "architecture,multimodal",
+   "area": "new-models",
+   "first_seen": "2026-12-19T10:28:10",
+   "importance": 0.5,
+   "why": "Performs large-scale design ablations over 200 world action models to identify optimal architectures for robotics."
+  },
+  {
+   "title": "CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion",
+   "url": "https://arxiv.org/abs/2612.29373",
+   "source": "arxiv",
+   "published_date": "2026-12-17T18:47:23",
+   "summary": "Echocardiography is central to assessing cardiac structure and function. Large collections of clinical echocardiograms enable the development of foundation models through self-supervised learning. However, learning representations that capture both clinically meaningful structural features and myocardial motion remains challenging because these complementary aspects require modeling distinct spatial and temporal patterns. We introduce CARDIO, an echocardiography foundation model trained using a novel self-supervised paradigm that decouples spatial and temporal representation learning into separate stages. We pretrained CARDIO on 536K echocardiograms from 15K patients without diagnostic labels or text reports and evaluated it across seven downstream tasks. CARDIO outperformed existing echocardiography foundation models pretrained on substantially larger datasets with weak supervision. On two clinically challenging diagnoses, differentiating acute myocardial infarction (AMI) from takotsu",
+   "tags": "multimodal,training",
+   "area": "new-models",
+   "first_seen": "2026-12-19T10:28:10",
+   "importance": 0.4,
+   "why": "Introduces decoupled self-supervised learning objectives for cardiac structure and motion in echocardiography foundation models."
   },
   {
    "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
@@ -323,6 +395,18 @@
    "why": "Integrates Mooncake transport backend directly into distributed PyTorch."
   },
   {
+   "title": "Minimizing Thermal Variation Across System Components",
+   "url": "https://arxiv.org/abs/2612.29235",
+   "source": "arxiv",
+   "published_date": "2026-12-17T17:42:17",
+   "summary": "Thermal overheating is a serious concern in modern supercomputing systems. Elevated temperature levels reduce the reliability and the lifetime of the underlying hardware and increase their power consumption. Previous studies on mitigating thermal hotspots at the hardware and runtime system levels have typically used approaches that trade off performance for reduced operating temperatures. In this paper, we first show that in a large-scale system, physical attributes cause an uneven temperature distribution. We then develop a model to characterize the thermal behavior of a complex system using various machine learning methods. We propose to improve application placement by incorporating thermal awareness into the decision making process. Specifically, our system predicts the thermal condition of the system based on application mapping and uses these predictions to mitigate thermal hotspots without any performance loss. We provide two versions of our prediction mechanism. On a two node c",
+   "tags": "hardware,systems",
+   "area": "silicon",
+   "first_seen": "2026-12-19T10:28:10",
+   "importance": 0.4,
+   "why": "Proposes thermal variation minimization techniques to improve supercomputing hardware reliability and power efficiency."
+  },
+  {
    "title": "Flexible Floating Point Precision and Analysis in CCCL",
    "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl",
    "source": "rss:NVIDIA Developer Blog",
@@ -333,6 +417,54 @@
    "first_seen": "2026-12-17T20:58:24",
    "importance": 0.4,
    "why": "Introduces new low-precision floating point analysis primitives directly within CCCL."
+  },
+  {
+   "title": "Logical Distillation of Transformer Encoders",
+   "url": "https://arxiv.org/abs/2612.29214",
+   "source": "arxiv",
+   "published_date": "2026-12-17T17:31:52",
+   "summary": "We present an algorithm that distills transformer encoders into logical formulas. Interpretable surrogates for transformers are important for safety and scientific knowledge discovery. Recent work extracts sparse latent features from transformer activations, but these features alone do not express how information is composed across a sequence. Building on theoretical connections between transformer expressivity and linear temporal logic (LTL), we introduce iterated temporal decision trees (ITDTs), a model that can express any LTL formula as a sequence of decision trees. Each decision tree builds on the previous ones, producing LTL formulas of increasing temporal depth. Our algorithm distills a transformer encoder into an ITDT. Empirically, our algorithm recovers succinct and accurate formulas on established LTL learning benchmarks and distills interpretable rules for multiple protein sequence datasets from ESM-2-T6, an established protein language model.",
+   "tags": "architecture,compression",
+   "area": "architecture",
+   "first_seen": "2026-12-19T10:28:10",
+   "importance": 0.6,
+   "why": "Extracts explicit logical formulas from transformer encoder activations via structural distillation to replace black-box models."
+  },
+  {
+   "title": "Attention Regulates Resolution, Not Sharpness: A Diffraction Limit for the Softmax Scale",
+   "url": "https://arxiv.org/abs/2612.29209",
+   "source": "arxiv",
+   "published_date": "2026-12-17T17:28:40",
+   "summary": "Scaled dot-product attention divides its logits by $\\sqrt{D}$, chosen to preserve variance at initialization. With gain-free normalized queries and keys, the logits factor exactly into a cosine similarity and an explicit scale $s$, and the canonical choice becomes $s=\\sqrt{D}$. Sweeping $s$ with all else fixed, we find that the loss-optimal scale does not follow the head dimension. It sits at $s=16$ for 64- and 128-dimensional heads, from 25M to 393M block parameters, across model shapes, contexts of 512 to 8K tokens and vocabularies of 6 to 32K tokens, on text and RNA, with one slight exception, and moves one step sharper by 32K tokens. The canonical scale therefore pays a penalty set by the head dimension: a fifth of a percent of the loss at $D=128$ and one percent at $D=64$, still paid at 864M block parameters, and four to five times larger at 32K tokens. Under $\\sqrt{D}$, a wide network with large heads beats a deep one with small heads by 2.2 times the gap between them at the opti",
+   "tags": "architecture,attention",
+   "area": "architecture",
+   "first_seen": "2026-12-19T10:28:10",
+   "importance": 0.7,
+   "why": "Derives a diffraction limit for attention softmax scaling that shifts the loss-optimal scale away from the head dimension."
+  },
+  {
+   "title": "Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets",
+   "url": "https://arxiv.org/abs/2612.29203",
+   "source": "arxiv",
+   "published_date": "2026-12-17T17:26:53",
+   "summary": "Understanding which datasets produce models with a desired behavior has direct consequences for robustness, safety, and the compatibility of learning objectives. For any target behavior, the set of datasets that induce that behavior through training is large and diverse, yet poorly understood; practitioners typically know only a few, generated by simple data-mixing procedures. This multiplicity is consequential: different inducing datasets can encode different spurious correlations, conflict with other objectives, or leave behavior fragile to small data or training changes. We introduce behavior gradient fields, which propagate behavior objectives back through training to model weight and data spaces, and data steering maps, practical algorithms that follow these fields to discover diverse inducing datasets. Empirically, we investigate spurious correlations in image classification and the steering of refusal and sycophancy in large language models. We find that: (i) dormant spurious co",
+   "tags": "training,optimization",
+   "area": "training",
+   "first_seen": "2026-12-19T10:28:10",
+   "importance": 0.5,
+   "why": "Formulates behavior gradient fields to map the high-dimensional space of datasets that induce target model behaviors."
+  },
+  {
+   "title": "When can repeated queries dominate a single query?",
+   "url": "https://arxiv.org/abs/2612.29194",
+   "source": "arxiv",
+   "published_date": "2026-12-17T17:24:01",
+   "summary": "Repeatedly querying a randomized predictor and taking a majority vote is a standard way to improve test-time accuracy. When the predictor is known only to beat random guessing on average across questions, however, separate majority votes can amplify its errors and underperform a single query per question. We study binary prediction across multiple questions without outcome feedback, and ask when repeated querying is guaranteed to perform at least as well as this baseline. We show that a procedure dominates the baseline if and only if its expected predictions scale the unknown response means by a common factor of at least one. Under fixed odd query caps, we combine this characterization with a Bernstein polynomial representation to derive a closed-form randomized aggregation rule that uniformly maximizes expected average accuracy among all dominating procedures. Under a total query budget, we further propose a near-optimal two-stage procedure that first evaluates response consistency ac",
+   "tags": "inference",
+   "area": "inference-methods",
+   "first_seen": "2026-12-19T10:28:10",
+   "importance": 0.5,
+   "why": "Establishes theoretical conditions where majority voting over weak random predictors degrades test-time accuracy."
   },
   {
    "title": "RoPlay: Scaling Imitation Learning Creates Human-Like Agents in Multiplayer 3D Environments",
@@ -417,6 +549,18 @@
    "why": "Introduces nested loops to explicitly formalize recursive self-improvement and decouple task performance from improver capability."
   },
   {
+   "title": "EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis",
+   "url": "https://arxiv.org/abs/2612.29131",
+   "source": "arxiv",
+   "published_date": "2026-12-17T16:56:28",
+   "summary": "Automated data synthesis helps improve LLMs on long-horizon tool-use tasks, yet existing methods often fail to target specific weaknesses while relying on costly executable environments. To address these limitations, we propose \\textsc{EvoSynth}, a self-evolving, execution-free data synthesis framework that can dynamically adjust the synthetic distribution of training data based on the current capabilities and weaknesses of the model. \\textsc{EvoSynth} maintains a hierarchical capability evolution tree (HCET), by analyzing the model's evaluation failures, refining the generalized capability nodes into more specific capability sub-nodes, and using these capability nodes to guide data synthesis, thereby specifically addressing the model's weaknesses. Additionally, we introduce an LLM-based World Simulator to directly simulate the observations from environment when model interacting with tools. By combining the synthesized target trajectories with historical datasets, \\textsc{EvoSynth} us",
+   "tags": "training,post-training,llm",
+   "area": "training",
+   "first_seen": "2026-12-19T10:28:10",
+   "importance": 0.5,
+   "why": "Automates execution-free data synthesis for tool-use agents via dynamic capability diagnosis."
+  },
+  {
    "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
    "url": "https://arxiv.org/abs/2612.29130",
    "source": "hf:papers",
@@ -463,6 +607,18 @@
    "first_seen": "2026-12-18T10:58:07",
    "importance": 0.6,
    "why": "Replaces gradient optimization with direct weight-space programming by LLMs for wearable human activity recognition."
+  },
+  {
+   "title": "When the target is still in the input: how added corruptions change what masked pretraining learns in medical imaging",
+   "url": "https://arxiv.org/abs/2612.29120",
+   "source": "arxiv",
+   "published_date": "2026-12-17T16:48:31",
+   "summary": "Self-supervised pretraining for medical images often restores patches damaged by multiple corruptions simultaneously, such as masking, noise, and rotation, on the assumption that each corruption teaches something useful. In our initial experiments, which varied corruption strengths, how corruptions are combined, and auxiliary objectives, no combination reliably improved on its best component. To understand why, we study the simplest composite case in a controlled setup rather than propose a method. A small vision transformer learns to restore corrupted patches of CT and MRI images; we add noise, rotation, or an unchanged copy of the patch to masking under one loss and compare what the encoder learns with masking alone, using a control that separates seeing masking less often from the added corruption's own objective. In our experiments, on tasks defined by anatomy (organ classification in CT and prostate segmentation in MRI), adding a corruption never improved the frozen features and o",
+   "tags": "training,multimodal",
+   "area": "training",
+   "first_seen": "2026-12-19T10:28:10",
+   "importance": 0.5,
+   "why": "Demonstrates that combining multiple corruptions in masked medical image pretraining fails to outperform single components."
   },
   {
    "title": "Mosaic: Improving Out-of-Distribution Detection in Vision Transformers with Patch Representations",
@@ -64233,87 +64389,6 @@
    "area": "other",
    "first_seen": "2026-08-21T10:54:00",
    "importance": 0.0
-  },
-  {
-   "title": "Pretraining a Mini Kimi K3",
-   "url": "https://books.vizuara.ai/book/pretraining-a-mini-k3",
-   "source": "hackernews",
-   "published_date": "2026-08-21T06:44:22",
-   "summary": "2 points, 1 comments on HackerNews",
-   "tags": "training,llm",
-   "area": "training",
-   "first_seen": "2026-08-21T06:44:22",
-   "importance": 0.4,
-   "why": "Case study on pretraining a miniature long-context style model for research accessibility."
-  },
-  {
-   "title": "GLM-5.3 vs. GPT-5.6 Sol on DeepSWE: Cost, Coding, and Routing",
-   "url": "https://www.together.ai/blog/glm-5-3-vs-gpt-5-6-sol-on-deepswe-cost-coding-and-routing",
-   "source": "rss:Together.ai Blog",
-   "published_date": "2026-08-21T00:00:00",
-   "summary": "We ran 904 DeepSWE rollouts on GLM-5.3 and GPT-5.6 Sol. Sol leads pass@1 by 3.7 points; GLM-5.3 wins pass@4 at half the cost, and a GLM-first cascade hits 85.9%.",
-   "tags": "inference,serving,benchmarks",
-   "area": "inference-engines",
-   "first_seen": "2026-08-21T00:00:00",
-   "importance": 0.65,
-   "why": "Analyzes cost-performance trade-offs and routing strategies for executing complex software engineering agent workloads."
-  },
-  {
-   "title": "GLM-5.3 vs. Claude Fable 5 on DeepSWE: Cost, Coding, and Routing",
-   "url": "https://www.together.ai/blog/glm-5-3-vs-claude-fable-5-on-deepswe-cost-coding-and-routing",
-   "source": "rss:Together.ai Blog",
-   "published_date": "2026-08-21T00:00:00",
-   "summary": "We ran 904 DeepSWE rollouts on GLM-5.3 and Claude Fable 5. A tie on pass@1, but GLM-5.3 wins pass@4 and costs 5.4x less: \\$3.99 per rollout vs. \\$21.63.",
-   "tags": "llm,benchmarks,inference",
-   "area": "inference-methods",
-   "first_seen": "2026-08-21T00:00:00",
-   "importance": 0.4,
-   "why": "Compares cost and performance trade-offs of frontier coding models on software engineering benchmarks."
-  },
-  {
-   "title": "How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code",
-   "url": "https://huggingface.co/blog/pwc-search",
-   "source": "rss:Hugging Face Blog",
-   "published_date": "2026-08-21T00:00:00",
-   "summary": "",
-   "tags": "",
-   "area": "other",
-   "first_seen": "2026-08-21T00:00:00",
-   "importance": 0.0
-  },
-  {
-   "title": "Measuring benchmark optimization in speech recognition",
-   "url": "https://huggingface.co/blog/asr-benchmark-optimization",
-   "source": "rss:Hugging Face Blog",
-   "published_date": "2026-08-21T00:00:00",
-   "summary": "",
-   "tags": "",
-   "area": "other",
-   "first_seen": "2026-08-21T00:00:00",
-   "importance": 0.0
-  },
-  {
-   "title": "Schrödinger's Code Repository: Have LLMs Learned SWE-bench or Memorized It?",
-   "url": "https://arxiv.org/abs/2609.27891",
-   "source": "hf:papers",
-   "published_date": "2026-08-21T00:00:00",
-   "summary": "Repository-level coding benchmarks have become the standard for evaluating coding agents, yet they inherently suffer from data leakage because they are built upon popular open-source repositories repeatedly used for training. Consequently, strong performance may reflect memorization of canonical repository cues rather than robust repository reasoning. We propose SchrodingerRepo (Schrödinger's Repository), an evaluation framework for testing coding agents under dynamically instantiated repository representations. Instead of repeatedly using a static representation of the test repository, Schrod",
-   "tags": "inference,llm",
-   "area": "other",
-   "first_seen": "2026-09-24T06:21:36",
-   "importance": 0.0
-  },
-  {
-   "title": "We replaced our 223-node agent graph with a single open-source LLM",
-   "url": "https://www.netic.ai/replacing-node-agent-graph-with-open-source-llm",
-   "source": "hackernews",
-   "published_date": "2026-08-20T23:17:09",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "architecture,llm",
-   "area": "new-models",
-   "first_seen": "2026-08-20T23:17:09",
-   "importance": 0.5,
-   "why": "Demonstrates replacing complex agent graphs with monolithic LLM architectures."
   }
  ]
 }
