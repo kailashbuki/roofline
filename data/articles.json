@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T10:36:40Z",
- "previous_generated_at": "2026-12-19T20:03:09Z",
+ "generated_at": "2026-12-20T15:57:43Z",
+ "previous_generated_at": "2026-12-20T10:36:40Z",
  "hot_days": 120,
- "count": 5391,
+ "count": 5388,
  "total_collected": 5839,
  "sources": [
   "airealist",
@@ -64388,42 +64388,6 @@
    "first_seen": "2026-08-22T16:18:10",
    "importance": 0.3,
    "why": "Discusses foundational mathematical scaling principles behind frontier model capability gains."
-  },
-  {
-   "title": "A Year in LLM Serving: Workload Evolution, Caching and Load-Balancing",
-   "url": "https://arxiv.org/abs/2608.13573",
-   "source": "hackernews",
-   "published_date": "2026-08-22T14:16:26",
-   "summary": "4 points, 0 comments on HackerNews",
-   "tags": "inference,serving,systems",
-   "area": "inference-engines",
-   "first_seen": "2026-08-22T14:16:26",
-   "importance": 0.7,
-   "why": "Surveys production workload shifts, caching strategies, and load balancing for large-scale LLM deployment."
-  },
-  {
-   "title": "High-Throughput Lean 4 Autoformalization Model for Local Inference",
-   "url": "https://meshapplied.com/posts/lean4-autoformalization",
-   "source": "hackernews",
-   "published_date": "2026-08-22T12:26:56",
-   "summary": "4 points, 1 comments on HackerNews",
-   "tags": "inference,optimization,llm",
-   "area": "new-models",
-   "first_seen": "2026-08-22T12:26:56",
-   "importance": 0.65,
-   "why": "Optimizes theorem-proving models for efficient execution under local hardware constraints."
-  },
-  {
-   "title": "How Claude Watermarks AI-Generated Text",
-   "url": "https://magazine.sebastianraschka.com/p/claude-watermarking",
-   "source": "rss:Ahead of AI",
-   "published_date": "2026-08-22T11:11:39",
-   "summary": "A 48-minute video walkthrough of token sampling, watermark detection, and removal",
-   "tags": "inference,optimization",
-   "area": "inference-methods",
-   "first_seen": "2026-08-22T11:11:39",
-   "importance": 0.6,
-   "why": "Details cryptographic token sampling mechanisms used for robust text provenance tracking."
   }
  ]
 }

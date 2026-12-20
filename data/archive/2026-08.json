@@ -1,7 +1,43 @@
 {
  "month": "2026-08",
- "count": 110,
+ "count": 113,
  "articles": [
+  {
+   "title": "A Year in LLM Serving: Workload Evolution, Caching and Load-Balancing",
+   "url": "https://arxiv.org/abs/2608.13573",
+   "source": "hackernews",
+   "published_date": "2026-08-22T14:16:26",
+   "summary": "4 points, 0 comments on HackerNews",
+   "tags": "inference,serving,systems",
+   "area": "inference-engines",
+   "first_seen": "2026-08-22T14:16:26",
+   "importance": 0.7,
+   "why": "Surveys production workload shifts, caching strategies, and load balancing for large-scale LLM deployment."
+  },
+  {
+   "title": "High-Throughput Lean 4 Autoformalization Model for Local Inference",
+   "url": "https://meshapplied.com/posts/lean4-autoformalization",
+   "source": "hackernews",
+   "published_date": "2026-08-22T12:26:56",
+   "summary": "4 points, 1 comments on HackerNews",
+   "tags": "inference,optimization,llm",
+   "area": "new-models",
+   "first_seen": "2026-08-22T12:26:56",
+   "importance": 0.65,
+   "why": "Optimizes theorem-proving models for efficient execution under local hardware constraints."
+  },
+  {
+   "title": "How Claude Watermarks AI-Generated Text",
+   "url": "https://magazine.sebastianraschka.com/p/claude-watermarking",
+   "source": "rss:Ahead of AI",
+   "published_date": "2026-08-22T11:11:39",
+   "summary": "A 48-minute video walkthrough of token sampling, watermark detection, and removal",
+   "tags": "inference,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-08-22T11:11:39",
+   "importance": 0.6,
+   "why": "Details cryptographic token sampling mechanisms used for robust text provenance tracking."
+  },
   {
    "title": "Are Open Models Catching Up?",
    "url": "https://newsletter.semianalysis.com/p/are-open-models-catching-up",
