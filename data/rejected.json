@@ -1,5 +1,5 @@
 {
- "count": 5118,
+ "count": 5120,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5118,6 +5118,8 @@
   "https://latent.space/p/ainews-gpt-live-1-2",
   "https://arxiv.org/abs/2612.22924",
   "https://arxiv.org/abs/2612.28106",
-  "https://thinkingmachines.ai/news/tinkerbench"
+  "https://thinkingmachines.ai/news/tinkerbench",
+  "https://archerzhang.me/forcing-flash-attention-onto-a-tpu",
+  "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820"
  ]
 }

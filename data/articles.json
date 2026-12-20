@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-19T20:03:09Z",
- "previous_generated_at": "2026-12-19T15:42:06Z",
+ "generated_at": "2026-12-20T10:36:40Z",
+ "previous_generated_at": "2026-12-19T20:03:09Z",
  "hot_days": 120,
- "count": 5389,
- "total_collected": 5837,
+ "count": 5391,
+ "total_collected": 5839,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -24,6 +24,29 @@
   "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
+   "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+   "source": "rss:SemiAnalysis",
+   "published_date": "2026-12-20T05:34:35",
+   "summary": "Busy racks, full substations, the world&#8217;s tallest cooling tower and a large pipeline waiting on chips, power, and land",
+   "tags": "systems,hardware",
+   "area": "economics",
+   "first_seen": "2026-12-20T10:36:20",
+   "importance": 0.7,
+   "why": "Quantifies the physical limits of 34GW regional power clusters and chip bottlenecks constraining hyperscale datacenter expansion."
+  },
+  {
+   "title": "AMD’s Venice SoC: Navigating the Data Canals",
+   "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+   "source": "rss:Chips and Cheese",
+   "published_date": "2026-12-20T00:16:17",
+   "summary": "Hello you fine Internet folks,",
+   "tags": "",
+   "area": "silicon",
+   "first_seen": "2026-12-20T10:36:27",
+   "importance": 0.0
+  },
   {
    "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
    "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
