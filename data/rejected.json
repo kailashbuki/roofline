@@ -1,5 +1,5 @@
 {
- "count": 5120,
+ "count": 5121,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5120,6 +5120,7 @@
   "https://arxiv.org/abs/2612.28106",
   "https://thinkingmachines.ai/news/tinkerbench",
   "https://archerzhang.me/forcing-flash-attention-onto-a-tpu",
-  "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820"
+  "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+  "https://www.scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid"
  ]
 }

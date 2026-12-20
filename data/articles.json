@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T15:57:43Z",
- "previous_generated_at": "2026-12-20T10:36:40Z",
+ "generated_at": "2026-12-20T20:29:00Z",
+ "previous_generated_at": "2026-12-20T15:57:43Z",
  "hot_days": 120,
- "count": 5388,
+ "count": 5387,
  "total_collected": 5839,
  "sources": [
   "airealist",
@@ -64376,18 +64376,6 @@
    "first_seen": "2026-08-23T22:51:05",
    "importance": 0.75,
    "why": "Proposes integrating High Bandwidth Flash to address the massive capacity constraints of machine learning memory walls."
-  },
-  {
-   "title": "Fintex on X: \"The Math of Why Bigger AI Keeps Getting Smarter (Scaling Laws)",
-   "url": "https://twitter.com/_yusufknl/status/2090429393139097948",
-   "source": "hackernews",
-   "published_date": "2026-08-22T16:18:10",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "training,llm",
-   "area": "training",
-   "first_seen": "2026-08-22T16:18:10",
-   "importance": 0.3,
-   "why": "Discusses foundational mathematical scaling principles behind frontier model capability gains."
   }
  ]
 }

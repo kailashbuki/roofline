@@ -1,7 +1,19 @@
 {
  "month": "2026-08",
- "count": 113,
+ "count": 114,
  "articles": [
+  {
+   "title": "Fintex on X: \"The Math of Why Bigger AI Keeps Getting Smarter (Scaling Laws)",
+   "url": "https://twitter.com/_yusufknl/status/2090429393139097948",
+   "source": "hackernews",
+   "published_date": "2026-08-22T16:18:10",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "training,llm",
+   "area": "training",
+   "first_seen": "2026-08-22T16:18:10",
+   "importance": 0.3,
+   "why": "Discusses foundational mathematical scaling principles behind frontier model capability gains."
+  },
   {
    "title": "A Year in LLM Serving: Workload Evolution, Caching and Load-Balancing",
    "url": "https://arxiv.org/abs/2608.13573",
