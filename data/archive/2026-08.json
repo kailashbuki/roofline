@@ -1,7 +1,19 @@
 {
  "month": "2026-08",
- "count": 114,
+ "count": 115,
  "articles": [
+  {
+   "title": "Hot Chips 2026: Applying High Bandwidth Flash (HBF)",
+   "url": "https://chipsandcheese.com/p/hot-chips-2026-applying-high-bandwidth",
+   "source": "rss:Chips and Cheese",
+   "published_date": "2026-08-23T22:51:05",
+   "summary": "Machine learning workloads have an insatiable appetite for DRAM capacity. Flash memory is cheaper per gigabyte of capacity than DRAM. Could it offer a way out?",
+   "tags": "hardware,systems",
+   "area": "silicon",
+   "first_seen": "2026-08-23T22:51:05",
+   "importance": 0.75,
+   "why": "Proposes integrating High Bandwidth Flash to address the massive capacity constraints of machine learning memory walls."
+  },
   {
    "title": "Fintex on X: \"The Math of Why Bigger AI Keeps Getting Smarter (Scaling Laws)",
    "url": "https://twitter.com/_yusufknl/status/2090429393139097948",

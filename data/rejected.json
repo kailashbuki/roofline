@@ -1,5 +1,5 @@
 {
- "count": 5173,
+ "count": 5184,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5173,6 +5173,17 @@
   "https://arxiv.org/abs/2612.20556",
   "https://arxiv.org/abs/2612.28863",
   "https://arxiv.org/abs/2612.14378",
-  "https://sgl-project.github.io/sglang-omni"
+  "https://sgl-project.github.io/sglang-omni",
+  "https://arxiv.org/abs/2612.29781",
+  "https://github.com/theogravity/white-whale",
+  "https://commontraces.org/",
+  "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks",
+  "https://openai.com/index/voyager",
+  "https://openai.com/index/gpt-ada-physics",
+  "https://openai.com/index/next-generation-game-development",
+  "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
+  "https://latent.space/p/yc-ai"
  ]
 }

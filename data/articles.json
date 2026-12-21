@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T12:38:27Z",
- "previous_generated_at": "2026-12-20T20:29:00Z",
+ "generated_at": "2026-12-21T23:28:55Z",
+ "previous_generated_at": "2026-12-21T12:38:27Z",
  "hot_days": 120,
- "count": 5453,
- "total_collected": 5905,
+ "count": 5458,
+ "total_collected": 5911,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -24,6 +24,41 @@
   "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "source": "rss:Hugging Face Blog",
+   "published_date": "2026-12-21T18:12:39",
+   "summary": "",
+   "tags": "inference,optimization,llm",
+   "area": "inference-methods",
+   "first_seen": "2026-12-21T23:28:05",
+   "importance": 0.65,
+   "why": "Introduces DFlash2 drafters achieving 4.5x speedups for LFM3 on edge devices."
+  },
+  {
+   "title": "How we manage the lifecycle of ZDR prompts",
+   "url": "https://www.together.ai/blog/zero-data-retention",
+   "source": "rss:Together.ai Blog",
+   "published_date": "2026-12-21T00:00:00",
+   "summary": "We believe an inference platform should offer control over the data that is sent to and from the models. For this reason, we offer Zero Data Retention support with our inference endpoints.",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2026-12-21T23:28:31",
+   "importance": 0.0
+  },
+  {
+   "title": "Together AI adds native SkyPilot support for GPU Clusters",
+   "url": "https://www.together.ai/blog/skypilot-gpu-clusters",
+   "source": "rss:Together.ai Blog",
+   "published_date": "2026-12-21T00:00:00",
+   "summary": "We're excited to announce native SkyPilot support on Together GPU Clusters. Frontier AI teams can now connect a Together cluster to SkyPilot with one command and run training, RL, batch inference, and serving on it in minutes.",
+   "tags": "serving,systems,training",
+   "area": "inference-engines",
+   "first_seen": "2026-12-21T23:28:31",
+   "importance": 0.4,
+   "why": "Integrates SkyPilot cluster orchestration directly with dedicated GPU infrastructure, reducing multi-node setup friction for training and serving workloads."
+  },
   {
    "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
    "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
@@ -850,6 +885,18 @@
    "why": "Layer-wise attention allocation and geometry-aware sparse attention scale 3D reconstruction to thousands of views."
   },
   {
+   "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+   "url": "https://arxiv.org/abs/2612.30467",
+   "source": "hf:papers",
+   "published_date": "2026-12-18T00:00:00",
+   "summary": "Weight averaging of fine-tuned language models preserves shared capabilities but selectively erases branch-exclusive facts, an asymmetry that can be mitigated by pre-merge exposure allocation and detected through fact-level auditing.\n\nKeywords: weight averaging, fine-tuned language models, model merging, retention asymmetry, flat loss barriers, candidate-strip accuracy, parent-exclusive items, MergeWorld, fact-level provenance, OLMo-2-1B, Llama-3-8B, Silent Exclusive-Fact Loss, equal-weight averaging, branch-exclusive facts, storing-parent loss, thresholded per-fact ΔNLL, TIES, Allocation Law, per-fact exposure budget, weight dilution, drift interference, singly-stored facts, concave single-branch dose response, dual-branch storage, consensus filter, pre-merge exposure allocation, fact-level auditing, scale-invariant",
+   "tags": "post-training,optimization",
+   "area": "training",
+   "first_seen": "2026-12-21T23:27:45",
+   "importance": 0.7,
+   "why": "Exposes exclusive knowledge erasure in weight averaging and proposes exposure allocation to fix it."
+  },
+  {
    "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
    "url": "https://arxiv.org/abs/2612.30448",
    "source": "hf:papers",
@@ -860,6 +907,18 @@
    "first_seen": "2026-12-21T12:37:44",
    "importance": 0.6,
    "why": "Eliminates external visual codecs by modeling raw pixel-space continuous flows inside a single Transformer."
+  },
+  {
+   "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+   "url": "https://arxiv.org/abs/2612.30317",
+   "source": "hf:papers",
+   "published_date": "2026-12-18T00:00:00",
+   "summary": "An evaluation framework combining formal bounds, multi-seed designs, and diagnostics separates genuine pretraining gains from random seed noise and supports principled scaling decisions for language model recipes.\n\nKeywords: small-scale language model pretraining, billion-parameter recipe and architecture choices, random seed noise, cross-seed variance, multi-seed runs, few-seed proxy rankings, formal bounds, public multi-seed suites, controlled crossed grid, within-run checkpoint spread, cross-task correlation, error-bar bias, discrete accuracy, log-perplexity, linear detrending, two-way variance decomposition, single-source runs, all-source floors, cross-recipe heteroscedasticity, variance pooling, bundled seeds, crossed seeds, recipe-specific variances, dependence-aware Welch testing, pairwise transfer, certified winners, top-1 picks, target-free SNR_sep, Spearman correlation, 8.7B Datablations, DataDecide",
+   "tags": "training,llm",
+   "area": "training",
+   "first_seen": "2026-12-21T23:27:45",
+   "importance": 0.65,
+   "why": "Quantifies random seed noise in pretraining via multi-seed diagnostics to refine scaling recipes."
   },
   {
    "title": "Cloning Atari Worlds: Learning Games in the Weights",
@@ -10033,6 +10092,18 @@
    "first_seen": "2026-12-14T21:59:47",
    "importance": 0.6,
    "why": "Unifies 1D, 2D, and 3D modalities within a single any-to-any foundation model architecture."
+  },
+  {
+   "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
+   "url": "https://arxiv.org/abs/2612.08468",
+   "source": "hf:papers",
+   "published_date": "2026-12-05T00:00:00",
+   "summary": "A privacy-preserving framework trains an on-device VLM encoder with a Linkability Suppression Loss to produce video embeddings for a frozen cloud VLM decoder, reducing identification and recording linkage while maintaining action and object question accuracy.\n\nKeywords: vision-language models, collaborative inference, on-device VLM encoder, frozen cloud VLM decoder, privacy-protected video embeddings, Linkability Suppression Loss, action conditioning, stopping rule, same-recording matching, action supervision, decoder consistency, clip re-identification, cloud decoder adaptation",
+   "tags": "inference,multimodal",
+   "area": "inference-methods",
+   "first_seen": "2026-12-21T23:27:45",
+   "importance": 0.6,
+   "why": "Introduces a Linkability Suppression Loss for split on-device and cloud VLM inference."
   },
   {
    "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
@@ -65156,18 +65227,6 @@
    "first_seen": "2026-08-24T00:19:35",
    "importance": 0.75,
    "why": "Evaluates multi-agent inference performance and high KV-cache hit rates across modern hardware accelerators."
-  },
-  {
-   "title": "Hot Chips 2026: Applying High Bandwidth Flash (HBF)",
-   "url": "https://chipsandcheese.com/p/hot-chips-2026-applying-high-bandwidth",
-   "source": "rss:Chips and Cheese",
-   "published_date": "2026-08-23T22:51:05",
-   "summary": "Machine learning workloads have an insatiable appetite for DRAM capacity. Flash memory is cheaper per gigabyte of capacity than DRAM. Could it offer a way out?",
-   "tags": "hardware,systems",
-   "area": "silicon",
-   "first_seen": "2026-08-23T22:51:05",
-   "importance": 0.75,
-   "why": "Proposes integrating High Bandwidth Flash to address the massive capacity constraints of machine learning memory walls."
   }
  ]
 }
