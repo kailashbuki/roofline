@@ -1,7 +1,67 @@
 {
  "month": "2026-08",
- "count": 115,
+ "count": 120,
  "articles": [
+  {
+   "title": "LLM Quantization Part 2: You're Gonna Need a Bigger VRAM",
+   "url": "https://www.lttlabs.com/articles/2026/07/10/llm-quantization-part-2-youre-gonna-need-a-bigger-vram",
+   "source": "hackernews",
+   "published_date": "2026-08-24T09:25:30",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "quantization,compression",
+   "area": "inference-methods",
+   "first_seen": "2026-08-24T09:25:30",
+   "importance": 0.3,
+   "why": "Introductory material on model quantization memory footprints."
+  },
+  {
+   "title": "LLM Quantization Part 2.5: Do Floats Dream of Real Numbers?",
+   "url": "https://www.lttlabs.com/articles/2026/07/21/llm-quantization-part-2-5-do-floats-dream-of-real-numbers",
+   "source": "hackernews",
+   "published_date": "2026-08-24T09:25:01",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "quantization,compression",
+   "area": "inference-methods",
+   "first_seen": "2026-08-24T09:25:01",
+   "importance": 0.3,
+   "why": "Basic exploration of numerical representations used in model compression."
+  },
+  {
+   "title": "LLM Quantization Part 3: Honey, I Shrunk the Numbers",
+   "url": "https://www.lttlabs.com/articles/2026/08/13/llm-quantization-part-3-honey-i-shrunk-the-numbers",
+   "source": "hackernews",
+   "published_date": "2026-08-24T09:24:37",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "quantization,compression",
+   "area": "inference-methods",
+   "first_seen": "2026-08-24T09:24:37",
+   "importance": 0.3,
+   "why": "General overview of reducing model size via quantization techniques."
+  },
+  {
+   "title": "Your Open Source Model Could Have a Hidden Time-Release Backdoor",
+   "url": "https://morgin.ai/articles/your-open-source-model-could-have-a-hidden-time-release-backdoor.html",
+   "source": "hackernews",
+   "published_date": "2026-08-24T06:25:42",
+   "summary": "62 points, 79 comments on HackerNews",
+   "tags": "training,llm",
+   "area": "new-models",
+   "first_seen": "2026-08-24T06:25:42",
+   "importance": 0.4,
+   "why": "Analyzes security vulnerabilities via hidden backdoors introduced during model training."
+  },
+  {
+   "title": "AgentX - InferenceXv3: Does CUDA Moat Hold up in Agentic Inferencing?",
+   "url": "https://newsletter.semianalysis.com/p/agentx-inferencexv3-does-cuda-moat",
+   "source": "rss:SemiAnalysis",
+   "published_date": "2026-08-24T00:19:35",
+   "summary": "$3 Million USD dataset open sourced, 1 Mil+ Context Length, Multiturn, Sub Agents 95%+ KVCache HitRate, GB300 NVL72, MI355, B200",
+   "tags": "inference,serving,hardware,attention",
+   "area": "inference-engines",
+   "first_seen": "2026-08-24T00:19:35",
+   "importance": 0.75,
+   "why": "Evaluates multi-agent inference performance and high KV-cache hit rates across modern hardware accelerators."
+  },
   {
    "title": "Hot Chips 2026: Applying High Bandwidth Flash (HBF)",
    "url": "https://chipsandcheese.com/p/hot-chips-2026-applying-high-bandwidth",
