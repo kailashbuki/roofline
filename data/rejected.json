@@ -1,5 +1,5 @@
 {
- "count": 5245,
+ "count": 5256,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5245,6 +5245,17 @@
   "https://arxiv.org/abs/2612.20310",
   "https://arxiv.org/abs/2612.25624",
   "https://arxiv.org/abs/2612.30215",
-  "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+  "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "https://arxiv.org/abs/2612.35377",
+  "https://arxiv.org/abs/2612.29217",
+  "https://arxiv.org/abs/2612.35038",
+  "https://arxiv.org/abs/2612.35267",
+  "https://elijahpotter.dev/articles/a-new-inference-engine",
+  "https://www.unsupervised.com/resources/what-agent-work-costs",
+  "https://www.developersdigest.tech/blog/china-ai-export-controls-open-weight-models-developers-2026",
+  "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping",
+  "https://openai.com/index/chatgpt-financial-services-updates",
+  "https://openai.com/index/openai-safety-cases-update",
+  "https://openai.com/index/opening-an-openai-office-in-canada"
  ]
 }

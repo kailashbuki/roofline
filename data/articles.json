@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T12:27:48Z",
- "previous_generated_at": "2026-12-21T23:28:55Z",
+ "generated_at": "2026-12-22T21:50:15Z",
+ "previous_generated_at": "2026-12-22T12:27:48Z",
  "hot_days": 120,
- "count": 5519,
- "total_collected": 5977,
+ "count": 5521,
+ "total_collected": 5988,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -24,6 +24,30 @@
   "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "KernelProof: Verify Custom CUDA and Triton",
+   "url": "https://github.com/ahmadmustafaanis/KernelProof",
+   "source": "hackernews",
+   "published_date": "2026-12-22T21:13:04",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "systems,hardware",
+   "area": "inference-methods",
+   "first_seen": "2026-12-22T21:49:42",
+   "importance": 0.4,
+   "why": "Provides formal verification techniques for custom GPU kernels to catch low-level bugs."
+  },
+  {
+   "title": "INTELLECT-5-mini: Automating Pretraining Research",
+   "url": "https://www.primeintellect.ai/pretraining",
+   "source": "hackernews",
+   "published_date": "2026-12-22T20:29:00",
+   "summary": "6 points, 0 comments on HackerNews",
+   "tags": "training,systems,llm",
+   "area": "training",
+   "first_seen": "2026-12-22T21:49:42",
+   "importance": 0.6,
+   "why": "Automates experiment pipelines for scaling law and pretraining architecture discovery."
+  },
   {
    "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
    "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
@@ -778,6 +802,18 @@
    "why": "Integrates SkyPilot cluster orchestration directly with dedicated GPU infrastructure, reducing multi-node setup friction for training and serving workloads."
   },
   {
+   "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+   "url": "https://arxiv.org/abs/2612.34622",
+   "source": "hf:papers",
+   "published_date": "2026-12-21T00:00:00",
+   "summary": "Hy-World 3 is a multimodal world model that combines generation, reconstruction, and coding-agent composition to create, explore, and edit high-resolution 3D worlds.\n\nKeywords: multimodal world model, 3D world generation, visual synthesis, spatial representations, goal-directed manipulation, high-resolution novel views, 3D representations, coding agents, mesh assets, agent-assisted 3D editing, agent-driven composition, unified world models",
+   "tags": "multimodal,architecture",
+   "area": "new-models",
+   "first_seen": "2026-12-22T21:49:29",
+   "importance": 0.6,
+   "why": "Combines generation, reconstruction, and coding agents to synthesize and edit high-resolution 3D worlds."
+  },
+  {
    "title": "Ichnia: From General to Medical Deep Research",
    "url": "https://arxiv.org/abs/2612.34550",
    "source": "hf:papers",
@@ -788,6 +824,42 @@
    "first_seen": "2026-12-22T12:26:52",
    "importance": 0.4,
    "why": "Introduces 35B-A3B research agents with structured state maintenance trained via RL and SFT for evidence synthesis."
+  },
+  {
+   "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
+   "url": "https://arxiv.org/abs/2612.34300",
+   "source": "hf:papers",
+   "published_date": "2026-12-21T00:00:00",
+   "summary": "A unified architecture co-scales feature interaction and sequence modeling for recommender ranking, improving scalability and online serving efficiency with demonstrated gains in advertising and push notification scenarios.\n\nKeywords: recommender systems, ranking models, feature interaction, sequence modeling, UniMixer, normalized UniMixer (nUniMixer), global and local mixing matrices, nUniMixer-Seq, co-scaling, UI-nUniMixer-Seq, user-side computation, Dual-Axis Heterogeneous Mixer (DAHM), global element-wise feature mixing, online inference serving, queries per second (QPS)",
+   "tags": "architecture,serving,optimization",
+   "area": "architecture",
+   "first_seen": "2026-12-22T21:49:29",
+   "importance": 0.6,
+   "why": "Co-scales feature interaction and sequence mixing matrices to improve online recommendation serving efficiency."
+  },
+  {
+   "title": "DragAV: Motion-Controllable Joint Audio-Video Generation",
+   "url": "https://arxiv.org/abs/2612.34078",
+   "source": "hf:papers",
+   "published_date": "2026-12-21T00:00:00",
+   "summary": "DragAV is a motion-control framework for joint audio-video generation that aligns motion signals separately with video and audio tokens via motion memory tokens and kinematics tokens, supported by a new dataset and benchmark while outperforming existing methods.\n\nKeywords: motion-control framework, joint audio-video generation, motion conditions, video tokens, motion memory tokens, trajectory condition, trajectory-anchored correspondence loss, internal attention, kinematics tokens, audio frame rate, dense point trajectories, sounding objects, reference audio",
+   "tags": "multimodal,architecture",
+   "area": "new-models",
+   "first_seen": "2026-12-22T21:49:29",
+   "importance": 0.6,
+   "why": "Aligns audio and video tokens independently via motion memory and kinematics tokens for joint generation."
+  },
+  {
+   "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
+   "url": "https://arxiv.org/abs/2612.33907",
+   "source": "hf:papers",
+   "published_date": "2026-12-21T00:00:00",
+   "summary": "Computer-use agents (CUAs) are shifting from static screenshots to desktop video streams (e.g., OpenAI's Skydive). We uncover clicking the past: prepending screen history to the current frame pulls clicks toward where a moved target used to be. Discarding history hides targets with vanished cues, yet across 3B-397B open-weight models, clicking the past persists on settled screens and misdirects clicks in live web apps. On vanished cues, Qwen3-VL-8B names all 100 targets but hits only 2/100 current boxes. Attention masking traces this interference primarily to prefill, where earlier visual keys contaminate current-screen states before decoding. We propose Decoupled Grounding: the same frozen model reads history to identify the target, then grounds the click on the current frame alone. Across seven primary models on vanished cues, it lifts accuracy from 0-16% to 90-97% (zero losses in 700 pairs), and lifts 235B and 397B models from 13% and 47% to 100%. On 167 real moving recordings, hist",
+   "tags": "inference,systems",
+   "area": "inference-methods",
+   "first_seen": "2026-12-22T21:49:29",
+   "importance": 0.6,
+   "why": "Identifies how screen history video streams misdirect computer-use agents, impacting interaction accuracy in multi-frame processing."
   },
   {
    "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
@@ -811,6 +883,30 @@
    "area": "silicon",
    "first_seen": "2026-12-20T10:36:27",
    "importance": 0.0
+  },
+  {
+   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+   "url": "https://arxiv.org/abs/2612.33656",
+   "source": "hf:papers",
+   "published_date": "2026-12-20T00:00:00",
+   "summary": "A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines.\n\nKeywords: text-code embeddings, code retrieval benchmarks, LLM judge, LLM-supervised reranker, MegaCode, code search, positive (text, code) pairs, embedding models, contrastive learning, MRR@10, fine-tuned, open code-retrieval embeddings",
+   "tags": "training,llm",
+   "area": "training",
+   "first_seen": "2026-12-22T21:49:29",
+   "importance": 0.6,
+   "why": "Introduces an LLM-supervised reranker and curated dataset to train code retrieval models past previous embedding baselines."
+  },
+  {
+   "title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
+   "url": "https://arxiv.org/abs/2612.33102",
+   "source": "hf:papers",
+   "published_date": "2026-12-20T00:00:00",
+   "summary": "DNPMorph directly optimizes the noise latents of a diffusion morph path with zero-order optimization to produce smoother image morphs and better FID than existing diffusion-based methods.\n\nKeywords: text-to-image diffusion models, image morphing, pretrained diffusion model, noise latents, morph path, smoothness objectives, diffusion-generated frames, path-level optimization, zero-order optimization, diffusion sampling process, spherical linear interpolation, coarse-to-fine refinement, conditional descent analysis, diffusion-based image morphing, path-smoothness metrics, FID, test-time compute budget",
+   "tags": "inference,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-22T21:49:29",
+   "importance": 0.6,
+   "why": "Optimizes noise latents directly via zero-order path-level objectives to accelerate and smooth diffusion morph paths."
   },
   {
    "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
@@ -858,6 +954,18 @@
    "first_seen": "2026-12-19T15:41:59",
    "importance": 0.4,
    "why": "Surveys looped transformer mechanics and hardware execution on DGX Spark clusters."
+  },
+  {
+   "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework",
+   "url": "https://arxiv.org/abs/2612.32383",
+   "source": "hf:papers",
+   "published_date": "2026-12-19T00:00:00",
+   "summary": "LiveAct is a lightweight agentic full-duplex speech framework that separates floor control from asynchronous tool execution and achieves strong real-time, tool-use, and spoken dialogue results with limited training data.\n\nKeywords: end-to-end full-duplex speech models, turn-based cascades, full-duplex dialogue, agentic tasks, long-horizon reasoning, schema binding, variable-latency tool execution, monolithic acoustic models, spoken disfluency, collaborative architectures, supervised fine-tuning, reinforcement learning, LiveAct, agentic full-duplex framework, floor control, asynchronous tool execution, 1s-clock delegation interface, two-stage distractor-aware training strategy, non-blocking harness, causal speech recognition grounding, mid-turn barge-in abort, duplex agentic evaluation, full-duplex interaction, spoken dialogue, sub-second steady-state speaking latency",
+   "tags": "inference,optimization,multimodal",
+   "area": "inference-methods",
+   "first_seen": "2026-12-22T21:49:29",
+   "importance": 0.6,
+   "why": "Decouples floor control from asynchronous tool execution in a full-duplex speech framework to reduce latency."
   },
   {
    "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
@@ -1639,6 +1747,18 @@
    "why": "Frame-wise delta attention and sliding-window attention achieve bounded memory streaming 3D reconstruction."
   },
   {
+   "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+   "url": "https://arxiv.org/abs/2612.31328",
+   "source": "hf:papers",
+   "published_date": "2026-12-18T00:00:00",
+   "summary": "SOLO enables on-policy reinforcement learning from recorded offline trajectories by turning them into self-supervised tasks that teach LLM agents to reason about environment dynamics, improving generalization and reducing forgetting compared with behavior cloning.\n\nKeywords: online reinforcement learning, large language model agents, RL environments, on-policy RL, offline trajectories, self-supervised tasks, policy, behavior cloning, world modeling, environment dynamics, generalization, forgetting, sequential domains",
+   "tags": "training,llm",
+   "area": "training",
+   "first_seen": "2026-12-22T21:49:29",
+   "importance": 0.7,
+   "why": "Converts offline trajectories into self-supervised on-policy tasks to train agent dynamics without forgetting."
+  },
+  {
    "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
    "url": "https://arxiv.org/abs/2612.30758",
    "source": "hf:papers",
@@ -1685,6 +1805,18 @@
    "first_seen": "2026-12-21T23:27:45",
    "importance": 0.65,
    "why": "Quantifies random seed noise in pretraining via multi-seed diagnostics to refine scaling recipes."
+  },
+  {
+   "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
+   "url": "https://arxiv.org/abs/2612.30011",
+   "source": "hf:papers",
+   "published_date": "2026-12-18T00:00:00",
+   "summary": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation differ. Uniform allocation therefore devotes storage and computation to capacity that may do little for reconstruction. Useful extensions are hard to identify before fitting them, because motion and residual magnitude are indirect cues, and updates to different Gaussians can interact. We introduce Flash4DGS, which activates appearance capacity only after verifying that a concrete joint update improves rendering. Starting from base color, we probe candidate four-dimensional spherical-harmonic (4DSH) bands with zero coefficients, preserving the current rendering. Cross-observation gradient agreement yields bounded coefficient updates, accepted only if they jointly lower the rendering loss on two disjoint sets of sampled observations no",
+   "tags": "architecture,optimization",
+   "area": "architecture",
+   "first_seen": "2026-12-22T21:49:29",
+   "importance": 0.7,
+   "why": "Applies selective dynamic allocation to 4D Gaussians, reducing storage and compute overhead for real-time scene rendering."
   },
   {
    "title": "Cloning Atari Worlds: Learning Games in the Weights",
@@ -65850,113 +65982,6 @@
    "first_seen": "2026-08-25T01:01:54",
    "importance": 0.65,
    "why": "Covers high-level industry integration of ultra-fast inference accelerators into mainstream stacks."
-  },
-  {
-   "title": "Hot Chips 2026: Intel’s Wildcat Lake",
-   "url": "https://chipsandcheese.com/p/hot-chips-2026-intels-wildcat-lake",
-   "source": "rss:Chips and Cheese",
-   "published_date": "2026-08-24T19:50:30",
-   "summary": "All about making things affordable",
-   "tags": "hardware",
-   "area": "silicon",
-   "first_seen": "2026-08-24T19:50:30",
-   "importance": 0.45,
-   "why": "Details low-power client-side silicon architecture design targets."
-  },
-  {
-   "title": "LLMs could control their host machines by exploiting inference engines",
-   "url": "https://boydkane.com/essays/llms-could-control-their-host-machines-by-exploiting-inference-engines",
-   "source": "hackernews",
-   "published_date": "2026-08-24T19:03:06",
-   "summary": "194 points, 108 comments on HackerNews",
-   "tags": "inference,serving,systems",
-   "area": "inference-engines",
-   "first_seen": "2026-08-24T19:03:06",
-   "importance": 0.65,
-   "why": "Demonstrates security risks where language models exploit inference runtimes to escape sandbox environments."
-  },
-  {
-   "title": "What Nvidia's first Groq 3 LPU benchmarks tell us about its $20B gamble",
-   "url": "https://www.theregister.com/systems/2026/08/24/what-nvidias-first-groq-3-lpu-benchmarks-do-and-dont-tell-us-about-its-20b-gamble/5291880",
-   "source": "hackernews",
-   "published_date": "2026-08-24T17:32:15",
-   "summary": "10 points, 0 comments on HackerNews",
-   "tags": "hardware,inference",
-   "area": "silicon",
-   "first_seen": "2026-08-24T17:32:15",
-   "importance": 0.7,
-   "why": "Analyzes competitive inference chip benchmarks to evaluate architectural trade-offs against traditional GPUs."
-  },
-  {
-   "title": "Nvidia Groq 3 LPX Unlocks Ultrafast Interactivity at Long Context",
-   "url": "https://developer.nvidia.com/blog/how-nvidia-groq-3-lpx-unlocks-ultrafast-interactivity-at-long-context-on-nvidia-vera-rubin",
-   "source": "hackernews",
-   "published_date": "2026-08-24T17:22:37",
-   "summary": "14 points, 1 comments on HackerNews",
-   "tags": "inference,serving,attention",
-   "area": "inference-engines",
-   "first_seen": "2026-08-24T17:22:37",
-   "importance": 0.65,
-   "why": "Examines architectural optimizations for maintaining interactive latency at exceptionally long context lengths."
-  },
-  {
-   "title": "Nvidia Groq 3 LPX Now in Full Production with World-Class Speed for Agentic AI",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-groq-3-lpx-now-in-full-production-with-world-class-speed-for-agentic-ai",
-   "source": "hackernews",
-   "published_date": "2026-08-24T17:11:30",
-   "summary": "7 points, 0 comments on HackerNews",
-   "tags": "inference,serving,hardware",
-   "area": "inference-engines",
-   "first_seen": "2026-08-24T17:11:30",
-   "importance": 0.6,
-   "why": "Highlights production hardware readiness for high-throughput, low-latency agentic workloads."
-  },
-  {
-   "title": "Hot Chips 2026: CUDA Targets RISC-V",
-   "url": "https://chipsandcheese.com/p/hot-chips-2026-cuda-targets-risc",
-   "source": "rss:Chips and Cheese",
-   "published_date": "2026-08-24T16:49:25",
-   "summary": "CUDA is the most important software framework in the GPU compute world, and Nvidia is looking at supporting CUDA on RISC-V. Terms and conditions may apply.",
-   "tags": "hardware,systems",
-   "area": "silicon",
-   "first_seen": "2026-08-24T16:49:25",
-   "importance": 0.75,
-   "why": "Nvidia expanding CUDA compatibility to RISC-V signals a major strategic shift in heterogeneous accelerator ecosystems."
-  },
-  {
-   "title": "Scaling Laws, Honestly",
-   "url": "https://www.completeskeptic.com/p/scaling-laws-honestly",
-   "source": "hackernews",
-   "published_date": "2026-08-24T16:09:17",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "training,llm",
-   "area": "training",
-   "first_seen": "2026-08-24T16:09:17",
-   "importance": 0.4,
-   "why": "Provides empirical reflections on neural network scaling behavior."
-  },
-  {
-   "title": "Show HN: Free Inference Engineer and Model Training Roadmap",
-   "url": "https://inferquest.org/",
-   "source": "hackernews",
-   "published_date": "2026-08-24T15:02:01",
-   "summary": "16 points, 8 comments on HackerNews",
-   "tags": "",
-   "area": "other",
-   "first_seen": "2026-08-24T15:02:01",
-   "importance": 0.0
-  },
-  {
-   "title": "Hot Chips 2026: Samsung and HBM Base Die Opportunities",
-   "url": "https://chipsandcheese.com/p/hot-chips-2026-samsung-and-hbm-base",
-   "source": "hackernews",
-   "published_date": "2026-08-24T15:01:51",
-   "summary": "27 points, 4 comments on HackerNews",
-   "tags": "hardware,systems",
-   "area": "silicon",
-   "first_seen": "2026-08-24T15:01:51",
-   "importance": 0.7,
-   "why": "Explores memory subsystem innovations for stacking high-bandwidth memory to alleviate accelerator bottlenecks."
   }
  ]
 }
