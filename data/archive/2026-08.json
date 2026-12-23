@@ -1,7 +1,66 @@
 {
  "month": "2026-08",
- "count": 129,
+ "count": 134,
  "articles": [
+  {
+   "title": "Quantization-Aware Healing: a compressed, 4-bit model that outperforms its full-precision original",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing",
+   "source": "rss:Hugging Face Blog",
+   "published_date": "2026-08-25T11:39:24",
+   "summary": "",
+   "tags": "quantization,compression,post-training",
+   "area": "inference-methods",
+   "first_seen": "2026-08-25T11:39:24",
+   "importance": 0.85,
+   "why": "Demonstrates 4-bit compressed model outperforming full-precision baseline via novel healing techniques."
+  },
+  {
+   "title": "The Host Pays the Empire",
+   "url": "https://www.airealist.ai/p/the-host-pays-the-empire",
+   "source": "airealist",
+   "published_date": "2026-08-25T10:13:46",
+   "summary": "AI data centers are the foreign bases of the US&#8211;China tech rivalry, except that the host now pays the rent.",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2026-08-25T10:13:46",
+   "importance": 0.0
+  },
+  {
+   "title": "Hot Chips 2026: Intel’s Diamond Rapids",
+   "url": "https://chipsandcheese.com/p/hot-chips-2026-intels-diamond-rapids",
+   "source": "rss:Chips and Cheese",
+   "published_date": "2026-08-25T06:20:03",
+   "summary": "Hello you fine Internet folks,",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-08-25T06:20:03",
+   "importance": 0.5,
+   "why": "Outlines upcoming Intel server CPU architecture features and core layout changes."
+  },
+  {
+   "title": "SiFive’s First Server Platform",
+   "url": "https://chipsandcheese.com/p/sifives-first-server-platform",
+   "source": "rss:Chips and Cheese",
+   "published_date": "2026-08-25T01:48:39",
+   "summary": "Hello you fine Internet folks,",
+   "tags": "hardware,systems",
+   "area": "silicon",
+   "first_seen": "2026-08-25T01:48:39",
+   "importance": 0.6,
+   "why": "Marks the commercial entry of RISC-V server platforms aimed at datacenter workloads."
+  },
+  {
+   "title": "Nvidia says Groq racks will be online this year following $20B purchase",
+   "url": "https://www.cnbc.com/2026/08/24/nvidia-says-groq-racks-will-be-online-this-year-after-20-billion-deal.html",
+   "source": "hackernews",
+   "published_date": "2026-08-25T01:01:54",
+   "summary": "3 points, 0 comments on HackerNews",
+   "tags": "hardware,serving",
+   "area": "inference-engines",
+   "first_seen": "2026-08-25T01:01:54",
+   "importance": 0.65,
+   "why": "Covers high-level industry integration of ultra-fast inference accelerators into mainstream stacks."
+  },
   {
    "title": "Hot Chips 2026: Intel’s Wildcat Lake",
    "url": "https://chipsandcheese.com/p/hot-chips-2026-intels-wildcat-lake",
