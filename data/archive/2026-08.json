@@ -1,7 +1,91 @@
 {
  "month": "2026-08",
- "count": 134,
+ "count": 141,
  "articles": [
+  {
+   "title": "vLLM-iOS: 88% Faster Multi-Agent Inference on iOS",
+   "url": "https://jonready.com/blog/posts/continuous-batching-on-an-iphone.html",
+   "source": "hackernews",
+   "published_date": "2026-08-25T20:47:00",
+   "summary": "5 points, 3 comments on HackerNews",
+   "tags": "inference,serving,optimization",
+   "area": "inference-engines",
+   "first_seen": "2026-08-25T20:47:00",
+   "importance": 0.7,
+   "why": "Optimizes multi-agent inference execution speeds specifically on mobile iOS environments."
+  },
+  {
+   "title": "Granite 4.2 LLMs: How They're Built",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-4-2",
+   "source": "rss:Hugging Face Blog",
+   "published_date": "2026-08-25T15:14:14",
+   "summary": "",
+   "tags": "architecture,llm",
+   "area": "new-models",
+   "first_seen": "2026-08-25T15:14:14",
+   "importance": 0.5,
+   "why": "Outlines architectural design choices and training recipes for open enterprise LLMs."
+  },
+  {
+   "title": "Yeschef: Claude Code dispatches work to Ollama on my LAN (627 tok/s on 3 NUCs)",
+   "url": "https://github.com/labscommunity/yeschef",
+   "source": "hackernews",
+   "published_date": "2026-08-25T14:37:32",
+   "summary": "3 points, 2 comments on HackerNews",
+   "tags": "inference,serving,systems",
+   "area": "inference-engines",
+   "first_seen": "2026-08-25T14:37:32",
+   "importance": 0.6,
+   "why": "Demonstrates distributed LAN inference routing across low-end nodes to drastically scale throughput."
+  },
+  {
+   "title": "Release v0.2.0 · ggml-org/llama.cpp",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v0.2.0",
+   "source": "hackernews",
+   "published_date": "2026-08-25T14:09:02",
+   "summary": "4 points, 0 comments on HackerNews",
+   "tags": "inference,quantization",
+   "area": "inference-engines",
+   "first_seen": "2026-08-25T14:09:02",
+   "importance": 0.5,
+   "why": "Updates local CPU/GPU inference runtimes with improved kernel efficiency and memory management."
+  },
+  {
+   "title": "OpenAI Jalapeño: Better Than Nvidia Blackwell",
+   "url": "https://newsletter.semianalysis.com/p/openai-jalapeno-better-than-nvidia",
+   "source": "rss:SemiAnalysis",
+   "published_date": "2026-08-25T14:00:38",
+   "summary": "OpenAI&#8217;s self-designed ASIC compared with Rubin, Jalape&#241;o&#8217;s TCO, throughput per MW, and spicy deets",
+   "tags": "hardware,systems",
+   "area": "silicon",
+   "first_seen": "2026-08-25T14:00:38",
+   "importance": 0.8,
+   "why": "Analyzes custom proprietary ASIC hardware specs and TCO comparisons against current GPU leaders."
+  },
+  {
+   "title": "Show HN: Open-source AMDGCN kernels for optimizing LLM inference",
+   "url": "https://github.com/NetraRuntime/netra-kernel",
+   "source": "hackernews",
+   "published_date": "2026-08-25T13:54:01",
+   "summary": "5 points, 0 comments on HackerNews",
+   "tags": "inference,hardware,optimization",
+   "area": "new-models",
+   "first_seen": "2026-08-25T13:54:01",
+   "importance": 0.4,
+   "why": "Custom AMDGCN kernels improve hardware performance for LLM inference."
+  },
+  {
+   "title": "Hot Chips 2026: Micron warns HBM wafer penalty is widening with every generation",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-says-the-silicon-gap-between-hbm-and-ddr5-is-widening-with-every-generation",
+   "source": "hackernews",
+   "published_date": "2026-08-25T12:43:41",
+   "summary": "3 points, 0 comments on HackerNews",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-08-25T12:43:41",
+   "importance": 0.6,
+   "why": "Highlights escalating physical manufacturing and yield challenges for high-bandwidth memory production."
+  },
   {
    "title": "Quantization-Aware Healing: a compressed, 4-bit model that outperforms its full-precision original",
    "url": "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing",

@@ -1,5 +1,5 @@
 {
- "count": 5305,
+ "count": 5315,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5305,6 +5305,16 @@
   "https://arxiv.org/abs/2612.33998",
   "https://news.ycombinator.com/item?id=51016029",
   "https://boundless.network/",
-  "https://latent.space/p/ainews-openhands-micro1"
+  "https://latent.space/p/ainews-openhands-micro1",
+  "https://arxiv.org/abs/2612.36623",
+  "https://arxiv.org/abs/2612.37736",
+  "https://arxiv.org/abs/2612.36354",
+  "https://arxiv.org/abs/2612.33016",
+  "https://www.baseten.co/blog/inference-engineering-for-decision-models",
+  "https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models",
+  "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+  "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
+  "https://openai.com/index/animating-worlds",
+  "https://latent.space/p/openai-agentic-modes"
  ]
 }

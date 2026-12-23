@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23T12:03:55Z",
- "previous_generated_at": "2026-12-22T21:50:15Z",
+ "generated_at": "2026-12-23T21:51:07Z",
+ "previous_generated_at": "2026-12-23T12:03:55Z",
  "hot_days": 120,
- "count": 5598,
- "total_collected": 6070,
+ "count": 5594,
+ "total_collected": 6073,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -24,6 +24,17 @@
   "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "Congress Is Sleepwalking Into War With China",
+   "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+   "source": "rss:SemiAnalysis",
+   "published_date": "2026-12-23T14:03:11",
+   "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
+   "tags": "",
+   "area": "silicon",
+   "first_seen": "2026-12-23T21:50:42",
+   "importance": 0.0
+  },
   {
    "title": "KernelProof: Verify Custom CUDA and Triton",
    "url": "https://github.com/ahmadmustafaanis/KernelProof",
@@ -851,6 +862,18 @@
    "first_seen": "2026-12-23T12:00:41",
    "importance": 0.4,
    "why": "Utilizes training-free cross-view attention routing to maintain consistency in video diffusion without explicit geometry estimation."
+  },
+  {
+   "title": "VoxWM: A Self-Evolving Voxel World Model",
+   "url": "https://arxiv.org/abs/2612.37697",
+   "source": "hf:papers",
+   "published_date": "2026-12-22T00:00:00",
+   "summary": "VoxWM uses an explicit global voxel map as a shared state and independent neural operators for generation, evolution, and rendering to achieve persistent, editable, self-evolving interactive world models with reduced drift.\n\nKeywords: interactive world models, video pipelines, coupled 3D-state pipelines, bounded rollouts, VoxWM, Self-Evolving Voxel World Model, Global Voxel Map, cross-module state interface, cross-frame state interface, deterministic external storage, independent neural operators, discrete voxel reads and writes, neighbor-conditioned spatial expansion, VoxGen, autonomous off-screen physical evolution, static-preservation gating, VoxEvolve, stateless single-frame rendering, Vox2Pix, closed-loop end-to-end benchmarks, long-horizon revisit LPIPS, live structural edits, off-screen dynamic evolution IoU, evolution stability, coherent 3D completion, drift-free rendering, explicit external 3D state, modular neural operators",
+   "tags": "multimodal,architecture",
+   "area": "new-models",
+   "first_seen": "2026-12-23T21:50:01",
+   "importance": 0.6,
+   "why": "Replaces implicit video generation with an explicit voxel map state, reducing roll-out drift."
   },
   {
    "title": "Looping Can Improve LLM Self-Assessment",
@@ -1867,6 +1890,18 @@
    "first_seen": "2026-12-22T12:26:52",
    "importance": 0.5,
    "why": "Replaces latent autoencoders in video diffusion models with Pixel Perceiver to compress patches into explicit tokens."
+  },
+  {
+   "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
+   "url": "https://arxiv.org/abs/2612.23584",
+   "source": "hf:papers",
+   "published_date": "2026-12-20T00:00:00",
+   "summary": "A gated MLP is functionally equivalent to a mixture-of-experts layer with rank-1 experts and matching gating, and an MoE with gated-MLP experts can be computed by a single wide gated MLP plus a router, so the distinction is a design choice about expert expressiveness and gating sparsity.\n\nKeywords: gated MLPs, mixture-of-experts, MoE layers, rank-1 experts, router, gating function, activation function, top-k routing, wide gated MLP, sparse gating function",
+   "tags": "architecture,llm",
+   "area": "architecture",
+   "first_seen": "2026-12-23T21:50:01",
+   "importance": 0.65,
+   "why": "Mathematically bridges gated MLPs and MoE, enabling unified architectural design choices."
   },
   {
    "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
@@ -66823,90 +66858,6 @@
    "first_seen": "2026-08-26T00:00:00",
    "importance": 0.4,
    "why": "Provides practical guidance and code patterns for training multi-vector embedding models."
-  },
-  {
-   "title": "vLLM-iOS: 88% Faster Multi-Agent Inference on iOS",
-   "url": "https://jonready.com/blog/posts/continuous-batching-on-an-iphone.html",
-   "source": "hackernews",
-   "published_date": "2026-08-25T20:47:00",
-   "summary": "5 points, 3 comments on HackerNews",
-   "tags": "inference,serving,optimization",
-   "area": "inference-engines",
-   "first_seen": "2026-08-25T20:47:00",
-   "importance": 0.7,
-   "why": "Optimizes multi-agent inference execution speeds specifically on mobile iOS environments."
-  },
-  {
-   "title": "Granite 4.2 LLMs: How They're Built",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-4-2",
-   "source": "rss:Hugging Face Blog",
-   "published_date": "2026-08-25T15:14:14",
-   "summary": "",
-   "tags": "architecture,llm",
-   "area": "new-models",
-   "first_seen": "2026-08-25T15:14:14",
-   "importance": 0.5,
-   "why": "Outlines architectural design choices and training recipes for open enterprise LLMs."
-  },
-  {
-   "title": "Yeschef: Claude Code dispatches work to Ollama on my LAN (627 tok/s on 3 NUCs)",
-   "url": "https://github.com/labscommunity/yeschef",
-   "source": "hackernews",
-   "published_date": "2026-08-25T14:37:32",
-   "summary": "3 points, 2 comments on HackerNews",
-   "tags": "inference,serving,systems",
-   "area": "inference-engines",
-   "first_seen": "2026-08-25T14:37:32",
-   "importance": 0.6,
-   "why": "Demonstrates distributed LAN inference routing across low-end nodes to drastically scale throughput."
-  },
-  {
-   "title": "Release v0.2.0 · ggml-org/llama.cpp",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v0.2.0",
-   "source": "hackernews",
-   "published_date": "2026-08-25T14:09:02",
-   "summary": "4 points, 0 comments on HackerNews",
-   "tags": "inference,quantization",
-   "area": "inference-engines",
-   "first_seen": "2026-08-25T14:09:02",
-   "importance": 0.5,
-   "why": "Updates local CPU/GPU inference runtimes with improved kernel efficiency and memory management."
-  },
-  {
-   "title": "OpenAI Jalapeño: Better Than Nvidia Blackwell",
-   "url": "https://newsletter.semianalysis.com/p/openai-jalapeno-better-than-nvidia",
-   "source": "rss:SemiAnalysis",
-   "published_date": "2026-08-25T14:00:38",
-   "summary": "OpenAI&#8217;s self-designed ASIC compared with Rubin, Jalape&#241;o&#8217;s TCO, throughput per MW, and spicy deets",
-   "tags": "hardware,systems",
-   "area": "silicon",
-   "first_seen": "2026-08-25T14:00:38",
-   "importance": 0.8,
-   "why": "Analyzes custom proprietary ASIC hardware specs and TCO comparisons against current GPU leaders."
-  },
-  {
-   "title": "Show HN: Open-source AMDGCN kernels for optimizing LLM inference",
-   "url": "https://github.com/NetraRuntime/netra-kernel",
-   "source": "hackernews",
-   "published_date": "2026-08-25T13:54:01",
-   "summary": "5 points, 0 comments on HackerNews",
-   "tags": "inference,hardware,optimization",
-   "area": "new-models",
-   "first_seen": "2026-08-25T13:54:01",
-   "importance": 0.4,
-   "why": "Custom AMDGCN kernels improve hardware performance for LLM inference."
-  },
-  {
-   "title": "Hot Chips 2026: Micron warns HBM wafer penalty is widening with every generation",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-says-the-silicon-gap-between-hbm-and-ddr5-is-widening-with-every-generation",
-   "source": "hackernews",
-   "published_date": "2026-08-25T12:43:41",
-   "summary": "3 points, 0 comments on HackerNews",
-   "tags": "hardware",
-   "area": "silicon",
-   "first_seen": "2026-08-25T12:43:41",
-   "importance": 0.6,
-   "why": "Highlights escalating physical manufacturing and yield challenges for high-bandwidth memory production."
   }
  ]
 }
