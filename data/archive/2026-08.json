@@ -1,7 +1,43 @@
 {
  "month": "2026-08",
- "count": 141,
+ "count": 144,
  "articles": [
+  {
+   "title": "Z.ai confirms Ox Alpha is a new GLM-series model and will release its weights",
+   "url": "https://www.bloomberg.com/news/articles/2026-08-26/china-s-z-ai-made-ox-alpha-stealth-model-that-rivals-deepseek",
+   "source": "hackernews",
+   "published_date": "2026-08-26T10:04:55",
+   "summary": "435 points, 146 comments on HackerNews",
+   "tags": "llm",
+   "area": "new-models",
+   "first_seen": "2026-08-26T10:04:55",
+   "importance": 0.5,
+   "why": "New GLM-series model weights release expands open-weight LLM landscape."
+  },
+  {
+   "title": "Hot Chips 2026: Fujitsu’s Monaka CPU",
+   "url": "https://chipsandcheese.com/p/hot-chips-2026-fujitsus-monaka-cpu",
+   "source": "rss:Chips and Cheese",
+   "published_date": "2026-08-26T01:20:30",
+   "summary": "Building on a long history of HPC-focused cores, and looking beyond HPC",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-08-26T01:20:30",
+   "importance": 0.5,
+   "why": "Presents Fujitsu's server CPU design adapting HPC cores for broader workloads."
+  },
+  {
+   "title": "Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers",
+   "url": "https://huggingface.co/blog/train-multi-vector-encoder",
+   "source": "rss:Hugging Face Blog",
+   "published_date": "2026-08-26T00:00:00",
+   "summary": "",
+   "tags": "training,optimization",
+   "area": "training",
+   "first_seen": "2026-08-26T00:00:00",
+   "importance": 0.4,
+   "why": "Provides practical guidance and code patterns for training multi-vector embedding models."
+  },
   {
    "title": "vLLM-iOS: 88% Faster Multi-Agent Inference on iOS",
    "url": "https://jonready.com/blog/posts/continuous-batching-on-an-iphone.html",
