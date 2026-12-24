@@ -1,7 +1,43 @@
 {
  "month": "2026-08",
- "count": 144,
+ "count": 147,
  "articles": [
+  {
+   "title": "I grew up with blackouts, now I put GPU clusters where power exists",
+   "url": "https://antifragil.ai/",
+   "source": "hackernews",
+   "published_date": "2026-08-26T18:57:02",
+   "summary": "4 points, 1 comments on HackerNews",
+   "tags": "hardware,systems",
+   "area": "economics",
+   "first_seen": "2026-08-26T18:57:02",
+   "importance": 0.4,
+   "why": "Discusses physical constraints of cluster placement relative to grid capacity."
+  },
+  {
+   "title": "Ultrafast Frontier Inference – Cerebras Hot Chips 2026",
+   "url": "https://www.cerebras.ai/blog/ultrafast-frontier-inference-cerebras-deep-dive-at-hot-chips-2026",
+   "source": "hackernews",
+   "published_date": "2026-08-26T18:23:03",
+   "summary": "10 points, 0 comments on HackerNews",
+   "tags": "inference,hardware,serving",
+   "area": "inference-engines",
+   "first_seen": "2026-08-26T18:23:03",
+   "importance": 0.7,
+   "why": "Showcases ultra-high inference throughput techniques using wafer-scale engine architectures."
+  },
+  {
+   "title": "An API proxy that trims redundant LLM tokens using AST pruning",
+   "url": "https://driftwatchproxy.com/",
+   "source": "hackernews",
+   "published_date": "2026-08-26T14:51:04",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "inference,optimization,compression",
+   "area": "inference-methods",
+   "first_seen": "2026-08-26T14:51:04",
+   "importance": 0.5,
+   "why": "Uses AST parsing via an API proxy to reduce redundant tokens before LLM ingestion."
+  },
   {
    "title": "Z.ai confirms Ox Alpha is a new GLM-series model and will release its weights",
    "url": "https://www.bloomberg.com/news/articles/2026-08-26/china-s-z-ai-made-ox-alpha-stealth-model-that-rivals-deepseek",

@@ -1,5 +1,5 @@
 {
- "count": 5364,
+ "count": 5368,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5364,6 +5364,10 @@
   "https://arxiv.org/abs/2612.35528",
   "https://hitl.systems/articles/transformer-architecture-explained",
   "https://openai.com/index/surprising-agent-behavior-in-eim1",
-  "https://latent.space/p/ainews-agent-oversight"
+  "https://latent.space/p/ainews-agent-oversight",
+  "https://arxiv.org/abs/2612.39248",
+  "https://arxiv.org/abs/2612.39205",
+  "https://arxiv.org/abs/2612.39071",
+  "https://latent.space/p/greptile"
  ]
 }

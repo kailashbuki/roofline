@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T12:10:20Z",
- "previous_generated_at": "2026-12-23T21:51:07Z",
+ "generated_at": "2026-12-24T21:51:30Z",
+ "previous_generated_at": "2026-12-24T12:10:20Z",
  "hot_days": 120,
- "count": 5663,
- "total_collected": 6145,
+ "count": 5665,
+ "total_collected": 6150,
  "sources": [
   "airealist",
   "anthropic:research",
@@ -24,6 +24,18 @@
   "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "Show HN: Compressing LLM KV caches 72x, faster and almost lossless",
+   "url": "https://github.com/hashgrid-labs/kvbits",
+   "source": "hackernews",
+   "published_date": "2026-12-24T14:41:22",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "inference,compression,attention",
+   "area": "inference-methods",
+   "first_seen": "2026-12-24T21:51:02",
+   "importance": 0.5,
+   "why": "Achieves extreme KV cache compression via a novel pruning strategy, reducing memory footprint for long contexts."
+  },
   {
    "title": "Show HN: CPU core vs. Nvidia Blackwell on 1M AI memories (0.42 ms)",
    "url": "https://github.com/cachly-dev/memory-wall-benchmark",
@@ -561,6 +573,18 @@
    "importance": 0.0
   },
   {
+   "title": "ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model",
+   "url": "https://arxiv.org/abs/2612.39131",
+   "source": "arxiv",
+   "published_date": "2026-12-23T13:53:24",
+   "summary": "ufakzeka-2 is an open Turkish-first language model of 1.51 billion parameters built from Qwen3.5-2B-Base. We rebuilt its vocabulary with 20,000 Turkish merges (1.652 tokens per Turkish word against 2.315), continued pretraining on 35B tokens, about 70 percent of them Turkish, and post-trained it for Turkish chat, tool calling, answering from a given text, spoken replies and maths, keeping seven stages as weight blends chosen by paired tests and ending with a self-contrast preference pass against copying in follow-up turns. Against the unpruned Qwen3.5-2B instruct model in the same harness it is higher on TurkishMMLU (50.6 against 41.9), Turkish grade-school maths (61.2 against 42.1) and grounded answering in its trained format (XQuAD-tr F1 63.9 against 38.7), calls a tool on 1 of 150 requests that no offered tool fits (reference 44.0 percent), and is lower on English, code (HumanEval+ 29.3 against 50.6) and English IFEval, missing all four of its targets there; two 4B models are ahead ",
+   "tags": "llm,multimodal",
+   "area": "new-models",
+   "first_seen": "2026-12-24T21:50:39",
+   "importance": 0.4,
+   "why": "Custom tokenization yielding 1.65 tokens per word improves Turkish inference efficiency for small models."
+  },
+  {
    "title": "Visual Coding: From Human Intent to Executable Visual Artifacts",
    "url": "https://arxiv.org/abs/2612.39129",
    "source": "arxiv",
@@ -584,6 +608,18 @@
    "why": "Redesigns High Bandwidth Flash access patterns by removing fixed page-read latency assumptions to boost LLM serving bandwidth."
   },
   {
+   "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+   "url": "https://arxiv.org/abs/2612.39124",
+   "source": "arxiv",
+   "published_date": "2026-12-23T13:52:14",
+   "summary": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain its values but lose their units. Keeping a search result in an agent's context does not require training the model to predict that result. We survey how such decisions shape text and visual data for pretraining and mid-training, including continued pretraining and annealing. For text, we examine web pages, specialist documents, books, code, and synthetic corpora, followed by multilingual alignment, long-context examples, and interaction trajectories. For vision, we trace how interleaved documents and videos are collected and how captions, spatial annotations, and multi-image tasks are derived from them. Within each category, we distinguish reuse of source material from reuse of methods, reconstruct the common processing steps, and compare the targets and verification procedures of individual datasets. These distinctions clarify what corpus statistics alone cannot establ",
+   "tags": "training,llm",
+   "area": "training",
+   "first_seen": "2026-12-24T21:50:39",
+   "importance": 0.4,
+   "why": "Surveying data extraction fidelity informs pretraining data composition strategies for improved downstream reasoning."
+  },
+  {
    "title": "Learning-Guided ALNS for Guillotine Container Loading with Practical Constraints",
    "url": "https://arxiv.org/abs/2612.39109",
    "source": "arxiv",
@@ -593,6 +629,18 @@
    "area": "other",
    "first_seen": "2026-12-24T12:08:56",
    "importance": 0.0
+  },
+  {
+   "title": "Learning at the Frontier: Targeted Reinforcement Learning for Deep Research Agents",
+   "url": "https://arxiv.org/abs/2612.39101",
+   "source": "arxiv",
+   "published_date": "2026-12-23T13:36:52",
+   "summary": "A deep research agent receives an open-ended task, that is, the pairing of a query and a rubric, retrieves multi-source evidence, and writes a long answer that can be checked. Training commonly uses the rubric-item pass rate as the trajectory reward. After the dataset is fixed, once a task is mastered, the scores of trajectories on that task pack together, and the relative update in the group becomes weak. Existing methods mostly rewrite only the rubric items while keeping the original query, to recover discrimination, and they therefore easily turn facts that the query does not state into new scoring conditions. After a task is mastered, this paper rewrites the whole task with unused items from the trajectories: the new facts are taken from evidence that has already been retrieved, that the query and the rubric have not yet used, and that is logically connected to the old requirements, and the query and the rubric items are then rewritten together. On Qwen3-8B, the pipeline improves a",
+   "tags": "training,llm",
+   "area": "training",
+   "first_seen": "2026-12-24T21:50:39",
+   "importance": 0.5,
+   "why": "Targeted reward formulation prevents trajectory score clustering, enabling continued gradient updates for research agents."
   },
   {
    "title": "Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding",
@@ -617,6 +665,18 @@
    "first_seen": "2026-12-24T12:08:56",
    "importance": 0.6,
    "why": "Demonstrates refusal removal via weight-transfer distillation from uncensored models without retraining on raw text."
+  },
+  {
+   "title": "Production Debiasing of Open Multilingual MoE Models: Same-Base Distillation, Orthogonal Merging, and Safety Recovery",
+   "url": "https://arxiv.org/abs/2612.39059",
+   "source": "arxiv",
+   "published_date": "2026-12-23T13:12:48",
+   "summary": "Aligning compact Mixture-of-Experts models for multilingual neutrality requires suppressing biased assertions and evasive refusals without eroding safety or degrading tool calling, translation, and knowledge. We present LarsAI (Qwen4-35B-A3B-LarsAI, Apache 2.0), an open en/ko/zh adaptation of Qwen4-35B-A3B (3B active) trained on one 128 GB workstation. Rather than distilling from frontier APIs, we generate neutral examples from a same-base model with reduced refusal conditioned on fact notes, filter drafts with three-vendor judges, and mix them with unmodified base responses. We diagnose scalar-metric masking: once stance bias declines, factual errors (FE) account for 79-86% of remaining failures in gate-passing adapters, stalling scalar selection and discarding useful adapters. Error decomposition, per-axis archiving, KnOTS SVD merging, LoRA scale tuning, and local safety DPO overcome this stall under five hard capability gates. Across Stock-Q6, Prompt-ML, and Ours-ML, LarsAI cuts sta",
+   "tags": "training,post-training",
+   "area": "training",
+   "first_seen": "2026-12-24T21:50:39",
+   "importance": 0.5,
+   "why": "Same-base distillation and orthogonal merging adapt a 35B MoE on a single workstation without frontier API dependency."
   },
   {
    "title": "SERESA: Selective Recurrence Restriction for State Space Duality Acceleration",
@@ -67645,42 +67705,6 @@
    "first_seen": "2026-08-27T05:12:31",
    "importance": 0.5,
    "why": "Details Intel's new architecture specifics for hardware accelerators."
-  },
-  {
-   "title": "I grew up with blackouts, now I put GPU clusters where power exists",
-   "url": "https://antifragil.ai/",
-   "source": "hackernews",
-   "published_date": "2026-08-26T18:57:02",
-   "summary": "4 points, 1 comments on HackerNews",
-   "tags": "hardware,systems",
-   "area": "economics",
-   "first_seen": "2026-08-26T18:57:02",
-   "importance": 0.4,
-   "why": "Discusses physical constraints of cluster placement relative to grid capacity."
-  },
-  {
-   "title": "Ultrafast Frontier Inference – Cerebras Hot Chips 2026",
-   "url": "https://www.cerebras.ai/blog/ultrafast-frontier-inference-cerebras-deep-dive-at-hot-chips-2026",
-   "source": "hackernews",
-   "published_date": "2026-08-26T18:23:03",
-   "summary": "10 points, 0 comments on HackerNews",
-   "tags": "inference,hardware,serving",
-   "area": "inference-engines",
-   "first_seen": "2026-08-26T18:23:03",
-   "importance": 0.7,
-   "why": "Showcases ultra-high inference throughput techniques using wafer-scale engine architectures."
-  },
-  {
-   "title": "An API proxy that trims redundant LLM tokens using AST pruning",
-   "url": "https://driftwatchproxy.com/",
-   "source": "hackernews",
-   "published_date": "2026-08-26T14:51:04",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "inference,optimization,compression",
-   "area": "inference-methods",
-   "first_seen": "2026-08-26T14:51:04",
-   "importance": 0.5,
-   "why": "Uses AST parsing via an API proxy to reduce redundant tokens before LLM ingestion."
   }
  ]
 }
