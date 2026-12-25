@@ -1,7 +1,31 @@
 {
  "month": "2026-08",
- "count": 147,
+ "count": 149,
  "articles": [
+  {
+   "title": "Nvidia NVLink Fusion Brings Nvhbm to Next-Generation AI Infrastructure",
+   "url": "https://developer.nvidia.com/blog/nvidia-nvlink-fusion-brings-nvhbm-to-next-generation-ai-infrastructure",
+   "source": "hackernews",
+   "published_date": "2026-08-27T09:14:44",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "hardware,systems",
+   "area": "silicon",
+   "first_seen": "2026-08-27T09:14:44",
+   "importance": 0.65,
+   "why": "Introduces custom interconnect and packaging technology for next-gen AI infrastructure clusters."
+  },
+  {
+   "title": "Hot Chips 2026: Intel’s Crescent Island",
+   "url": "https://chipsandcheese.com/p/hot-chips-2026-intels-crescent-island",
+   "source": "rss:Chips and Cheese",
+   "published_date": "2026-08-27T05:12:31",
+   "summary": "Hello you fine Internet folks,",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-08-27T05:12:31",
+   "importance": 0.5,
+   "why": "Details Intel's new architecture specifics for hardware accelerators."
+  },
   {
    "title": "I grew up with blackouts, now I put GPU clusters where power exists",
    "url": "https://antifragil.ai/",
