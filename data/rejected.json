@@ -1,5 +1,5 @@
 {
- "count": 5434,
+ "count": 5441,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5434,6 +5434,13 @@
   "https://arxiv.org/abs/2612.39846",
   "https://arxiv.org/abs/2612.31967",
   "https://arxiv.org/abs/2612.39800",
-  "https://arxiv.org/abs/2612.32469"
+  "https://arxiv.org/abs/2612.32469",
+  "https://arxiv.org/abs/2612.41229",
+  "https://arxiv.org/abs/2612.31909",
+  "https://arxiv.org/abs/2612.37946",
+  "https://github.com/CosmicLaca/local_llama",
+  "https://github.com/italianconcerto/roguelm",
+  "https://quesma.com/blog/backdooring-open-weight-models",
+  "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
  ]
 }

@@ -1,7 +1,31 @@
 {
  "month": "2026-08",
- "count": 149,
+ "count": 151,
  "articles": [
+  {
+   "title": "Dyna-2: A 1M-Hour Scaling Law for World-Action Models",
+   "url": "https://www.dyna.co/dyna-2",
+   "source": "hackernews",
+   "published_date": "2026-08-27T16:16:20",
+   "summary": "12 points, 0 comments on HackerNews",
+   "tags": "training,multimodal",
+   "area": "training",
+   "first_seen": "2026-08-27T16:16:20",
+   "importance": 0.75,
+   "why": "Establishes scaling laws for world-action models over one million hours of compute."
+  },
+  {
+   "title": "Patterns and problems in emerging multiagent systems",
+   "url": "https://www.anthropic.com/research/multiagent-systems",
+   "source": "anthropic:research",
+   "published_date": "2026-08-27T15:38:32",
+   "summary": "",
+   "tags": "systems,llm",
+   "area": "architecture",
+   "first_seen": "2026-08-27T15:38:32",
+   "importance": 0.3,
+   "why": "Examines recurring architectural patterns and failure modes in emerging multi-agent execution systems."
+  },
   {
    "title": "Nvidia NVLink Fusion Brings Nvhbm to Next-Generation AI Infrastructure",
    "url": "https://developer.nvidia.com/blog/nvidia-nvlink-fusion-brings-nvhbm-to-next-generation-ai-infrastructure",

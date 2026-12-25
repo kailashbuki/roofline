@@ -1,12 +1,11 @@
 {
- "generated_at": "2026-12-25T11:58:08Z",
- "previous_generated_at": "2026-12-24T21:51:30Z",
+ "generated_at": "2026-12-25T21:50:34Z",
+ "previous_generated_at": "2026-12-25T11:58:08Z",
  "hot_days": 120,
- "count": 5721,
- "total_collected": 6208,
+ "count": 5723,
+ "total_collected": 6212,
  "sources": [
   "airealist",
-  "anthropic:research",
   "arxiv",
   "hackernews",
   "hf:papers",
@@ -24,6 +23,30 @@
   "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "Hybrid CLS-v2: O(1) Constant-Memory KV-Cache",
+   "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+   "source": "hackernews",
+   "published_date": "2026-12-25T15:05:23",
+   "summary": "2 points, 2 comments on HackerNews",
+   "tags": "inference,attention,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-25T21:50:08",
+   "importance": 0.8,
+   "why": "Bounds memory usage to constant scale, eliminating growth per generation step."
+  },
+  {
+   "title": "O(1) KV Cache",
+   "url": "https://twitter.com/BJeremijenko/status/2136260428263207375",
+   "source": "hackernews",
+   "published_date": "2026-12-25T13:42:22",
+   "summary": "3 points, 0 comments on HackerNews",
+   "tags": "inference,attention,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-12-25T21:50:08",
+   "importance": 0.8,
+   "why": "Replaces linear memory scaling with fixed footprints during sequence generation."
+  },
   {
    "title": "Optically Connected Multi-Stack HBM Modules for LLM Training and Inference (2025) [pdf]",
    "url": "https://www.csl.cornell.edu/~cbatten/pdfs/ou-optical-mem-llm-cal2025.pdf",
@@ -683,6 +706,18 @@
    "first_seen": "2026-12-25T11:57:25",
    "importance": 0.8,
    "why": "Eliminates the VAE bottleneck via direct feature-to-pixel decoding, enabling faster and lower-memory generative reference rendering."
+  },
+  {
+   "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+   "url": "https://arxiv.org/abs/2612.40954",
+   "source": "hf:papers",
+   "published_date": "2026-12-24T00:00:00",
+   "summary": "EmbodiedPerf provides a standardized, interference-aware benchmark and methodology for measuring task-level latency and energy of embodied AI policies, enabling a performance model and a shared-GPU runtime that improve efficiency and control responsiveness.\n\nKeywords: embodied AI policies, high-level policies, low-level control, inference metrics, task-level efficiency, inference-level latency, performance model, Policy Backbone, shared GPU, co-execution interference",
+   "tags": "inference,serving,systems",
+   "area": "inference-engines",
+   "first_seen": "2026-12-25T21:49:49",
+   "importance": 0.6,
+   "why": "Provides a runtime and benchmark for embodied AI, optimizing task-level latency and energy on shared GPUs."
   },
   {
    "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
@@ -1553,6 +1588,18 @@
    "first_seen": "2026-12-24T12:09:30",
    "importance": 0.7,
    "why": "Gated Delta Learning and DDL-2 extend deep delta learning through ridge penalties and higher-rank corrections."
+  },
+  {
+   "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+   "url": "https://arxiv.org/abs/2612.38130",
+   "source": "hf:papers",
+   "published_date": "2026-12-23T00:00:00",
+   "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize policy that achieves a last-iterate objective error of O(T^{-51/40}) uniformly over all dimensions and horizons, using one first-order oracle evaluation per iteration. Since 51/40=1.275>s, this establishes a polynomial separation in worst-case oracle complexity between adaptive and predetermined deterministic gradient descent. Our recursive composition framework also yields a randomized schedule that is sampled before optimization begins and attains the same exponent in expectation for every fixed objective. We further improve the dependence on the condition number for strongly convex minimization and quantify the acceleration achiev",
+   "tags": "training,optimization",
+   "area": "training",
+   "first_seen": "2026-12-25T21:49:49",
+   "importance": 0.65,
+   "why": "Introduces an adaptive stepsize policy surpassing fixed deterministic schedules for convex optimization."
   },
   {
    "title": "Roll-JEPA: Compressing the World Without Losing Control",
@@ -68353,30 +68400,6 @@
    "first_seen": "2026-08-27T23:27:04",
    "importance": 0.3,
    "why": "Critiques theoretical versus realized hardware throughput limitations in specialized accelerators."
-  },
-  {
-   "title": "Dyna-2: A 1M-Hour Scaling Law for World-Action Models",
-   "url": "https://www.dyna.co/dyna-2",
-   "source": "hackernews",
-   "published_date": "2026-08-27T16:16:20",
-   "summary": "12 points, 0 comments on HackerNews",
-   "tags": "training,multimodal",
-   "area": "training",
-   "first_seen": "2026-08-27T16:16:20",
-   "importance": 0.75,
-   "why": "Establishes scaling laws for world-action models over one million hours of compute."
-  },
-  {
-   "title": "Patterns and problems in emerging multiagent systems",
-   "url": "https://www.anthropic.com/research/multiagent-systems",
-   "source": "anthropic:research",
-   "published_date": "2026-08-27T15:38:32",
-   "summary": "",
-   "tags": "systems,llm",
-   "area": "architecture",
-   "first_seen": "2026-08-27T15:38:32",
-   "importance": 0.3,
-   "why": "Examines recurring architectural patterns and failure modes in emerging multi-agent execution systems."
   }
  ]
 }
