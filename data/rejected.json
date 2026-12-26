@@ -1,5 +1,5 @@
 {
- "count": 5441,
+ "count": 5443,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5441,6 +5441,8 @@
   "https://github.com/CosmicLaca/local_llama",
   "https://github.com/italianconcerto/roguelm",
   "https://quesma.com/blog/backdooring-open-weight-models",
-  "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+  "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+  "https://arxiv.org/abs/2612.34280",
+  "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE"
  ]
 }
