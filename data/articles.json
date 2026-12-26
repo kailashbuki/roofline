@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T11:27:58Z",
- "previous_generated_at": "2026-12-25T21:50:34Z",
+ "generated_at": "2026-12-26T20:39:49Z",
+ "previous_generated_at": "2026-12-26T11:27:58Z",
  "hot_days": 120,
- "count": 5720,
+ "count": 5718,
  "total_collected": 6212,
  "sources": [
   "airealist",
@@ -68340,30 +68340,6 @@
    "first_seen": "2026-08-29T05:36:33",
    "importance": 0.5,
    "why": "Processing-in-memory architecture integrated with LPDDR5X to alleviate memory wall bottlenecks."
-  },
-  {
-   "title": "Microsoft's Maia 200 AI Accelerator at Hot Chips 2026 – ServeTheHome",
-   "url": "https://www.servethehome.com/microsofts-maia-200-accelerator-at-hot-chips-2026",
-   "source": "hackernews",
-   "published_date": "2026-08-28T13:08:18",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "hardware",
-   "area": "silicon",
-   "first_seen": "2026-08-28T13:08:18",
-   "importance": 0.6,
-   "why": "Technical deep dive into custom hyperscaler AI accelerator architecture for cloud workloads."
-  },
-  {
-   "title": "Hot Chips 2026: Cerebras lays out the future of wafer-scale AI",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hot-chips-2026-cerebras-lays-out-the-future-of-wafer-scale-ai-nexus-system-architecture-triples-rack-scale-performance-cs-6-wafer-to-incorporate-stacked-dram",
-   "source": "hackernews",
-   "published_date": "2026-08-28T12:44:23",
-   "summary": "4 points, 0 comments on HackerNews",
-   "tags": "hardware,training",
-   "area": "silicon",
-   "first_seen": "2026-08-28T12:44:23",
-   "importance": 0.6,
-   "why": "Wafer-scale hardware architecture updates scaling extreme-sized neural network training and inference."
   }
  ]
 }
