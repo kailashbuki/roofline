@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27T11:37:22Z",
- "previous_generated_at": "2026-12-26T20:39:49Z",
+ "generated_at": "2026-12-27T21:16:32Z",
+ "previous_generated_at": "2026-12-27T11:37:22Z",
  "hot_days": 120,
- "count": 5717,
- "total_collected": 6213,
+ "count": 5718,
+ "total_collected": 6215,
  "sources": [
   "airealist",
   "arxiv",
@@ -23,6 +23,30 @@
   "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+   "url": "https://www.google.com/goto?url=CAESsAEBxCJF1843we1QFXq1IUM6uXgU3pE882SRMRwe0nmHQ7oXa7P9q3OnH_FUgjWckoHrDklrBDHoJB3kDEfeBMo7AIPRJN4-hquuStoCvxMeA9u9iO-DjsiSgtG-7JbMrykD32-iyuAjLNBJhb-4PQtCjHTAcQaeKqxNNrvqUhAolK4cCcG2r7uGC-aMWDyr5iNZr_7kCD1tvZke8SVSFcE06k5qft_R2Ed2NQyIxOrpKw",
+   "source": "hackernews",
+   "published_date": "2026-12-27T17:41:40",
+   "summary": "4 points, 2 comments on HackerNews",
+   "tags": "hardware,systems",
+   "area": "silicon",
+   "first_seen": "2026-12-27T21:16:06",
+   "importance": 0.7,
+   "why": "Accelerates HBM4E production schedules, relieving memory bandwidth bottlenecks for next-generation AI accelerators."
+  },
+  {
+   "title": "A sparse optimizer for 2.5x faster LLM fine-tuning on Apple Silicon",
+   "url": "https://twitter.com/danveloper/status/2136945603066130838",
+   "source": "hackernews",
+   "published_date": "2026-12-27T14:29:13",
+   "summary": "4 points, 0 comments on HackerNews",
+   "tags": "training,optimization,hardware",
+   "area": "training",
+   "first_seen": "2026-12-27T21:16:06",
+   "importance": 0.5,
+   "why": "Tailors sparse gradient updates to unified memory architectures, cutting fine-tuning wall-clock time on Apple Silicon."
+  },
   {
    "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
    "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
@@ -68316,18 +68340,6 @@
    "first_seen": "2026-08-30T07:25:37",
    "importance": 0.5,
    "why": "Integration of CXL memory expansion with near-memory compute engines for accelerated data processing."
-  },
-  {
-   "title": "vLLM v0.28.0",
-   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.28.0",
-   "source": "hackernews",
-   "published_date": "2026-08-29T18:22:00",
-   "summary": "108 points, 43 comments on HackerNews",
-   "tags": "inference,serving,optimization",
-   "area": "inference-engines",
-   "first_seen": "2026-08-29T18:22:00",
-   "importance": 0.6,
-   "why": "Major release of high-throughput serving framework improving LLM inference efficiency."
   }
  ]
 }

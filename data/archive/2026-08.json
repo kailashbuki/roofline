@@ -1,7 +1,19 @@
 {
  "month": "2026-08",
- "count": 158,
+ "count": 159,
  "articles": [
+  {
+   "title": "vLLM v0.28.0",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.28.0",
+   "source": "hackernews",
+   "published_date": "2026-08-29T18:22:00",
+   "summary": "108 points, 43 comments on HackerNews",
+   "tags": "inference,serving,optimization",
+   "area": "inference-engines",
+   "first_seen": "2026-08-29T18:22:00",
+   "importance": 0.6,
+   "why": "Major release of high-throughput serving framework improving LLM inference efficiency."
+  },
   {
    "title": "SK Hynix to begin HBM4E production in Indiana in 2029, memory shortage to 2030",
    "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-holds-groundbreaking-ceremony-4-billion-indiana-ai-chip-packaging-2026-08-27",

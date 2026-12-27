@@ -1,5 +1,5 @@
 {
- "count": 5445,
+ "count": 5446,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5445,6 +5445,7 @@
   "https://arxiv.org/abs/2612.34280",
   "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE",
   "https://arxiv.org/abs/2612.41084",
-  "https://latent.space/p/goodfire-2"
+  "https://latent.space/p/goodfire-2",
+  "https://git.stilldeadco.de/radiance/radiance-ro"
  ]
 }
