@@ -1,7 +1,31 @@
 {
  "month": "2026-08",
- "count": 156,
+ "count": 158,
  "articles": [
+  {
+   "title": "SK Hynix to begin HBM4E production in Indiana in 2029, memory shortage to 2030",
+   "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-holds-groundbreaking-ceremony-4-billion-indiana-ai-chip-packaging-2026-08-27",
+   "source": "hackernews",
+   "published_date": "2026-08-29T07:44:56",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-08-29T07:44:56",
+   "importance": 0.3,
+   "why": "Long-term semiconductor supply chain forecast regarding next-generation HBM production timelines."
+  },
+  {
+   "title": "Hot Chips 2026: Samsung’s Processing-in-Memory (PIM)",
+   "url": "https://chipsandcheese.com/p/hot-chips-2026-samsungs-processing",
+   "source": "rss:Chips and Cheese",
+   "published_date": "2026-08-29T05:36:33",
+   "summary": "In-memory compute with LPDDR5X",
+   "tags": "hardware,optimization",
+   "area": "silicon",
+   "first_seen": "2026-08-29T05:36:33",
+   "importance": 0.5,
+   "why": "Processing-in-memory architecture integrated with LPDDR5X to alleviate memory wall bottlenecks."
+  },
   {
    "title": "Microsoft's Maia 200 AI Accelerator at Hot Chips 2026 – ServeTheHome",
    "url": "https://www.servethehome.com/microsofts-maia-200-accelerator-at-hot-chips-2026",

@@ -1,5 +1,5 @@
 {
- "count": 5443,
+ "count": 5445,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5443,6 +5443,8 @@
   "https://quesma.com/blog/backdooring-open-weight-models",
   "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
   "https://arxiv.org/abs/2612.34280",
-  "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE"
+  "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE",
+  "https://arxiv.org/abs/2612.41084",
+  "https://latent.space/p/goodfire-2"
  ]
 }

@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26T20:39:49Z",
- "previous_generated_at": "2026-12-26T11:27:58Z",
+ "generated_at": "2026-12-27T11:37:22Z",
+ "previous_generated_at": "2026-12-26T20:39:49Z",
  "hot_days": 120,
- "count": 5718,
- "total_collected": 6212,
+ "count": 5717,
+ "total_collected": 6213,
  "sources": [
   "airealist",
   "arxiv",
@@ -23,6 +23,18 @@
   "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+   "source": "hackernews",
+   "published_date": "2026-12-27T10:13:40",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "hardware,systems",
+   "area": "silicon",
+   "first_seen": "2026-12-27T11:36:55",
+   "importance": 0.6,
+   "why": "Accelerates memory stack schedules to alleviate the bandwidth wall limiting large model inference throughput."
+  },
   {
    "title": "Hybrid CLS-v2: O(1) Constant-Memory KV-Cache",
    "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
@@ -68316,30 +68328,6 @@
    "first_seen": "2026-08-29T18:22:00",
    "importance": 0.6,
    "why": "Major release of high-throughput serving framework improving LLM inference efficiency."
-  },
-  {
-   "title": "SK Hynix to begin HBM4E production in Indiana in 2029, memory shortage to 2030",
-   "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-holds-groundbreaking-ceremony-4-billion-indiana-ai-chip-packaging-2026-08-27",
-   "source": "hackernews",
-   "published_date": "2026-08-29T07:44:56",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "hardware",
-   "area": "silicon",
-   "first_seen": "2026-08-29T07:44:56",
-   "importance": 0.3,
-   "why": "Long-term semiconductor supply chain forecast regarding next-generation HBM production timelines."
-  },
-  {
-   "title": "Hot Chips 2026: Samsung’s Processing-in-Memory (PIM)",
-   "url": "https://chipsandcheese.com/p/hot-chips-2026-samsungs-processing",
-   "source": "rss:Chips and Cheese",
-   "published_date": "2026-08-29T05:36:33",
-   "summary": "In-memory compute with LPDDR5X",
-   "tags": "hardware,optimization",
-   "area": "silicon",
-   "first_seen": "2026-08-29T05:36:33",
-   "importance": 0.5,
-   "why": "Processing-in-memory architecture integrated with LPDDR5X to alleviate memory wall bottlenecks."
   }
  ]
 }
