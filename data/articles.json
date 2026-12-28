@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27T21:16:32Z",
- "previous_generated_at": "2026-12-27T11:37:22Z",
+ "generated_at": "2026-12-28T13:56:33Z",
+ "previous_generated_at": "2026-12-27T21:16:32Z",
  "hot_days": 120,
- "count": 5718,
- "total_collected": 6215,
+ "count": 5721,
+ "total_collected": 6219,
  "sources": [
   "airealist",
   "arxiv",
@@ -730,6 +730,18 @@
    "first_seen": "2026-12-25T11:57:19",
    "importance": 0.6,
    "why": "It implements an onboard earth-observation neural network processing chain directly on a dual-DPU Zynq UltraScale+ flight module."
+  },
+  {
+   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+   "url": "https://arxiv.org/abs/2612.41456",
+   "source": "hf:papers",
+   "published_date": "2026-12-24T00:00:00",
+   "summary": "Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and deciding when to respond, aided by a temporal vision encoder called StreamLink.\n\nKeywords: multimodal large language models (MLLMs), 3D reconstruction, streaming spatial reasoning, prediction heads, dense depth, camera pose, hidden states, causal pass, online 3D reconstructor, correspondence across frames, vision transformers (ViTs), StreamLink, early temporal modeling, vision encoder, LLM, geometric supervision, spatial instruction data, streaming reconstruction, answer-timing accuracy",
+   "tags": "architecture,multimodal,llm",
+   "area": "architecture",
+   "first_seen": "2026-12-28T13:55:44",
+   "importance": 0.5,
+   "why": "Decodes per-frame depth and camera pose directly from hidden states, unifying 3D reconstruction inside an MLLM."
   },
   {
    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
@@ -1504,6 +1516,18 @@
    "first_seen": "2026-12-24T12:08:56",
    "importance": 0.6,
    "why": "Measures fine-grained factual recall degradation during LLM post-training to isolate knowledge forgetting at the individual fact level."
+  },
+  {
+   "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+   "url": "https://arxiv.org/abs/2612.40074",
+   "source": "hf:papers",
+   "published_date": "2026-12-23T00:00:00",
+   "summary": "Language models can encode the meaning of traits like animal weight in internal representations that influence seemingly unrelated numerical outputs, with the effect shaped by existing knowledge and architecture.\n\nKeywords: language models, Qwen3-4B, Llama-3.2-3B, weights, vocabulary, attention heads, MLP, last layers, model state",
+   "tags": "architecture,attention,llm",
+   "area": "architecture",
+   "first_seen": "2026-12-28T13:55:44",
+   "importance": 0.4,
+   "why": "Demonstrates internal representation encoding of conceptual traits affecting numerical outputs."
   },
   {
    "title": "WorldVerse: Any Views To Compose, One World To Traverse",
@@ -3351,6 +3375,18 @@
    "why": "Integrates SkyPilot cluster orchestration directly with dedicated GPU infrastructure, reducing multi-node setup friction for training and serving workloads."
   },
   {
+   "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+   "url": "https://arxiv.org/abs/2612.35525",
+   "source": "hf:papers",
+   "published_date": "2026-12-21T00:00:00",
+   "summary": "TRACER, a post-quantization K/V calibration method guided by causal attention sensitivity, reduces temporal error in quantized causal world models, improving visual quality while lowering latency and memory.\n\nKeywords: Causal world models, interactive video generation, camera and action control, Diffusion Transformer (DiT), weight-activation quantization, bi-directional video diffusion models, long-horizon rollouts, temporal drift, causal context propagation, key/value (K/V) projections, KV cache, denoising steps, latent rollouts, quantizers, low-rank compensation, post-quantization K/V calibration, causal attention sensitivity, low-rank budget, low-rank correction branch, full-precision targets, quantized trajectories, two-pass recollection, W4A8, BF16, TRACER",
+   "tags": "inference,quantization,attention,compression",
+   "area": "inference-methods",
+   "first_seen": "2026-12-28T13:55:44",
+   "importance": 0.5,
+   "why": "Applies causal attention sensitivity to guide K/V calibration during quantization, reducing temporal error in DiTs."
+  },
+  {
    "title": "Omni-Agent: Harnessing Agents for Any Modality",
    "url": "https://arxiv.org/abs/2612.35524",
    "source": "hf:papers",
@@ -3421,6 +3457,18 @@
    "first_seen": "2026-12-23T12:00:41",
    "importance": 0.5,
    "why": "Couples retained-state reward design with conversation-level credit assignment to improve multi-turn search agent memory retrieval."
+  },
+  {
+   "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+   "url": "https://arxiv.org/abs/2612.34357",
+   "source": "hf:papers",
+   "published_date": "2026-12-21T00:00:00",
+   "summary": "Angle-Scheduled Muon replaces Muon's implicit step decay with an explicit angular-step schedule that scales updates relative to current weight norms, improving language modeling and image classification with minimal overhead.\n\nKeywords: Muon, orthogonalized momentum, matrix update, learning rate, weight norms, update norms, implicit step decay, angular step, Angle-Scheduled Muon (ASM), orthogonalized update direction, angular-step schedule, weight matrices, norm computations, orthogonalization, gradient evaluations, language modeling, image classification, Muon variants",
+   "tags": "training,optimization",
+   "area": "training",
+   "first_seen": "2026-12-28T13:55:44",
+   "importance": 0.4,
+   "why": "Replaces implicit step decay with an explicit angular schedule to scale optimizer updates by weight norms."
   },
   {
    "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
@@ -68328,18 +68376,6 @@
    "area": "other",
    "first_seen": "2026-08-30T15:46:22",
    "importance": 0.0
-  },
-  {
-   "title": "Hot Chips 2026: XCENA and Samsung’s Near-Memory Compute CXL Device",
-   "url": "https://chipsandcheese.com/p/hot-chips-2026-xcena-and-samsungs",
-   "source": "rss:Chips and Cheese",
-   "published_date": "2026-08-30T07:25:37",
-   "summary": "CXL memory expansion, with a side of compute",
-   "tags": "hardware,systems",
-   "area": "silicon",
-   "first_seen": "2026-08-30T07:25:37",
-   "importance": 0.5,
-   "why": "Integration of CXL memory expansion with near-memory compute engines for accelerated data processing."
   }
  ]
 }

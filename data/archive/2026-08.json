@@ -1,7 +1,19 @@
 {
  "month": "2026-08",
- "count": 159,
+ "count": 160,
  "articles": [
+  {
+   "title": "Hot Chips 2026: XCENA and Samsung’s Near-Memory Compute CXL Device",
+   "url": "https://chipsandcheese.com/p/hot-chips-2026-xcena-and-samsungs",
+   "source": "rss:Chips and Cheese",
+   "published_date": "2026-08-30T07:25:37",
+   "summary": "CXL memory expansion, with a side of compute",
+   "tags": "hardware,systems",
+   "area": "silicon",
+   "first_seen": "2026-08-30T07:25:37",
+   "importance": 0.5,
+   "why": "Integration of CXL memory expansion with near-memory compute engines for accelerated data processing."
+  },
   {
    "title": "vLLM v0.28.0",
    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.28.0",
