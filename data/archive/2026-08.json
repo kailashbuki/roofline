@@ -1,7 +1,54 @@
 {
  "month": "2026-08",
- "count": 160,
+ "count": 164,
  "articles": [
+  {
+   "title": "Monarch Chrysalis: a sparse Mixture-of-Experts model that reasons in Neuralese",
+   "url": "https://cymela.com/research/first-of-its-kind",
+   "source": "hackernews",
+   "published_date": "2026-08-30T21:53:45",
+   "summary": "3 points, 0 comments on HackerNews",
+   "tags": "architecture,llm",
+   "area": "architecture",
+   "first_seen": "2026-08-30T21:53:45",
+   "importance": 0.6,
+   "why": "Sparse Mixture-of-Experts architecture utilizing emergent latent communication protocols for reasoning."
+  },
+  {
+   "title": "Best resources to learn inference engineering?",
+   "url": "https://news.ycombinator.com/item?id=49501256",
+   "source": "hackernews",
+   "published_date": "2026-08-30T18:15:08",
+   "summary": "2 points, 1 comments on HackerNews",
+   "tags": "inference,serving",
+   "area": "inference-methods",
+   "first_seen": "2026-08-30T18:15:08",
+   "importance": 0.2,
+   "why": "Crowdsourced list of introductory learning paths for inference serving."
+  },
+  {
+   "title": "Hot Chips 2026: Interviewing IBM's Christian Zoellin & Christian Jacobi",
+   "url": "https://chipsandcheese.com/p/hot-chips-2026-interviewing-ibms",
+   "source": "rss:Chips and Cheese",
+   "published_date": "2026-08-30T17:31:05",
+   "summary": "Hello you fine Internet folks,",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-08-30T17:31:05",
+   "importance": 0.4,
+   "why": "Industry interview detailing IBM processor architectural roadmap for enterprise AI workloads."
+  },
+  {
+   "title": "Most Neoclouds Suck At Security",
+   "url": "https://newsletter.semianalysis.com/p/most-neoclouds-suck-at-security",
+   "source": "rss:SemiAnalysis",
+   "published_date": "2026-08-30T15:46:22",
+   "summary": "OpenAI vs HuggingFace, Container Escapes, Kernel Bypass, Network Policies, Security Keys, Multi-tenant Grafana, and a ClusterMAX 3.0 Preview",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2026-08-30T15:46:22",
+   "importance": 0.0
+  },
   {
    "title": "Hot Chips 2026: XCENA and Samsung’s Near-Memory Compute CXL Device",
    "url": "https://chipsandcheese.com/p/hot-chips-2026-xcena-and-samsungs",

@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28T13:56:33Z",
- "previous_generated_at": "2026-12-27T21:16:32Z",
+ "generated_at": "2026-12-29T00:52:05Z",
+ "previous_generated_at": "2026-12-28T13:56:33Z",
  "hot_days": 120,
- "count": 5721,
- "total_collected": 6219,
+ "count": 5722,
+ "total_collected": 6224,
  "sources": [
   "airealist",
   "arxiv",
@@ -23,6 +23,54 @@
   "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "SK Hynix starts HBM4E mass production early, with 8 layers, not 12",
+   "url": "https://thenextweb.com/news/sk-hynix-hbm4e-mass-production-8-layer",
+   "source": "hackernews",
+   "published_date": "2026-12-29T00:05:31",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "hardware,systems",
+   "area": "silicon",
+   "first_seen": "2026-12-29T00:51:38",
+   "importance": 0.7,
+   "why": "Shifts HBM4E stack architecture to 8 layers for earlier yield and thermal performance trade-offs."
+  },
+  {
+   "title": "Show HN: ZipSR-AdamW v0.2.10 – 3B full FT in 11 GiB and Blackwell PTX trilogy",
+   "url": "https://github.com/a2o-labs/zipsr-adamw",
+   "source": "hackernews",
+   "published_date": "2026-12-28T20:41:56",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "training,quantization,hardware",
+   "area": "silicon",
+   "first_seen": "2026-12-29T00:51:38",
+   "importance": 0.6,
+   "why": "Packs 3B parameter full fine-tuning into 11 GiB VRAM through custom memory-efficient optimizer states and PTX intrinsics."
+  },
+  {
+   "title": "Show HN: Weight-space pruning - LLM agents prune models by editing weights",
+   "url": "https://research.bioscope.ai/posts/agentic-weight-space-pruning",
+   "source": "hackernews",
+   "published_date": "2026-12-28T20:29:28",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "compression,post-training",
+   "area": "inference-methods",
+   "first_seen": "2026-12-29T00:51:38",
+   "importance": 0.5,
+   "why": "Uses LLM agents to perform direct weight-space structural pruning via programmatic weight editing."
+  },
+  {
+   "title": "Which Attention Mechanisms Do Open-Weight LLMs Use in 2026?",
+   "url": "https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html",
+   "source": "hackernews",
+   "published_date": "2026-12-28T15:17:02",
+   "summary": "3 points, 0 comments on HackerNews",
+   "tags": "attention,llm",
+   "area": "architecture",
+   "first_seen": "2026-12-29T00:51:38",
+   "importance": 0.4,
+   "why": "Surveys attention mechanism variants adopted across current open-weight transformer releases."
+  },
   {
    "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
    "url": "https://www.google.com/goto?url=CAESsAEBxCJF1843we1QFXq1IUM6uXgU3pE882SRMRwe0nmHQ7oXa7P9q3OnH_FUgjWckoHrDklrBDHoJB3kDEfeBMo7AIPRJN4-hquuStoCvxMeA9u9iO-DjsiSgtG-7JbMrykD32-iyuAjLNBJhb-4PQtCjHTAcQaeKqxNNrvqUhAolK4cCcG2r7uGC-aMWDyr5iNZr_7kCD1tvZke8SVSFcE06k5qft_R2Ed2NQyIxOrpKw",
@@ -6084,6 +6132,18 @@
    "first_seen": "2026-12-17T11:27:41",
    "importance": 0.7,
    "why": "Exposes how implementation-defined OCP MX matrix multiplication accumulation microarchitectures create cross-architecture inference divergence between Hopper and Blackwell."
+  },
+  {
+   "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+   "url": "https://arxiv.org/abs/2612.27322",
+   "source": "hf:papers",
+   "published_date": "2026-12-16T16:47:52",
+   "summary": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies that treat multiple languages as equally central. To address this, we introduce MinervaE, an open-source multilingual Mixture-of-Experts (MoE) language model with 20B total parameters, of which 3B are active per token. MinervaE is pretrained on approximately 8.3T tokens spanning 24 European languages, with English and Italian serving as pivot languages. We release the training data, intermediate checkpoints, and comprehensive documentation. MinervaE features a bi-pivot tokenizer optimized for Italian morphology and tokenization efficiency, and a three-stage pretraining strategy that progressively improves data quality. The model achieves strong general performance and leading results on Italian linguistic and cu",
+   "tags": "training,llm",
+   "area": "training",
+   "first_seen": "2026-12-29T00:51:18",
+   "importance": 0.65,
+   "why": "Introduces an open-source multilingual MoE using dual pivot languages to enable transparent training across diverse linguistic distributions."
   },
   {
    "title": "ACES: Specializing Query Engines with AI Agents under Assumption Contracts",
@@ -68329,53 +68389,6 @@
    "first_seen": "2026-08-31T09:12:51",
    "importance": 0.4,
    "why": "Optimizations enabling efficient real-time video generation on older consumer hardware."
-  },
-  {
-   "title": "Monarch Chrysalis: a sparse Mixture-of-Experts model that reasons in Neuralese",
-   "url": "https://cymela.com/research/first-of-its-kind",
-   "source": "hackernews",
-   "published_date": "2026-08-30T21:53:45",
-   "summary": "3 points, 0 comments on HackerNews",
-   "tags": "architecture,llm",
-   "area": "architecture",
-   "first_seen": "2026-08-30T21:53:45",
-   "importance": 0.6,
-   "why": "Sparse Mixture-of-Experts architecture utilizing emergent latent communication protocols for reasoning."
-  },
-  {
-   "title": "Best resources to learn inference engineering?",
-   "url": "https://news.ycombinator.com/item?id=49501256",
-   "source": "hackernews",
-   "published_date": "2026-08-30T18:15:08",
-   "summary": "2 points, 1 comments on HackerNews",
-   "tags": "inference,serving",
-   "area": "inference-methods",
-   "first_seen": "2026-08-30T18:15:08",
-   "importance": 0.2,
-   "why": "Crowdsourced list of introductory learning paths for inference serving."
-  },
-  {
-   "title": "Hot Chips 2026: Interviewing IBM's Christian Zoellin & Christian Jacobi",
-   "url": "https://chipsandcheese.com/p/hot-chips-2026-interviewing-ibms",
-   "source": "rss:Chips and Cheese",
-   "published_date": "2026-08-30T17:31:05",
-   "summary": "Hello you fine Internet folks,",
-   "tags": "hardware",
-   "area": "silicon",
-   "first_seen": "2026-08-30T17:31:05",
-   "importance": 0.4,
-   "why": "Industry interview detailing IBM processor architectural roadmap for enterprise AI workloads."
-  },
-  {
-   "title": "Most Neoclouds Suck At Security",
-   "url": "https://newsletter.semianalysis.com/p/most-neoclouds-suck-at-security",
-   "source": "rss:SemiAnalysis",
-   "published_date": "2026-08-30T15:46:22",
-   "summary": "OpenAI vs HuggingFace, Container Escapes, Kernel Bypass, Network Policies, Security Keys, Multi-tenant Grafana, and a ClusterMAX 3.0 Preview",
-   "tags": "",
-   "area": "other",
-   "first_seen": "2026-08-30T15:46:22",
-   "importance": 0.0
   }
  ]
 }
