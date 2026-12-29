@@ -1,7 +1,19 @@
 {
  "month": "2026-08",
- "count": 164,
+ "count": 165,
  "articles": [
+  {
+   "title": "You Don't Need Blackwells for Realtime Video Generation",
+   "url": "https://darrow8.substack.com/p/you-dont-need-blackwells-for-realtime",
+   "source": "hackernews",
+   "published_date": "2026-08-31T09:12:51",
+   "summary": "3 points, 0 comments on HackerNews",
+   "tags": "inference,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-08-31T09:12:51",
+   "importance": 0.4,
+   "why": "Optimizations enabling efficient real-time video generation on older consumer hardware."
+  },
   {
    "title": "Monarch Chrysalis: a sparse Mixture-of-Experts model that reasons in Neuralese",
    "url": "https://cymela.com/research/first-of-its-kind",
