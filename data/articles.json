@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T13:20:22Z",
- "previous_generated_at": "2026-12-29T00:52:05Z",
+ "generated_at": "2026-12-29T22:35:44Z",
+ "previous_generated_at": "2026-12-29T13:20:22Z",
  "hot_days": 120,
  "count": 5787,
- "total_collected": 6290,
+ "total_collected": 6294,
  "sources": [
   "airealist",
   "arxiv",
@@ -23,6 +23,41 @@
   "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "2026 Interconnects year in review",
+   "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+   "source": "rss:Interconnects",
+   "published_date": "2026-12-29T21:40:05",
+   "summary": "Four years writing every week about AI.",
+   "tags": "",
+   "area": "training",
+   "first_seen": "2026-12-29T22:35:31",
+   "importance": 0.0
+  },
+  {
+   "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs",
+   "url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus",
+   "source": "rss:PyTorch Blog",
+   "published_date": "2026-12-29T17:55:00",
+   "summary": "<p>TL;DR To eliminate severe atomic-addition contention on duplicate-heavy recommendation model batches, Meta and AMD contributors redesigned PyTorch’s index_select backward path on AMD GPUs (AMD Instinct™ MI300X and MI350X) by replacing...</p>\n<p>The post <a href=\"https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/\">From Atomic Contention to 100x Speedups: Redesigning PyTorch&#8217;s index_select Backward on AMD GPUs</a> appeared first on <a href=\"https://pytorch.org\">PyTorch</a>.</p>",
+   "tags": "hardware,optimization,systems",
+   "area": "inference-methods",
+   "first_seen": "2026-12-29T22:35:17",
+   "importance": 0.7,
+   "why": "Replaces atomic additions with deterministic reduction buffers, eliminating hardware contention bottlenecks during recommendation gradient backpropagation."
+  },
+  {
+   "title": "Small Language Model Distillation from Scratch",
+   "url": "https://benjaminetienne.com/blog/llm-distillation-from-scratch-in-pytorch-shrinking-qwen3-06b-into-a-70m-model",
+   "source": "hackernews",
+   "published_date": "2026-12-29T15:13:31",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "post-training,compression,llm",
+   "area": "inference-methods",
+   "first_seen": "2026-12-29T22:35:11",
+   "importance": 0.5,
+   "why": "Demonstrates full-lifecycle distillation workflows for sub-billion parameter architectures without relying on pre-existing checkpoints."
+  },
   {
    "title": "SK Hynix starts HBM4E mass production early, with 8 layers, not 12",
    "url": "https://thenextweb.com/news/sk-hynix-hbm4e-mass-production-8-layer",
@@ -886,6 +921,18 @@
    "first_seen": "2026-12-29T13:19:38",
    "importance": 0.6,
    "why": "Pairs a fast executor with a supervisor using asymmetric collaborative self-play to reduce latency."
+  },
+  {
+   "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+   "url": "https://arxiv.org/abs/2612.41896",
+   "source": "hf:papers",
+   "published_date": "2026-12-25T00:00:00",
+   "summary": "A two-layer attention mechanism in autoregressive transformers without positional embeddings encodes absolute position through the attention weight assigned to a shared beginning-of-sequence token, and this mechanism appears in trained decoders under position-prediction and language-modeling objectives.\n\nKeywords: autoregressive Transformers, positional embeddings, NoPE, causal attention, position-dependent variance signal, LayerNorm, per-token scale, two-layer mechanism, attention weight, beginning-of-sequence (BOS) token, BOS direction, first attention layer, MLP, BOS projection, attention denominator, attention output, BOS value, downstream layers, NoPE transformer decoders, position-prediction loss, next-token-prediction language modeling loss, intervention-based experiments",
+   "tags": "architecture,attention,llm",
+   "area": "architecture",
+   "first_seen": "2026-12-29T22:34:52",
+   "importance": 0.75,
+   "why": "Demonstrates position encoding naturally emerges in NoPE transformers via beginning-of-sequence token attention weights."
   },
   {
    "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
@@ -69122,53 +69169,6 @@
    "first_seen": "2026-08-31T22:42:46",
    "importance": 0.4,
    "why": "Risk production of HBM3E by CXMT indicates advancement in domestic memory fabrication."
-  },
-  {
-   "title": "Perceptron AI releases Isaac 0.5: 36B, open weight, embodied foundation model",
-   "url": "https://twitter.com/perceptroninc/status/2092678357775442103",
-   "source": "hackernews",
-   "published_date": "2026-08-31T19:18:49",
-   "summary": "5 points, 0 comments on HackerNews",
-   "tags": "multimodal",
-   "area": "new-models",
-   "first_seen": "2026-08-31T19:18:49",
-   "importance": 0.4,
-   "why": "Embodied foundation model weights released for robotics research."
-  },
-  {
-   "title": "TimesFM-3: A zero-shot foundation model for multivariate forecasting",
-   "url": "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting",
-   "source": "rss:Google AI Blog",
-   "published_date": "2026-08-31T17:19:40",
-   "summary": "Data Management",
-   "tags": "llm,multimodal",
-   "area": "new-models",
-   "first_seen": "2026-08-31T17:19:40",
-   "importance": 0.5,
-   "why": "New zero-shot foundation model scales multivariate time-series forecasting using transformer techniques."
-  },
-  {
-   "title": "The Llama.cpp Fork That Enables Qwen 3.8 27B Large Contexts for 16GB VRAM GPU",
-   "url": "https://github.com/RaymondHuang210129/llama.cpp-adaptive-kv-streaming",
-   "source": "hackernews",
-   "published_date": "2026-08-31T16:49:59",
-   "summary": "5 points, 2 comments on HackerNews",
-   "tags": "inference,quantization,optimization",
-   "area": "inference-methods",
-   "first_seen": "2026-08-31T16:49:59",
-   "importance": 0.4,
-   "why": "Custom memory optimizations in llama.cpp fork enable running large context LLMs on modest consumer GPUs."
-  },
-  {
-   "title": "Event Horizon",
-   "url": "https://www.airealist.ai/p/event-horizon",
-   "source": "airealist",
-   "published_date": "2026-08-31T14:36:33",
-   "summary": "Nobody could pay to keep Hugging Face neutral. Nvidia is paying to own it.",
-   "tags": "",
-   "area": "other",
-   "first_seen": "2026-08-31T14:36:33",
-   "importance": 0.0
   }
  ]
 }

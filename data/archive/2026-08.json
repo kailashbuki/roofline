@@ -1,7 +1,54 @@
 {
  "month": "2026-08",
- "count": 165,
+ "count": 169,
  "articles": [
+  {
+   "title": "Perceptron AI releases Isaac 0.5: 36B, open weight, embodied foundation model",
+   "url": "https://twitter.com/perceptroninc/status/2092678357775442103",
+   "source": "hackernews",
+   "published_date": "2026-08-31T19:18:49",
+   "summary": "5 points, 0 comments on HackerNews",
+   "tags": "multimodal",
+   "area": "new-models",
+   "first_seen": "2026-08-31T19:18:49",
+   "importance": 0.4,
+   "why": "Embodied foundation model weights released for robotics research."
+  },
+  {
+   "title": "TimesFM-3: A zero-shot foundation model for multivariate forecasting",
+   "url": "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting",
+   "source": "rss:Google AI Blog",
+   "published_date": "2026-08-31T17:19:40",
+   "summary": "Data Management",
+   "tags": "llm,multimodal",
+   "area": "new-models",
+   "first_seen": "2026-08-31T17:19:40",
+   "importance": 0.5,
+   "why": "New zero-shot foundation model scales multivariate time-series forecasting using transformer techniques."
+  },
+  {
+   "title": "The Llama.cpp Fork That Enables Qwen 3.8 27B Large Contexts for 16GB VRAM GPU",
+   "url": "https://github.com/RaymondHuang210129/llama.cpp-adaptive-kv-streaming",
+   "source": "hackernews",
+   "published_date": "2026-08-31T16:49:59",
+   "summary": "5 points, 2 comments on HackerNews",
+   "tags": "inference,quantization,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-08-31T16:49:59",
+   "importance": 0.4,
+   "why": "Custom memory optimizations in llama.cpp fork enable running large context LLMs on modest consumer GPUs."
+  },
+  {
+   "title": "Event Horizon",
+   "url": "https://www.airealist.ai/p/event-horizon",
+   "source": "airealist",
+   "published_date": "2026-08-31T14:36:33",
+   "summary": "Nobody could pay to keep Hugging Face neutral. Nvidia is paying to own it.",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2026-08-31T14:36:33",
+   "importance": 0.0
+  },
   {
    "title": "You Don't Need Blackwells for Realtime Video Generation",
    "url": "https://darrow8.substack.com/p/you-dont-need-blackwells-for-realtime",
