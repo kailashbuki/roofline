@@ -1,7 +1,19 @@
 {
  "month": "2026-08",
- "count": 169,
+ "count": 170,
  "articles": [
+  {
+   "title": "CXMT Starts Risk Production of HBM3E Memory",
+   "url": "https://www.techpowerup.com/352175/cxmt-starts-risk-production-of-hbm3e-memory",
+   "source": "hackernews",
+   "published_date": "2026-08-31T22:42:46",
+   "summary": "3 points, 0 comments on HackerNews",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-08-31T22:42:46",
+   "importance": 0.4,
+   "why": "Risk production of HBM3E by CXMT indicates advancement in domestic memory fabrication."
+  },
   {
    "title": "Perceptron AI releases Isaac 0.5: 36B, open weight, embodied foundation model",
    "url": "https://twitter.com/perceptroninc/status/2092678357775442103",

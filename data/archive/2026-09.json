@@ -1,0 +1,30 @@
+{
+ "month": "2026-09",
+ "count": 2,
+ "articles": [
+  {
+   "title": "China's CXMT Begins Production of Its HBM3E Memory",
+   "url": "https://www.reuters.com/world/asia-pacific/chinas-cxmt-makes-breakthrough-advanced-memory-chips-information-reports-2026-08-31",
+   "source": "hackernews",
+   "published_date": "2026-09-01T02:38:19",
+   "summary": "3 points, 0 comments on HackerNews",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-09-01T02:38:19",
+   "importance": 0.5,
+   "why": "CXMT beginning HBM3E production expands global high-bandwidth memory supply chains for AI accelerators."
+  },
+  {
+   "title": "Introducing @huggingface/kernels: 200+ WebGPU Kernels for Local AI",
+   "url": "https://huggingface.co/blog/webgpu-kernels",
+   "source": "rss:Hugging Face Blog",
+   "published_date": "2026-09-01T00:00:00",
+   "summary": "",
+   "tags": "inference,optimization",
+   "area": "inference-engines",
+   "first_seen": "2026-09-01T00:00:00",
+   "importance": 0.4,
+   "why": "WebGPU custom kernels enable efficient local client-side execution of AI models."
+  }
+ ]
+}
