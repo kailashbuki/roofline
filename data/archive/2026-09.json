@@ -1,7 +1,53 @@
 {
  "month": "2026-09",
- "count": 2,
+ "count": 6,
  "articles": [
+  {
+   "title": "BenchMIRT: What are LLM benchmarks actually measuring?",
+   "url": "https://huggingface.co/blog/allenai/benchmirt",
+   "source": "rss:Hugging Face Blog",
+   "published_date": "2026-09-01T21:39:07",
+   "summary": "",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2026-09-01T21:39:07",
+   "importance": 0.0
+  },
+  {
+   "title": "Korea’s Trillion-Dollar Sovereign AI Investment: Nvidia Wins, Hynix Loses",
+   "url": "https://newsletter.semianalysis.com/p/koreas-trillion-dollar-sovereign",
+   "source": "rss:SemiAnalysis",
+   "published_date": "2026-09-01T20:14:32",
+   "summary": "Korea hosts a Squid Games, National AI Tournament, the best non-Chinese open source model gets eliminated, why Nvidia needs open source, implications for Hynix and Samsung",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2026-09-01T20:14:32",
+   "importance": 0.0
+  },
+  {
+   "title": "Faiss vs. Turbovec vs. Infino: Comparing 4-bit vector quantization",
+   "url": "https://infino.ai/blog/fixed-grid-quantization",
+   "source": "hackernews",
+   "published_date": "2026-09-01T18:17:33",
+   "summary": "9 points, 0 comments on HackerNews",
+   "tags": "quantization,compression",
+   "area": "inference-methods",
+   "first_seen": "2026-09-01T18:17:33",
+   "importance": 0.4,
+   "why": "Compares 4-bit vector quantization implementations across modern similarity search engines."
+  },
+  {
+   "title": "Show HN: OSS, K8s-native AI platform for distributed multi-model inference",
+   "url": "https://github.com/axem-solutions/shaide",
+   "source": "hackernews",
+   "published_date": "2026-09-01T13:40:24",
+   "summary": "4 points, 0 comments on HackerNews",
+   "tags": "serving,inference,systems",
+   "area": "inference-engines",
+   "first_seen": "2026-09-01T13:40:24",
+   "importance": 0.4,
+   "why": "Provides an open-source Kubernetes native platform simplifying distributed multi-model inference orchestration."
+  },
   {
    "title": "China's CXMT Begins Production of Its HBM3E Memory",
    "url": "https://www.reuters.com/world/asia-pacific/chinas-cxmt-makes-breakthrough-advanced-memory-chips-information-reports-2026-08-31",

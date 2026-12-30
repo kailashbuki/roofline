@@ -1,5 +1,5 @@
 {
- "count": 5582,
+ "count": 5588,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5582,6 +5582,12 @@
   "https://arxiv.org/abs/2612.45408",
   "https://github.com/zeox-fun-place/qwen4-35b-gpu-matrix",
   "https://github.com/noumena-labs/lemon-pi",
-  "https://latent.space/p/ainews-gemini-4-breach"
+  "https://latent.space/p/ainews-gemini-4-breach",
+  "https://arxiv.org/abs/2612.45362",
+  "https://arxiv.org/abs/2612.38166",
+  "https://github.com/NeuraCryption/SPECTRA_NEURACRYPTION",
+  "https://github.com/OragonLabs/oragon-sdk",
+  "https://neargpu.com/",
+  "https://latent.space/p/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure"
  ]
 }

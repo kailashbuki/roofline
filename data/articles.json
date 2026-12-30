@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T12:35:19Z",
- "previous_generated_at": "2026-12-29T22:35:44Z",
+ "generated_at": "2026-12-30T22:41:21Z",
+ "previous_generated_at": "2026-12-30T12:35:19Z",
  "hot_days": 120,
- "count": 5849,
- "total_collected": 6359,
+ "count": 5846,
+ "total_collected": 6360,
  "sources": [
   "airealist",
   "arxiv",
@@ -23,6 +23,18 @@
   "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels",
+   "url": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels",
+   "source": "rss:PyTorch Blog",
+   "published_date": "2026-12-30T17:00:07",
+   "summary": "<p>TL;DR TLX kernels improve time per output token (TPOT) of Muse Spark Open (MXFP4) on 8x AMD MI350X (TP8/EP8) by 19–61% at batch size 1–64 compared with stock SGLang 1.0.0...</p>\n<p>The post <a href=\"https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/\">Faster Muse Spark Open decoding on AMD MI350X with TLX kernels</a> appeared first on <a href=\"https://pytorch.org\">PyTorch</a>.</p>",
+   "tags": "inference,serving,hardware,optimization",
+   "area": "inference-engines",
+   "first_seen": "2026-12-30T22:40:55",
+   "importance": 0.75,
+   "why": "Custom TLX kernels accelerate MXFP4 decoding on AMD MI350X by up to 61% over stock SGLang."
+  },
   {
    "title": "llm-d: Open distributed inference for agents on Google Cloud TPUs and GPUs",
    "url": "https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference",
@@ -69867,52 +69879,6 @@
    "first_seen": "2026-09-02T00:00:00",
    "importance": 0.5,
    "why": "Improves safety alignment and constraint satisfaction in vision-language-action robotic control models."
-  },
-  {
-   "title": "BenchMIRT: What are LLM benchmarks actually measuring?",
-   "url": "https://huggingface.co/blog/allenai/benchmirt",
-   "source": "rss:Hugging Face Blog",
-   "published_date": "2026-09-01T21:39:07",
-   "summary": "",
-   "tags": "",
-   "area": "other",
-   "first_seen": "2026-09-01T21:39:07",
-   "importance": 0.0
-  },
-  {
-   "title": "Korea’s Trillion-Dollar Sovereign AI Investment: Nvidia Wins, Hynix Loses",
-   "url": "https://newsletter.semianalysis.com/p/koreas-trillion-dollar-sovereign",
-   "source": "rss:SemiAnalysis",
-   "published_date": "2026-09-01T20:14:32",
-   "summary": "Korea hosts a Squid Games, National AI Tournament, the best non-Chinese open source model gets eliminated, why Nvidia needs open source, implications for Hynix and Samsung",
-   "tags": "",
-   "area": "other",
-   "first_seen": "2026-09-01T20:14:32",
-   "importance": 0.0
-  },
-  {
-   "title": "Faiss vs. Turbovec vs. Infino: Comparing 4-bit vector quantization",
-   "url": "https://infino.ai/blog/fixed-grid-quantization",
-   "source": "hackernews",
-   "published_date": "2026-09-01T18:17:33",
-   "summary": "9 points, 0 comments on HackerNews",
-   "tags": "quantization,compression",
-   "area": "inference-methods",
-   "first_seen": "2026-09-01T18:17:33",
-   "importance": 0.4,
-   "why": "Compares 4-bit vector quantization implementations across modern similarity search engines."
-  },
-  {
-   "title": "Show HN: OSS, K8s-native AI platform for distributed multi-model inference",
-   "url": "https://github.com/axem-solutions/shaide",
-   "source": "hackernews",
-   "published_date": "2026-09-01T13:40:24",
-   "summary": "4 points, 0 comments on HackerNews",
-   "tags": "serving,inference,systems",
-   "area": "inference-engines",
-   "first_seen": "2026-09-01T13:40:24",
-   "importance": 0.4,
-   "why": "Provides an open-source Kubernetes native platform simplifying distributed multi-model inference orchestration."
   }
  ]
 }
