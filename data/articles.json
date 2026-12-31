@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T12:54:57Z",
- "previous_generated_at": "2026-12-30T22:41:21Z",
+ "generated_at": "2026-12-31T22:30:01Z",
+ "previous_generated_at": "2026-12-31T12:54:57Z",
  "hot_days": 120,
- "count": 5917,
- "total_collected": 6434,
+ "count": 5918,
+ "total_collected": 6437,
  "sources": [
   "airealist",
   "arxiv",
@@ -815,6 +815,18 @@
    "why": "This framework combines audio-driven animation with a 4x reduction in deployment cost for real-time avatars."
   },
   {
+   "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+   "url": "https://arxiv.org/abs/2612.47699",
+   "source": "hf:papers",
+   "published_date": "2026-12-30T00:00:00",
+   "summary": "A survey compares speech, audio-visual, and embodied data for pretraining and mid-training by examining what each sample retains, what the model predicts, and how targets can be verified, thereby informing evaluation splits, redistribution terms, and training exposure comparisons.\n\nKeywords: pretraining, mid-training, speech data, audio-visual data, embodied data, evaluation splits, training exposure, trajectories",
+   "tags": "training,multimodal",
+   "area": "training",
+   "first_seen": "2026-12-31T22:29:11",
+   "importance": 0.6,
+   "why": "Systematic comparison of multimodal pretraining data representations improves training efficiency across diverse domains."
+  },
+  {
    "title": "Learning the dynamics of clinical trajectories during hospitalization",
    "url": "https://arxiv.org/abs/2612.47620",
    "source": "hf:papers",
@@ -837,6 +849,18 @@
    "first_seen": "2026-12-31T12:53:52",
    "importance": 0.4,
    "why": "This uses motion sparse attention to predict sparse point trajectories and reduce computation in generative line-art inbetweening."
+  },
+  {
+   "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+   "url": "https://arxiv.org/abs/2612.47551",
+   "source": "hf:papers",
+   "published_date": "2026-12-30T00:00:00",
+   "summary": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets. Controllers see only public tasks, observations and their own histories, and we charge every online call. DECAF spends less, with native success gains on four benchmarks and a tie on the fifth. A separate uncapped comparison against fixed-breadth TAPE yields a larger mean accuracy gain of 4.2 points at 0.65 times its token cost. Replaying 100 AppWorld decisions shows why selective repair can help. Replanning raises success by 12 points where DECAF requests it and by only one point where it continues.",
+   "tags": "inference,optimization",
+   "area": "economics",
+   "first_seen": "2026-12-31T22:29:11",
+   "importance": 0.6,
+   "why": "Jointly optimizes search and execution budgets on plan graphs to lower operational inference costs."
   },
   {
    "title": "2026 Interconnects year in review",
@@ -1592,6 +1616,18 @@
    "first_seen": "2026-12-30T12:34:21",
    "importance": 0.5,
    "why": "Applies a frozen teacher via privileged distillation to reduce reinforcement learning costs for robot-use vision-language agents."
+  },
+  {
+   "title": "Weight-Space Programming as Compilation",
+   "url": "https://arxiv.org/abs/2612.46094",
+   "source": "hf:papers",
+   "published_date": "2026-12-29T00:00:00",
+   "summary": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Python logic from generating PyTorch weights, using neither gradient descent nor LLM-written floats. From a compilation perspective, the main WSP tasks reduce to simple deterministic operations: splicing, fingerprinting, AST lowering, and pruning. On eight WeightBench tasks, wsp-compiler reaches a 0.962 mean score with zero interference and zero forward passes, outperforming frontier LLM baselines, while matching or exceeding prior baselines across six control and game benchmarks. Beyond existing benchmarks, the compiler produces formally verified looped Transformers (including",
+   "tags": "architecture,optimization",
+   "area": "architecture",
+   "first_seen": "2026-12-31T22:29:11",
+   "importance": 0.7,
+   "why": "Replaces opaque LLM weight manipulation with a deterministic compiler framework for direct weight editing."
   },
   {
    "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
@@ -70707,30 +70743,6 @@
    "first_seen": "2026-09-03T00:00:00",
    "importance": 0.4,
    "why": "Uses group relative policy optimization to improve structured output generation in smaller models."
-  },
-  {
-   "title": "Co-Designing AI Models Using Speculative Decoding for Faster LLM Inference",
-   "url": "https://developer.nvidia.com/blog/co-designing-ai-models-using-speculative-decoding-for-faster-llm-inference",
-   "source": "hackernews",
-   "published_date": "2026-09-02T22:05:40",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "architecture,inference,optimization",
-   "area": "inference-methods",
-   "first_seen": "2026-09-02T22:05:40",
-   "importance": 0.5,
-   "why": "Co-designs model architecture specifically with speculative decoding to accelerate LLM generation speeds."
-  },
-  {
-   "title": "WebLLM: high-performance in-browser LLM inference engine",
-   "url": "https://github.com/mlc-ai/web-llm",
-   "source": "hackernews",
-   "published_date": "2026-09-02T14:02:35",
-   "summary": "145 points, 25 comments on HackerNews",
-   "tags": "inference,serving",
-   "area": "inference-engines",
-   "first_seen": "2026-09-02T14:02:35",
-   "importance": 0.4,
-   "why": "Provides browser-based high-performance inference using local WebGPU acceleration."
   }
  ]
 }

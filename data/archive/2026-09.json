@@ -1,7 +1,31 @@
 {
  "month": "2026-09",
- "count": 9,
+ "count": 11,
  "articles": [
+  {
+   "title": "Co-Designing AI Models Using Speculative Decoding for Faster LLM Inference",
+   "url": "https://developer.nvidia.com/blog/co-designing-ai-models-using-speculative-decoding-for-faster-llm-inference",
+   "source": "hackernews",
+   "published_date": "2026-09-02T22:05:40",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "architecture,inference,optimization",
+   "area": "inference-methods",
+   "first_seen": "2026-09-02T22:05:40",
+   "importance": 0.5,
+   "why": "Co-designs model architecture specifically with speculative decoding to accelerate LLM generation speeds."
+  },
+  {
+   "title": "WebLLM: high-performance in-browser LLM inference engine",
+   "url": "https://github.com/mlc-ai/web-llm",
+   "source": "hackernews",
+   "published_date": "2026-09-02T14:02:35",
+   "summary": "145 points, 25 comments on HackerNews",
+   "tags": "inference,serving",
+   "area": "inference-engines",
+   "first_seen": "2026-09-02T14:02:35",
+   "importance": 0.4,
+   "why": "Provides browser-based high-performance inference using local WebGPU acceleration."
+  },
   {
    "title": "Ask HN: Why Groq didn't provide DeepSeek-v4-flash",
    "url": "https://news.ycombinator.com/item?id=49530788",

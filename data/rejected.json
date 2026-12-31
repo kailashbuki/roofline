@@ -1,5 +1,5 @@
 {
- "count": 5645,
+ "count": 5651,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5645,6 +5645,12 @@
   "https://arxiv.org/abs/2612.41775",
   "https://arxiv.org/abs/2612.43775",
   "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo",
-  "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure"
+  "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure",
+  "https://arxiv.org/abs/2611.02440",
+  "https://arxiv.org/abs/2612.45616",
+  "https://twitter.com/river_ai_inc/status/2138699338805301254",
+  "https://river.ai/river-1-base",
+  "https://huggingface.co/blog/agentic-resource-discovery",
+  "https://latent.space/p/2026-recap"
  ]
 }
