@@ -1,7 +1,42 @@
 {
  "month": "2026-09",
- "count": 6,
+ "count": 9,
  "articles": [
+  {
+   "title": "Ask HN: Why Groq didn't provide DeepSeek-v4-flash",
+   "url": "https://news.ycombinator.com/item?id=49530788",
+   "source": "hackernews",
+   "published_date": "2026-09-02T01:47:13",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2026-09-02T01:47:13",
+   "importance": 0.0
+  },
+  {
+   "title": "Measuring the Checker: Mutation Analysis for GPU-Kernel Benchmark Oracles",
+   "url": "https://arxiv.org/abs/2609.22220",
+   "source": "hf:papers",
+   "published_date": "2026-09-02T00:00:00",
+   "summary": "Benchmarks for LLM-generated GPU kernels decide correctness with a few random inputs and a loose floating-point tolerance, and their verdicts now feed leaderboards and reinforcement-learning rewards. Recent work agrees these checkers are weak and patches them by hand---extra input distributions, fuzzing recipes, tighter tolerances---with no way to measure whether any patch suffices. We introduce mutation analysis as an adequacy metric for kernel-benchmark oracles: deterministic rules inject 10{,}303 compilable faults into verified CUDA implementations of 188 KernelBench problems, 7{,}384 of th",
+   "tags": "training,systems,benchmarks",
+   "area": "training",
+   "first_seen": "2026-09-02T00:00:00",
+   "importance": 0.6,
+   "why": "Evaluates and addresses the fragility of correctness oracles used in automated GPU kernel generation."
+  },
+  {
+   "title": "ShieldVLA: Feasibility-Aware Safety Alignment for Vision-Language-Action Models",
+   "url": "https://arxiv.org/abs/2609.13231",
+   "source": "hf:papers",
+   "published_date": "2026-09-02T00:00:00",
+   "summary": "Vision-Language-Action (VLA) models demonstrate strong generalization in robotic manipulation and navigation, but existing fine-tuning methods provide limited safety guarantees. Current approaches primarily rely on Lagrangian optimization that enforces safety through soft penalties on expected cumulative cost, often resulting in residual constraint violations or overly conservative behavior. Moreover, learning safety in visual domains is challenging due to the absence of dense per-step safety annotations. We propose ShieldVLA, a safety-aligned fine-tuning framework for VLA models based on Hami",
+   "tags": "post-training,multimodal",
+   "area": "training",
+   "first_seen": "2026-09-02T00:00:00",
+   "importance": 0.5,
+   "why": "Improves safety alignment and constraint satisfaction in vision-language-action robotic control models."
+  },
   {
    "title": "BenchMIRT: What are LLM benchmarks actually measuring?",
    "url": "https://huggingface.co/blog/allenai/benchmirt",
