@@ -1,7 +1,67 @@
 {
  "month": "2026-09",
- "count": 11,
+ "count": 16,
  "articles": [
+  {
+   "title": "NeoMME: an efficient Multimodal-native and Multilingual Encoder",
+   "url": "https://huggingface.co/blog/Hcompany/neomme",
+   "source": "rss:Hugging Face Blog",
+   "published_date": "2026-09-03T13:13:48",
+   "summary": "",
+   "tags": "architecture,multimodal",
+   "area": "architecture",
+   "first_seen": "2026-09-03T13:13:48",
+   "importance": 0.4,
+   "why": "Introduces a native multimodal and multilingual encoder architecture for cross-lingual tasks."
+  },
+  {
+   "title": "Samsung teases new HBM5 with twice the performance of HBM4E",
+   "url": "https://www.tomshardware.com/pc-components/dram/samsung-teases-new-hbm5-with-twice-the-performance-of-hbm4e-ambitious-data-transfer-rates-could-hint-at-4-096-bit-interface",
+   "source": "hackernews",
+   "published_date": "2026-09-03T02:05:36",
+   "summary": "3 points, 0 comments on HackerNews",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-09-03T02:05:36",
+   "importance": 0.4,
+   "why": "Announces next-generation high-bandwidth memory specifications aiming for doubled performance."
+  },
+  {
+   "title": "Hot reload vLLM and sglang configs",
+   "url": "https://github.com/numinous-technology/trimtab",
+   "source": "hackernews",
+   "published_date": "2026-09-03T00:46:04",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "serving,optimization",
+   "area": "inference-engines",
+   "first_seen": "2026-09-03T00:46:04",
+   "importance": 0.3,
+   "why": "Enables dynamic configuration reloads in popular serving frameworks without dropping active requests."
+  },
+  {
+   "title": "Training a coding model to paint watercolours with TRL and OpenEnv",
+   "url": "https://huggingface.co/blog/train-to-paint-with-code",
+   "source": "rss:Hugging Face Blog",
+   "published_date": "2026-09-03T00:00:00",
+   "summary": "",
+   "tags": "training,multimodal",
+   "area": "training",
+   "first_seen": "2026-09-03T00:00:00",
+   "importance": 0.3,
+   "why": "Applies reinforcement learning toolsets to train coding models for specialized multimodal tasks."
+  },
+  {
+   "title": "Fine-tuning a 350M Model for Better Structured Outputs in 100 GRPO Steps",
+   "url": "https://huggingface.co/blog/grpo-with-trl-ifstruct",
+   "source": "rss:Hugging Face Blog",
+   "published_date": "2026-09-03T00:00:00",
+   "summary": "",
+   "tags": "post-training,llm",
+   "area": "training",
+   "first_seen": "2026-09-03T00:00:00",
+   "importance": 0.4,
+   "why": "Uses group relative policy optimization to improve structured output generation in smaller models."
+  },
   {
    "title": "Co-Designing AI Models Using Speculative Decoding for Faster LLM Inference",
    "url": "https://developer.nvidia.com/blog/co-designing-ai-models-using-speculative-decoding-for-faster-llm-inference",
