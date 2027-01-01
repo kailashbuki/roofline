@@ -1,7 +1,67 @@
 {
  "month": "2026-09",
- "count": 16,
+ "count": 21,
  "articles": [
+  {
+   "title": "Three-LLM: Three.js-based WebGPU LLM inference engine",
+   "url": "https://three-llm.ben3d.ca/",
+   "source": "hackernews",
+   "published_date": "2026-09-03T19:46:54",
+   "summary": "12 points, 5 comments on HackerNews",
+   "tags": "inference,serving",
+   "area": "inference-engines",
+   "first_seen": "2026-09-03T19:46:54",
+   "importance": 0.3,
+   "why": "WebGPU-based inference engine enables client-side execution entirely within web browsers."
+  },
+  {
+   "title": "AMD Versal HBM Series (FPGA's with up to 32GB HBM2e)",
+   "url": "https://www.amd.com/en/products/adaptive-socs-and-fpgas/versal/hbm-series.html",
+   "source": "hackernews",
+   "published_date": "2026-09-03T19:37:17",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-09-03T19:37:17",
+   "importance": 0.3,
+   "why": "Provides hardware specifications for FPGA accelerators integrated with high-bandwidth memory."
+  },
+  {
+   "title": "Redwood: A Frontier AI Accelerator Designed from Scratch in 2 Weeks by AI",
+   "url": "https://arxiv.org/abs/2608.26418",
+   "source": "hackernews",
+   "published_date": "2026-09-03T18:50:45",
+   "summary": "2 points, 0 comments on HackerNews",
+   "tags": "hardware",
+   "area": "silicon",
+   "first_seen": "2026-09-03T18:50:45",
+   "importance": 0.6,
+   "why": "Demonstrates fully AI-designed frontier accelerator hardware created in an accelerated timeline."
+  },
+  {
+   "title": "Qwen 3.8 27B available on Cerebras at 1500 tokens/s",
+   "url": "https://inference-docs.cerebras.ai/models/overview",
+   "source": "hackernews",
+   "published_date": "2026-09-03T18:32:13",
+   "summary": "691 points, 228 comments on HackerNews",
+   "tags": "inference,serving",
+   "area": "inference-engines",
+   "first_seen": "2026-09-03T18:32:13",
+   "importance": 0.4,
+   "why": "Highlights high-throughput inference performance of large language models on specialized wafer-scale processors."
+  },
+  {
+   "title": "NVIDIA PAIR Virtual Inference Router Expands Available Compute on Your Local Network",
+   "url": "https://developer.nvidia.com/blog/nvidia-pair-virtual-inference-router-expands-available-compute-on-your-local-network",
+   "source": "rss:NVIDIA Developer Blog",
+   "published_date": "2026-09-03T16:00:00",
+   "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/09/nvidia-pair-virtual-inference-router-768x432.png\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"nvidia-pair-virtual-inference-router\" width=\"768\" />AI agents are learning to do more by working together. A lead agent can break a complex task into smaller jobs and assign those jobs to specialized subagents....",
+   "tags": "inference,serving",
+   "area": "inference-engines",
+   "first_seen": "2026-09-03T16:00:00",
+   "importance": 0.3,
+   "why": "Virtual router architecture aggregates local network compute resources for distributed AI agent inference."
+  },
   {
    "title": "NeoMME: an efficient Multimodal-native and Multilingual Encoder",
    "url": "https://huggingface.co/blog/Hcompany/neomme",

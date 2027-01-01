@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T13:27:03Z",
- "previous_generated_at": "2026-12-31T22:30:01Z",
+ "generated_at": "2027-01-01T22:33:11Z",
+ "previous_generated_at": "2027-01-01T13:27:03Z",
  "hot_days": 120,
- "count": 5974,
- "total_collected": 6498,
+ "count": 5970,
+ "total_collected": 6499,
  "sources": [
   "airealist",
   "arxiv",
@@ -1509,6 +1509,18 @@
    "first_seen": "2026-12-31T12:53:52",
    "importance": 0.6,
    "why": "This pre-trains a 31B causal world action model combining heterogeneous public human, handheld, and robotic video data."
+  },
+  {
+   "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+   "url": "https://arxiv.org/abs/2612.47860",
+   "source": "hf:papers",
+   "published_date": "2026-12-30T00:00:00",
+   "summary": "HiBlock learns to select block sizes through hierarchical policy optimization with Group Relative Policy Optimization, improving diffusion large language models’ cross-domain generalization.\n\nKeywords: diffusion large language models (dLLMs), block-based generation, fixed-size block decoding, adaptive block-size methods, block boundaries, adaptive block-size selection, cross-domain generalisation, Hierarchical Block-size policy learning, Group Relative Policy Optimization (GRPO), high-level policy, low-level policy, block-size action, GRPO rollouts",
+   "tags": "architecture,optimization,llm",
+   "area": "architecture",
+   "first_seen": "2027-01-01T22:32:26",
+   "importance": 0.6,
+   "why": "Introduces hierarchical block-size policy optimization for diffusion LLMs, improving cross-domain generation stability."
   },
   {
    "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
@@ -71355,66 +71367,6 @@
    "first_seen": "2026-09-03T22:36:02",
    "importance": 0.4,
    "why": "Details multi-platform identity propagation mechanisms for distributed inference clusters."
-  },
-  {
-   "title": "Three-LLM: Three.js-based WebGPU LLM inference engine",
-   "url": "https://three-llm.ben3d.ca/",
-   "source": "hackernews",
-   "published_date": "2026-09-03T19:46:54",
-   "summary": "12 points, 5 comments on HackerNews",
-   "tags": "inference,serving",
-   "area": "inference-engines",
-   "first_seen": "2026-09-03T19:46:54",
-   "importance": 0.3,
-   "why": "WebGPU-based inference engine enables client-side execution entirely within web browsers."
-  },
-  {
-   "title": "AMD Versal HBM Series (FPGA's with up to 32GB HBM2e)",
-   "url": "https://www.amd.com/en/products/adaptive-socs-and-fpgas/versal/hbm-series.html",
-   "source": "hackernews",
-   "published_date": "2026-09-03T19:37:17",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "hardware",
-   "area": "silicon",
-   "first_seen": "2026-09-03T19:37:17",
-   "importance": 0.3,
-   "why": "Provides hardware specifications for FPGA accelerators integrated with high-bandwidth memory."
-  },
-  {
-   "title": "Redwood: A Frontier AI Accelerator Designed from Scratch in 2 Weeks by AI",
-   "url": "https://arxiv.org/abs/2608.26418",
-   "source": "hackernews",
-   "published_date": "2026-09-03T18:50:45",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "hardware",
-   "area": "silicon",
-   "first_seen": "2026-09-03T18:50:45",
-   "importance": 0.6,
-   "why": "Demonstrates fully AI-designed frontier accelerator hardware created in an accelerated timeline."
-  },
-  {
-   "title": "Qwen 3.8 27B available on Cerebras at 1500 tokens/s",
-   "url": "https://inference-docs.cerebras.ai/models/overview",
-   "source": "hackernews",
-   "published_date": "2026-09-03T18:32:13",
-   "summary": "691 points, 228 comments on HackerNews",
-   "tags": "inference,serving",
-   "area": "inference-engines",
-   "first_seen": "2026-09-03T18:32:13",
-   "importance": 0.4,
-   "why": "Highlights high-throughput inference performance of large language models on specialized wafer-scale processors."
-  },
-  {
-   "title": "NVIDIA PAIR Virtual Inference Router Expands Available Compute on Your Local Network",
-   "url": "https://developer.nvidia.com/blog/nvidia-pair-virtual-inference-router-expands-available-compute-on-your-local-network",
-   "source": "rss:NVIDIA Developer Blog",
-   "published_date": "2026-09-03T16:00:00",
-   "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/09/nvidia-pair-virtual-inference-router-768x432.png\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"nvidia-pair-virtual-inference-router\" width=\"768\" />AI agents are learning to do more by working together. A lead agent can break a complex task into smaller jobs and assign those jobs to specialized subagents....",
-   "tags": "inference,serving",
-   "area": "inference-engines",
-   "first_seen": "2026-09-03T16:00:00",
-   "importance": 0.3,
-   "why": "Virtual router architecture aggregates local network compute resources for distributed AI agent inference."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "count": 5706,
+ "count": 5709,
  "urls": [
   "https://arxiv.org/abs/2609.26783",
   "https://arxiv.org/abs/2609.26707",
@@ -5706,6 +5706,9 @@
   "https://arxiv.org/abs/2612.47935",
   "https://arxiv.org/abs/2612.44359",
   "https://arxiv.org/abs/2612.48191",
-  "https://latent.space/p/ainews-grok-5"
+  "https://latent.space/p/ainews-grok-5",
+  "https://arxiv.org/abs/2612.49973",
+  "https://arxiv.org/abs/2612.47348",
+  "https://github.com/icosalab/mosaic-poker"
  ]
 }
