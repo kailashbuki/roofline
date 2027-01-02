@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T22:33:11Z",
- "previous_generated_at": "2027-01-01T13:27:03Z",
+ "generated_at": "2027-01-02T11:58:39Z",
+ "previous_generated_at": "2027-01-01T22:33:11Z",
  "hot_days": 120,
- "count": 5970,
- "total_collected": 6499,
+ "count": 5969,
+ "total_collected": 6502,
  "sources": [
   "airealist",
   "arxiv",
@@ -23,6 +23,40 @@
   "rss:jyn.dev"
  ],
  "articles": [
+  {
+   "title": "My AI Predictions for 2027",
+   "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+   "source": "rss:Ahead of AI",
+   "published_date": "2027-01-02T05:12:57",
+   "summary": "Happy New Year!",
+   "tags": "",
+   "area": "other",
+   "first_seen": "2027-01-02T11:58:32",
+   "importance": 0.0
+  },
+  {
+   "title": "Qualcomm’s SME Implementation",
+   "url": "https://chipsandcheese.com/p/qualcomms-sme-implementation",
+   "source": "rss:Chips and Cheese",
+   "published_date": "2027-01-02T04:56:02",
+   "summary": "Accelerating matrix multiplication is a hot topic thanks to the machine learning boom.",
+   "tags": "",
+   "area": "silicon",
+   "first_seen": "2027-01-02T11:58:27",
+   "importance": 0.0
+  },
+  {
+   "title": "Show HN: Elephant-1, a 123M model with 1M context and 512 bytes/token KV cache",
+   "url": "https://github.com/francozanardi/elephant",
+   "source": "hackernews",
+   "published_date": "2027-01-02T01:25:04",
+   "summary": "3 points, 0 comments on HackerNews",
+   "tags": "architecture,attention,llm,inference",
+   "area": "inference-methods",
+   "first_seen": "2027-01-02T11:58:14",
+   "importance": 0.65,
+   "why": "Achieves 1M context in a 123M model via a 512 bytes per token KV cache constraint."
+  },
   {
    "title": "Backpropagation-Free Adaptation of Large Language Models via Self-Distillation",
    "url": "https://arxiv.org/abs/2612.49813",
@@ -71319,54 +71353,6 @@
    "first_seen": "2026-09-04T15:36:09",
    "importance": 0.5,
    "why": "Explores fast weights and sparse attention mechanisms within a specific model variant."
-  },
-  {
-   "title": "Native Rust/C++ LLM inference engine",
-   "url": "https://github.com/truespar/paddock",
-   "source": "hackernews",
-   "published_date": "2026-09-04T07:16:59",
-   "summary": "2 points, 2 comments on HackerNews",
-   "tags": "inference,serving",
-   "area": "inference-engines",
-   "first_seen": "2026-09-04T07:16:59",
-   "importance": 0.3,
-   "why": "Development of a native Rust/C++ inference engine aiming for lightweight deployment."
-  },
-  {
-   "title": "Cerebras and Compute Nordic Finland Announces AI Data Centre in Mikkeli, Finland",
-   "url": "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-and-compute-nordic-finland-announce-new-165-mw-ai-data",
-   "source": "hackernews",
-   "published_date": "2026-09-04T05:47:53",
-   "summary": "2 points, 0 comments on HackerNews",
-   "tags": "hardware,systems",
-   "area": "silicon",
-   "first_seen": "2026-09-04T05:47:53",
-   "importance": 0.3,
-   "why": "Announces a new geographic datacenter deployment utilizing Cerebras wafer-scale accelerators."
-  },
-  {
-   "title": "Grounded Skill Synthesis from Code at Scale for Agentic Intelligence",
-   "url": "https://arxiv.org/abs/2609.05571",
-   "source": "hf:papers",
-   "published_date": "2026-09-04T00:00:00",
-   "summary": "Code2Skill automatically extracts verifiable procedural skills from source code to improve agent performance before interaction experience accumulates.\n\nKeywords: Code2Skill, CodeSkillBank, source-body-blind reconstruction, source-aware comparison, workflow metadata, provenance metadata, trajectory-derived skill banks, AI-generated code",
-   "tags": "training,llm",
-   "area": "training",
-   "first_seen": "2026-09-04T00:00:00",
-   "importance": 0.5,
-   "why": "Extracts procedural skills from code for agent training before interaction, improving sample efficiency."
-  },
-  {
-   "title": "How to Carry User Identity Across Federated Kubernetes and AI Platforms",
-   "url": "https://developer.nvidia.com/blog/how-to-carry-user-identity-across-federated-kubernetes-and-ai-platforms",
-   "source": "rss:NVIDIA Developer Blog",
-   "published_date": "2026-09-03T22:36:02",
-   "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/09/kai-scheduler-representation-768x432.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"kai-scheduler-representation\" width=\"768\" />Modern AI platforms are no longer a single application behind one login screen. A user may start in a central portal, open a governed dataset, launch a notebook...",
-   "tags": "serving,systems",
-   "area": "inference-engines",
-   "first_seen": "2026-09-03T22:36:02",
-   "importance": 0.4,
-   "why": "Details multi-platform identity propagation mechanisms for distributed inference clusters."
   }
  ]
 }
